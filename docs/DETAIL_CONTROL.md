@@ -1,6 +1,6 @@
 # Fixed-canvas detail control
 
-This was specified in the initial setup and follows the type of diagnostic discussed by [ReDT](https://arxiv.org/abs/2610.25517). It is a development-stage mechanism check, not a proposed faster inference method.
+This was specified in the initial setup and follows the type of diagnostic discussed by [ReDT](https://arxiv.org/abs/2610.25517). The control is now complete on six held-out scenes; see [formal interpretation](FORMAL_RESULTS_ZH.md) and [per-scene contrasts](../results/formal_v1/detail_size_analysis.json). It is a diagnostic, not a proposed faster inference method. The capacity discussion and commands below describe the historical development run.
 
 For the exact same four images and order in each of seeds 0/1/2, compare:
 
@@ -12,7 +12,7 @@ All resizing is bicubic, preserves the original field of view/aspect ratio and a
 
 The comparison between (2) and (3) removes detail at fixed model input size. The comparison between (1) and (2) changes the input grid/computation while starting from the same low-detail image. Interpolation still changes pixels, so this does not isolate one internal network mechanism or prove a training-distribution explanation. A gain after enlargement cannot be attributed to newly observed scene detail.
 
-Only N=4 at 518 fits the declared cap in the current pilot implementation. Use all three predeclared subsets; do not select the best seed. A native seed-0 repeat in each scene checks that adding the optional preprocessing branch preserves prior baseline outputs, within rtol=1e-5/atol=1e-6 on depth, poses and intrinsics. This comparison is recorded even if arrays are exactly equal.
+Only N=4 at 518 fit the cap in the old all-layer-cache pilot implementation. The formal run uses the uniformly applied, verified head-tap cache patch. The historical pilot used all three predeclared subsets, plus a native seed-0 repeat per scene to check unchanged outputs; both repeats were bitwise identical. These checks are archived separately from formal evaluation.
 
 ```bash
 python scripts/run_detail_controls.py

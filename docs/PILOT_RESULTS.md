@@ -1,6 +1,6 @@
 # 两场景开发实验：实测结果
 
-这是 pipes / courtyard 的开发 pilot，不是正式留出测试。实验在现有 WSL Ubuntu `learning3d` 环境和 RTX 4060 Laptop 8GB 上运行，无主干训练。正式成本口径、内存实现和研究目标的调整均[留待本人回来确认](DECISIONS_PENDING.md)。
+这是 pipes / courtyard 的历史开发 pilot，使用当时的内存实现与计时口径。正式评价已另行完成，见 [正式结果](FORMAL_RESULTS_ZH.md) 和[后续决定](DECISIONS_PENDING.md)。以下数据保留为开发证据，无主干训练。
 
 ## 已完成与数据正确性
 

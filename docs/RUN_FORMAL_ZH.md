@@ -1,6 +1,6 @@
 # 本机手动运行正式实验
 
-实验在 **WSL Ubuntu 的 learning3d 环境**运行，代码和数据位于 D 盘当前 Project 文件夹。无需重新安装环境或下载数据。正式推理尚未启动。
+实验在 **WSL Ubuntu 的 learning3d 环境**运行，代码和数据位于 D 盘当前 Project 文件夹。**本轮已完成：206/206，200 成功、6 个超显存，实际用时约 39 分钟。** 直接查看[正式结果](FORMAL_RESULTS_ZH.md)即可，无需重跑。下面保留检查和断点续跑方法。
 
 在 Project 文件夹打开 PowerShell/终端，先检查：
 
@@ -8,7 +8,7 @@
 .\Run-Formal.cmd
 ```
 
-看到 `READY` 后正式开始：
+如需恢复同一个未完成任务，看到 `READY` 后执行；对于已完成的本轮会跳过全部配置并重新汇总：
 
 ```powershell
 .\Run-Formal.cmd run

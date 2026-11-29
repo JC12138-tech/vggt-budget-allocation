@@ -1,0 +1,237 @@
+{
+  "scope": "4 matched views, six held-out scenes, seed slots averaged within scene then scenes equally",
+  "means": [
+    {
+      "input_edge": 224,
+      "detail_edge": 224,
+      "downsample_then_upsample": false,
+      "abs_rel": 0.17394853766733756,
+      "delta_1_25": 0.7606470938384754,
+      "auc_30": 0.1382716049382716,
+      "forward_seconds": 0.23924889549999762
+    },
+    {
+      "input_edge": 336,
+      "detail_edge": 336,
+      "downsample_then_upsample": false,
+      "abs_rel": 0.09903271320063094,
+      "delta_1_25": 0.8987871401588085,
+      "auc_30": 0.4166666666666666,
+      "forward_seconds": 0.44482973744446025
+    },
+    {
+      "input_edge": 518,
+      "detail_edge": 518,
+      "downsample_then_upsample": false,
+      "abs_rel": 0.07311374507215739,
+      "delta_1_25": 0.9166475127554797,
+      "auc_30": 0.567283950617284,
+      "forward_seconds": 1.1465925507222132
+    },
+    {
+      "input_edge": 518,
+      "detail_edge": 224,
+      "downsample_then_upsample": true,
+      "abs_rel": 0.06522254811839802,
+      "delta_1_25": 0.9467918200106292,
+      "auc_30": 0.42222222222222217,
+      "forward_seconds": 1.1834445227777826
+    },
+    {
+      "input_edge": 518,
+      "detail_edge": 336,
+      "downsample_then_upsample": true,
+      "abs_rel": 0.056055731443834876,
+      "delta_1_25": 0.9539099603641608,
+      "auc_30": 0.495679012345679,
+      "forward_seconds": 1.1669281479999982
+    }
+  ],
+  "comparisons": [
+    {
+      "contrast": "reduced_detail_vs_native518",
+      "detail_edge": 224,
+      "scenes": [
+        {
+          "scene": "delivery_area",
+          "reference_abs_rel": 0.18808630869448478,
+          "control_abs_rel": 0.060475079456612735,
+          "difference": -0.12761122923787205
+        },
+        {
+          "scene": "electro",
+          "reference_abs_rel": 0.019252014015100183,
+          "control_abs_rel": 0.04912677520278668,
+          "difference": 0.029874761187686498
+        },
+        {
+          "scene": "office",
+          "reference_abs_rel": 0.0591009388033368,
+          "control_abs_rel": 0.06386083441612711,
+          "difference": 0.004759895612790312
+        },
+        {
+          "scene": "playground",
+          "reference_abs_rel": 0.07592325533704619,
+          "control_abs_rel": 0.08489128224742659,
+          "difference": 0.0089680269103804
+        },
+        {
+          "scene": "relief",
+          "reference_abs_rel": 0.03910658177339757,
+          "control_abs_rel": 0.044650758546152094,
+          "difference": 0.005544176772754525
+        },
+        {
+          "scene": "terrace",
+          "reference_abs_rel": 0.057213371809578806,
+          "control_abs_rel": 0.08833055884128294,
+          "difference": 0.03111718703170413
+        }
+      ],
+      "scene_equal_difference": -0.007891196953759365,
+      "better_scenes": 1,
+      "tied_scenes": 0,
+      "worse_scenes": 5
+    },
+    {
+      "contrast": "larger_canvas_same_source_detail",
+      "detail_edge": 224,
+      "scenes": [
+        {
+          "scene": "delivery_area",
+          "reference_abs_rel": 0.3039955828732509,
+          "control_abs_rel": 0.060475079456612735,
+          "difference": -0.24352050341663817
+        },
+        {
+          "scene": "electro",
+          "reference_abs_rel": 0.1720787232780888,
+          "control_abs_rel": 0.04912677520278668,
+          "difference": -0.1229519480753021
+        },
+        {
+          "scene": "office",
+          "reference_abs_rel": 0.11976129668892335,
+          "control_abs_rel": 0.06386083441612711,
+          "difference": -0.05590046227279624
+        },
+        {
+          "scene": "playground",
+          "reference_abs_rel": 0.15715842249237957,
+          "control_abs_rel": 0.08489128224742659,
+          "difference": -0.07226714024495298
+        },
+        {
+          "scene": "relief",
+          "reference_abs_rel": 0.12298419885731056,
+          "control_abs_rel": 0.044650758546152094,
+          "difference": -0.07833344031115846
+        },
+        {
+          "scene": "terrace",
+          "reference_abs_rel": 0.16771300181407223,
+          "control_abs_rel": 0.08833055884128294,
+          "difference": -0.07938244297278929
+        }
+      ],
+      "scene_equal_difference": -0.10872598954893954,
+      "better_scenes": 6,
+      "tied_scenes": 0,
+      "worse_scenes": 0
+    },
+    {
+      "contrast": "reduced_detail_vs_native518",
+      "detail_edge": 336,
+      "scenes": [
+        {
+          "scene": "delivery_area",
+          "reference_abs_rel": 0.18808630869448478,
+          "control_abs_rel": 0.11314339313575084,
+          "difference": -0.07494291555873395
+        },
+        {
+          "scene": "electro",
+          "reference_abs_rel": 0.019252014015100183,
+          "control_abs_rel": 0.016363509435483453,
+          "difference": -0.0028885045796167297
+        },
+        {
+          "scene": "office",
+          "reference_abs_rel": 0.0591009388033368,
+          "control_abs_rel": 0.06204017206767595,
+          "difference": 0.002939233264339154
+        },
+        {
+          "scene": "playground",
+          "reference_abs_rel": 0.07592325533704619,
+          "control_abs_rel": 0.06413764599217128,
+          "difference": -0.011785609344874909
+        },
+        {
+          "scene": "relief",
+          "reference_abs_rel": 0.03910658177339757,
+          "control_abs_rel": 0.0248662397434917,
+          "difference": -0.014240342029905869
+        },
+        {
+          "scene": "terrace",
+          "reference_abs_rel": 0.057213371809578806,
+          "control_abs_rel": 0.055783428288436035,
+          "difference": -0.0014299435211427708
+        }
+      ],
+      "scene_equal_difference": -0.017058013628322512,
+      "better_scenes": 5,
+      "tied_scenes": 0,
+      "worse_scenes": 1
+    },
+    {
+      "contrast": "larger_canvas_same_source_detail",
+      "detail_edge": 336,
+      "scenes": [
+        {
+          "scene": "delivery_area",
+          "reference_abs_rel": 0.17020745276489516,
+          "control_abs_rel": 0.11314339313575084,
+          "difference": -0.05706405962914432
+        },
+        {
+          "scene": "electro",
+          "reference_abs_rel": 0.05358202399401515,
+          "control_abs_rel": 0.016363509435483453,
+          "difference": -0.037218514558531694
+        },
+        {
+          "scene": "office",
+          "reference_abs_rel": 0.09444363094399219,
+          "control_abs_rel": 0.06204017206767595,
+          "difference": -0.03240345887631624
+        },
+        {
+          "scene": "playground",
+          "reference_abs_rel": 0.12487542761262961,
+          "control_abs_rel": 0.06413764599217128,
+          "difference": -0.06073778162045833
+        },
+        {
+          "scene": "relief",
+          "reference_abs_rel": 0.08216251591480989,
+          "control_abs_rel": 0.0248662397434917,
+          "difference": -0.05729627617131819
+        },
+        {
+          "scene": "terrace",
+          "reference_abs_rel": 0.0689252279734436,
+          "control_abs_rel": 0.055783428288436035,
+          "difference": -0.01314179968500756
+        }
+      ],
+      "scene_equal_difference": -0.042976981756796054,
+      "better_scenes": 6,
+      "tied_scenes": 0,
+      "worse_scenes": 0
+    }
+  ],
+  "limits": "Bicubic filtering/upsampling also changes frequency content, grid, padding and model computation; this diagnostic does not isolate a unique cause or estimate an additive percentage contribution."
+}

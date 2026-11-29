@@ -2,7 +2,7 @@
 
 本目录已完成 **RobustVGGT-F 的五图可行性试跑**。2026-11-28 根据教授反馈，`proposal/main.tex` 已改为 **Testing View Relevance against Geometric Utility in VGGT**：研究相关性分数与实际几何收益的关系，纳入 all-view 基线与受控删图实验。修订说明见 `proposal/REVISION_NOTES.md`，原稿在 `proposal/archive/`。完整实验尚未开始。
 
-同日新增候选方向评估：[图片数量与输入分辨率的预算分配](proposal/VIEW_RESOLUTION_FEASIBILITY.md)。已完成 7 组可运行配置的容量测试（每组预热后测量 3 次），包括 14 张 336×336 和 4 张 518×518；详见 `outputs/budget_feasibility/profile.json`。这些演示图没有几何真值，仅验证运行成本，尚不能判断哪种分配质量更好；该评估尚未替换现有 proposal。
+同日新增候选方向评估：[图片数量与输入分辨率的预算分配](../proposal/VIEW_RESOLUTION_FEASIBILITY.md)。已完成 7 组可运行配置的容量测试（每组预热后测量 3 次），包括 14 张 336×336 和 4 张 518×518；详见 `outputs/budget_feasibility/profile.json`。这些演示图没有几何真值，仅验证运行成本，尚不能判断哪种分配质量更好；该评估尚未替换现有 proposal。
 
 ## 本次实测结果（2026-11-28）
 
