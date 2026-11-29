@@ -1,0 +1,4940 @@
+{
+  "generated_at_utc": "2026-11-29T04:56:15.468819+00:00",
+  "scope": "development pilot only; no held-out generalization claim",
+  "provenance": {
+    "pipes": {
+      "metadata": {
+        "status": "completed",
+        "plan_sha256": "8d0bfe9f07361aaa0cae5f350de1c7ced1acd2075cd30e006b9fe7e962edc712",
+        "upstream_commit": "a1dd6310c9447ca6d25cf4efbd5c46fb625d8a58",
+        "weight_revision": "860abec7937da0a4c03c41d3c269c366e82abdf9",
+        "weight_bytes": 5026367224,
+        "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "torch": "2.4.1+cu121",
+        "cuda": "12.1",
+        "allocator_cap_gib": 6.25,
+        "config": {
+          "schema_version": 1,
+          "name": "budget-pilot-v1",
+          "long_edges": [
+            224,
+            336,
+            518
+          ],
+          "view_counts": [
+            4,
+            8,
+            12,
+            "all"
+          ],
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "query_count": 3,
+          "eval_long_edge": 518,
+          "time_budgets_seconds": [
+            0.5,
+            1.0,
+            2.0
+          ],
+          "allocator_cap_gib": 6.25,
+          "warmups": 1,
+          "repeats": 3,
+          "precision": "fp32_weights_bf16_aggregator_fp32_heads",
+          "depth_alignment": "one_median_ratio_scale_for_all_queries"
+        },
+        "timing_scope": "CPU preprocessing once + warmed CPU-tensor-to-GPU-predictions median; excludes model loading, metrics and disk export",
+        "source_sha256": "1b5e0e0282572a9ebaa3618cc42c69e8e30e38c9a4192da0d31aee5ccbf46743",
+        "memory_implementation": "pinned RobustVGGT fork, all AA outputs until heads, FP32 head taps, depth chunks=1",
+        "model_load_seconds": 19.743619806000027,
+        "attempted_configurations": 30
+      },
+      "available_views": 14,
+      "query_ids": [
+        "1",
+        "7",
+        "14"
+      ],
+      "fixed_valid_pixels": [
+        16838,
+        23488,
+        40157
+      ],
+      "alignment": {
+        "method": "pinhole pixel centers -> rays -> original distorted camera; nearest depth, no hole filling",
+        "pycolmap": "4.2.1",
+        "checks": [
+          {
+            "sampled_pixels": 100104,
+            "rgb_mae_255": 1.0227256053252816,
+            "rgb_p95_abs_255": 2.9388047410162086,
+            "ray_roundtrip_max_pixels": 8.265325630545924e-07,
+            "view_id": "1",
+            "name": "DSC_0634.JPG",
+            "native_shape": [
+              4141,
+              6220
+            ],
+            "valid_depth_fraction": 0.09393532326332782,
+            "depth_p01_p99": [
+              1.6933450198173523,
+              2.808860828876495
+            ]
+          },
+          {
+            "sampled_pixels": 100104,
+            "rgb_mae_255": 1.0065933306053716,
+            "rgb_p95_abs_255": 2.876910438522037,
+            "ray_roundtrip_max_pixels": 8.265325630545924e-07,
+            "view_id": "7",
+            "name": "DSC_0640.JPG",
+            "native_shape": [
+              4141,
+              6220
+            ],
+            "valid_depth_fraction": 0.1320714896366117,
+            "depth_p01_p99": [
+              1.3785844254493713,
+              8.689328498840332
+            ]
+          },
+          {
+            "sampled_pixels": 100104,
+            "rgb_mae_255": 1.0315657258833288,
+            "rgb_p95_abs_255": 2.9187980359404,
+            "ray_roundtrip_max_pixels": 8.265325630545924e-07,
+            "view_id": "14",
+            "name": "DSC_0647.JPG",
+            "native_shape": [
+              4141,
+              6220
+            ],
+            "valid_depth_fraction": 0.22380026881991782,
+            "depth_p01_p99": [
+              0.9927370399236679,
+              9.787979125976562
+            ]
+          }
+        ],
+        "validation": "identical poses for every image; provider RGB warp and inverse-ray roundtrip for each query"
+      },
+      "raw_results_sha256": "0954e61fa06a93a440d08dfdf7a9e7a6e692aef37d6ad8cfbb3e889801408af4",
+      "status_counts": {
+        "ok": 23,
+        "oom_under_declared_cap": 7
+      }
+    },
+    "courtyard": {
+      "metadata": {
+        "status": "completed",
+        "plan_sha256": "49269a75b402cd7b910493cb68eea5269198bc3747426c7aa1c3a74146e8fc15",
+        "upstream_commit": "a1dd6310c9447ca6d25cf4efbd5c46fb625d8a58",
+        "weight_revision": "860abec7937da0a4c03c41d3c269c366e82abdf9",
+        "weight_bytes": 5026367224,
+        "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "torch": "2.4.1+cu121",
+        "cuda": "12.1",
+        "allocator_cap_gib": 6.25,
+        "config": {
+          "schema_version": 1,
+          "name": "budget-pilot-v1",
+          "long_edges": [
+            224,
+            336,
+            518
+          ],
+          "view_counts": [
+            4,
+            8,
+            12,
+            "all"
+          ],
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "query_count": 3,
+          "eval_long_edge": 518,
+          "time_budgets_seconds": [
+            0.5,
+            1.0,
+            2.0
+          ],
+          "allocator_cap_gib": 6.25,
+          "warmups": 1,
+          "repeats": 3,
+          "precision": "fp32_weights_bf16_aggregator_fp32_heads",
+          "depth_alignment": "one_median_ratio_scale_for_all_queries"
+        },
+        "timing_scope": "CPU preprocessing once + warmed CPU-tensor-to-GPU-predictions median; excludes model loading, metrics and disk export",
+        "source_sha256": "1b5e0e0282572a9ebaa3618cc42c69e8e30e38c9a4192da0d31aee5ccbf46743",
+        "memory_implementation": "pinned RobustVGGT fork, all AA outputs until heads, FP32 head taps, depth chunks=1",
+        "model_load_seconds": 19.42755902500005,
+        "attempted_configurations": 30
+      },
+      "available_views": 38,
+      "query_ids": [
+        "1",
+        "19",
+        "38"
+      ],
+      "fixed_valid_pixels": [
+        20803,
+        16934,
+        69856
+      ],
+      "alignment": {
+        "method": "pinhole pixel centers -> rays -> original distorted camera; nearest depth, no hole filling",
+        "pycolmap": "4.2.1",
+        "checks": [
+          {
+            "sampled_pixels": 99846,
+            "rgb_mae_255": 1.1592674810707726,
+            "rgb_p95_abs_255": 3.056313501141327,
+            "ray_roundtrip_max_pixels": 8.393228032464713e-07,
+            "view_id": "1",
+            "name": "DSC_0286.JPG",
+            "native_shape": [
+              4135,
+              6205
+            ],
+            "valid_depth_fraction": 0.11665176209457793,
+            "depth_p01_p99": [
+              1.9476622581481933,
+              6.6250410079956055
+            ]
+          },
+          {
+            "sampled_pixels": 99846,
+            "rgb_mae_255": 1.1127554451012285,
+            "rgb_p95_abs_255": 3.133469338495658,
+            "ray_roundtrip_max_pixels": 8.393228032464713e-07,
+            "view_id": "19",
+            "name": "DSC_0304.JPG",
+            "native_shape": [
+              4135,
+              6205
+            ],
+            "valid_depth_fraction": 0.09460709125047378,
+            "depth_p01_p99": [
+              7.514772825241089,
+              19.232151145935056
+            ]
+          },
+          {
+            "sampled_pixels": 99846,
+            "rgb_mae_255": 1.2371903772754123,
+            "rgb_p95_abs_255": 3.4302660711937274,
+            "ray_roundtrip_max_pixels": 8.44920425439662e-07,
+            "view_id": "38",
+            "name": "DSC_0323.JPG",
+            "native_shape": [
+              4129,
+              6198
+            ],
+            "valid_depth_fraction": 0.3906140942972487,
+            "depth_p01_p99": [
+              6.780036277770996,
+              23.531683044433592
+            ]
+          }
+        ],
+        "validation": "identical poses for every image; provider RGB warp and inverse-ray roundtrip for each query"
+      },
+      "raw_results_sha256": "257da63aa85d5308bf729877cab9c4272695ae9f3c082cd091b89053fa25708d",
+      "status_counts": {
+        "ok": 21,
+        "oom_under_declared_cap": 9
+      }
+    }
+  },
+  "rows": [
+    {
+      "view_ids": [
+        "1",
+        "7",
+        "14",
+        "6"
+      ],
+      "query_ids": [
+        "1",
+        "7",
+        "14"
+      ],
+      "views": 4,
+      "long_edge": 224,
+      "seed": 0,
+      "id": "b45e1e598132",
+      "scene": "pipes",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 1.5271087129999614,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 0.2547925289999853,
+          "peak_allocated_gib": 4.550588607788086,
+          "peak_reserved_gib": 4.736328125
+        },
+        {
+          "seconds": 0.2590422149999654,
+          "peak_allocated_gib": 4.550588607788086,
+          "peak_reserved_gib": 4.736328125
+        },
+        {
+          "seconds": 0.2526808160000087,
+          "peak_allocated_gib": 4.550588607788086,
+          "peak_reserved_gib": 4.736328125
+        }
+      ],
+      "inference_seconds": 0.2547925289999853,
+      "peak_allocated_gib": 4.550588607788086,
+      "pipeline_seconds": 1.7819012419999467,
+      "feasible_time_budgets": [
+        2.0
+      ],
+      "pose": {
+        "rotation_mean_deg": 16.04624416108301,
+        "translation_direction_mean_deg": 24.68570857554208,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 13.733758795810507,
+            "translation_direction_deg": 18.114855226067903
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 10.429102138186702,
+            "translation_direction_deg": 41.419311431371646
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 23.975871549251824,
+            "translation_direction_deg": 14.52295906918669
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 3.2220601192724656,
+        "abs_rel": 0.15414003693999143,
+        "delta_1_25": 0.8105189328744503,
+        "queries": [
+          {
+            "abs_rel": 0.20676804852625735,
+            "delta_1_25": 0.7167121985984084,
+            "valid_pixels": 16838
+          },
+          {
+            "abs_rel": 0.1514971398200515,
+            "delta_1_25": 0.817566416893733,
+            "valid_pixels": 23488
+          },
+          {
+            "abs_rel": 0.1041549224736654,
+            "delta_1_25": 0.89727818313121,
+            "valid_pixels": 40157
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "7",
+        "14",
+        "6"
+      ],
+      "query_ids": [
+        "1",
+        "7",
+        "14"
+      ],
+      "views": 4,
+      "long_edge": 336,
+      "seed": 0,
+      "id": "232cb9bc924c",
+      "scene": "pipes",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 1.3968804610000234,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 0.4555236740000055,
+          "peak_allocated_gib": 4.82565975189209,
+          "peak_reserved_gib": 5.232421875
+        },
+        {
+          "seconds": 0.4766474040000048,
+          "peak_allocated_gib": 4.82565975189209,
+          "peak_reserved_gib": 5.232421875
+        },
+        {
+          "seconds": 0.4906717410000283,
+          "peak_allocated_gib": 4.82565975189209,
+          "peak_reserved_gib": 5.232421875
+        }
+      ],
+      "inference_seconds": 0.4766474040000048,
+      "peak_allocated_gib": 4.82565975189209,
+      "pipeline_seconds": 1.8735278650000282,
+      "feasible_time_budgets": [
+        2.0
+      ],
+      "pose": {
+        "rotation_mean_deg": 4.565913692738742,
+        "translation_direction_mean_deg": 19.636854286939336,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 5.2630785151965425,
+            "translation_direction_deg": 20.245632779924605
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 6.712148088660807,
+            "translation_direction_deg": 32.95301136309996
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 1.7225144743588758,
+            "translation_direction_deg": 5.711918717793444
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 3.002016679912478,
+        "abs_rel": 0.0861492958742882,
+        "delta_1_25": 0.9489635325332971,
+        "queries": [
+          {
+            "abs_rel": 0.028912113129344715,
+            "delta_1_25": 0.9997624420952608,
+            "valid_pixels": 16838
+          },
+          {
+            "abs_rel": 0.08725563575916095,
+            "delta_1_25": 0.9618528610354223,
+            "valid_pixels": 23488
+          },
+          {
+            "abs_rel": 0.1422801387343589,
+            "delta_1_25": 0.8852752944692084,
+            "valid_pixels": 40157
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "7",
+        "14",
+        "6"
+      ],
+      "query_ids": [
+        "1",
+        "7",
+        "14"
+      ],
+      "views": 4,
+      "long_edge": 518,
+      "seed": 0,
+      "id": "38d55f2c3dcb",
+      "scene": "pipes",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 1.243094206999956,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 1.242827965999993,
+          "peak_allocated_gib": 5.5142717361450195,
+          "peak_reserved_gib": 5.775390625
+        },
+        {
+          "seconds": 1.2025356500000157,
+          "peak_allocated_gib": 5.5137529373168945,
+          "peak_reserved_gib": 5.904296875
+        },
+        {
+          "seconds": 1.219792444999996,
+          "peak_allocated_gib": 5.5137529373168945,
+          "peak_reserved_gib": 5.904296875
+        }
+      ],
+      "inference_seconds": 1.219792444999996,
+      "peak_allocated_gib": 5.5142717361450195,
+      "pipeline_seconds": 2.462886651999952,
+      "feasible_time_budgets": [],
+      "pose": {
+        "rotation_mean_deg": 1.3670601877269464,
+        "translation_direction_mean_deg": 6.073006463568465,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 1.4857066807341435,
+            "translation_direction_deg": 1.1797430772508857
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 0.6221915502586148,
+            "translation_direction_deg": 13.971305371291757
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 1.9932823321880806,
+            "translation_direction_deg": 3.067970942162752
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 3.323062118878603,
+        "abs_rel": 0.06956499992692235,
+        "delta_1_25": 0.9665749543028852,
+        "queries": [
+          {
+            "abs_rel": 0.02783266664146014,
+            "delta_1_25": 1.0,
+            "valid_pixels": 16838
+          },
+          {
+            "abs_rel": 0.11024094832651742,
+            "delta_1_25": 0.9303048365122616,
+            "valid_pixels": 23488
+          },
+          {
+            "abs_rel": 0.07062138481278951,
+            "delta_1_25": 0.9694200263963941,
+            "valid_pixels": 40157
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "7",
+        "14",
+        "6",
+        "8",
+        "11",
+        "12",
+        "3"
+      ],
+      "query_ids": [
+        "1",
+        "7",
+        "14"
+      ],
+      "views": 8,
+      "long_edge": 224,
+      "seed": 0,
+      "id": "7473237b2ec5",
+      "scene": "pipes",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 2.5118848249999814,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 0.44204097300001877,
+          "peak_allocated_gib": 4.774620532989502,
+          "peak_reserved_gib": 5.0
+        },
+        {
+          "seconds": 0.4344986940000126,
+          "peak_allocated_gib": 4.774620532989502,
+          "peak_reserved_gib": 5.0
+        },
+        {
+          "seconds": 0.4291990409999471,
+          "peak_allocated_gib": 4.774620532989502,
+          "peak_reserved_gib": 5.0
+        }
+      ],
+      "inference_seconds": 0.4344986940000126,
+      "peak_allocated_gib": 4.774620532989502,
+      "pipeline_seconds": 2.946383518999994,
+      "feasible_time_budgets": [],
+      "pose": {
+        "rotation_mean_deg": 4.89003868561549,
+        "translation_direction_mean_deg": 18.22620945098858,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 4.749075256719903,
+            "translation_direction_deg": 16.770310552140568
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 2.989245276157049,
+            "translation_direction_deg": 37.248154150177754
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 6.93179552396952,
+            "translation_direction_deg": 0.6601636506474148
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 3.0291207057863345,
+        "abs_rel": 0.1679578970631643,
+        "delta_1_25": 0.7400085453766558,
+        "queries": [
+          {
+            "abs_rel": 0.07560792121428436,
+            "delta_1_25": 0.9858653046680128,
+            "valid_pixels": 16838
+          },
+          {
+            "abs_rel": 0.2588584988586558,
+            "delta_1_25": 0.48978201634877383,
+            "valid_pixels": 23488
+          },
+          {
+            "abs_rel": 0.16940727111655277,
+            "delta_1_25": 0.7443783151131808,
+            "valid_pixels": 40157
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "7",
+        "14",
+        "6",
+        "8",
+        "11",
+        "12",
+        "3"
+      ],
+      "query_ids": [
+        "1",
+        "7",
+        "14"
+      ],
+      "views": 8,
+      "long_edge": 336,
+      "seed": 0,
+      "id": "d5d469fbdc83",
+      "scene": "pipes",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 2.474255553999967,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 0.971160387999987,
+          "peak_allocated_gib": 5.329224109649658,
+          "peak_reserved_gib": 5.69140625
+        },
+        {
+          "seconds": 0.979087633000006,
+          "peak_allocated_gib": 5.329224109649658,
+          "peak_reserved_gib": 5.69140625
+        },
+        {
+          "seconds": 1.0156102749999718,
+          "peak_allocated_gib": 5.329224109649658,
+          "peak_reserved_gib": 5.69140625
+        }
+      ],
+      "inference_seconds": 0.979087633000006,
+      "peak_allocated_gib": 5.329224109649658,
+      "pipeline_seconds": 3.453343186999973,
+      "feasible_time_budgets": [],
+      "pose": {
+        "rotation_mean_deg": 5.014774833403753,
+        "translation_direction_mean_deg": 9.44925801725779,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 6.935443783303662,
+            "translation_direction_deg": 11.622477781773933
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 6.496828748568497,
+            "translation_direction_deg": 10.476799358438429
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 1.6120519683391006,
+            "translation_direction_deg": 6.248496911561009
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 2.927737352403031,
+        "abs_rel": 0.1454678953667815,
+        "delta_1_25": 0.7868477573120186,
+        "queries": [
+          {
+            "abs_rel": 0.027264274540448583,
+            "delta_1_25": 0.9960802945718019,
+            "valid_pixels": 16838
+          },
+          {
+            "abs_rel": 0.22069170204777402,
+            "delta_1_25": 0.6444141689373297,
+            "valid_pixels": 23488
+          },
+          {
+            "abs_rel": 0.1884477095121219,
+            "delta_1_25": 0.7200488084269243,
+            "valid_pixels": 40157
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "7",
+        "14",
+        "6",
+        "8",
+        "11",
+        "12",
+        "3"
+      ],
+      "query_ids": [
+        "1",
+        "7",
+        "14"
+      ],
+      "views": 8,
+      "long_edge": 518,
+      "seed": 0,
+      "id": "c4d8488342d3",
+      "scene": "pipes",
+      "depth_status": "not_available",
+      "pose_status": "not_available",
+      "preprocessing_seconds": 2.5115900300000362,
+      "status": "oom_under_declared_cap"
+    },
+    {
+      "view_ids": [
+        "1",
+        "7",
+        "14",
+        "6",
+        "8",
+        "11",
+        "12",
+        "3",
+        "13",
+        "5",
+        "2",
+        "10"
+      ],
+      "query_ids": [
+        "1",
+        "7",
+        "14"
+      ],
+      "views": 12,
+      "long_edge": 224,
+      "seed": 0,
+      "id": "903f5d99c399",
+      "scene": "pipes",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 3.807841477000011,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 0.6253813260000243,
+          "peak_allocated_gib": 5.0014472007751465,
+          "peak_reserved_gib": 5.154296875
+        },
+        {
+          "seconds": 0.6419440750000263,
+          "peak_allocated_gib": 5.0014472007751465,
+          "peak_reserved_gib": 5.154296875
+        },
+        {
+          "seconds": 0.6413853050000284,
+          "peak_allocated_gib": 5.0014472007751465,
+          "peak_reserved_gib": 5.154296875
+        }
+      ],
+      "inference_seconds": 0.6413853050000284,
+      "peak_allocated_gib": 5.0014472007751465,
+      "pipeline_seconds": 4.449226782000039,
+      "feasible_time_budgets": [],
+      "pose": {
+        "rotation_mean_deg": 6.5903375280324346,
+        "translation_direction_mean_deg": 19.480868842619575,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 9.006840967635355,
+            "translation_direction_deg": 18.82087343747314
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 3.6805934262167828,
+            "translation_direction_deg": 38.75123079597119
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 7.0835781902451656,
+            "translation_direction_deg": 0.8705022944143919
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 3.5566605630150128,
+        "abs_rel": 0.20672036959150678,
+        "delta_1_25": 0.6582811918644861,
+        "queries": [
+          {
+            "abs_rel": 0.1432214931726446,
+            "delta_1_25": 0.9420952607198004,
+            "valid_pixels": 16838
+          },
+          {
+            "abs_rel": 0.2016308777984827,
+            "delta_1_25": 0.7654972752043597,
+            "valid_pixels": 23488
+          },
+          {
+            "abs_rel": 0.27530873780339304,
+            "delta_1_25": 0.26725103966929803,
+            "valid_pixels": 40157
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "7",
+        "14",
+        "6",
+        "8",
+        "11",
+        "12",
+        "3",
+        "13",
+        "5",
+        "2",
+        "10"
+      ],
+      "query_ids": [
+        "1",
+        "7",
+        "14"
+      ],
+      "views": 12,
+      "long_edge": 336,
+      "seed": 0,
+      "id": "c9af7e9979ae",
+      "scene": "pipes",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 3.668458926000028,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 1.5106170810000208,
+          "peak_allocated_gib": 5.836717128753662,
+          "peak_reserved_gib": 6.029296875
+        },
+        {
+          "seconds": 1.53920446799998,
+          "peak_allocated_gib": 5.836717128753662,
+          "peak_reserved_gib": 6.029296875
+        },
+        {
+          "seconds": 1.4694907890000195,
+          "peak_allocated_gib": 5.836717128753662,
+          "peak_reserved_gib": 6.029296875
+        }
+      ],
+      "inference_seconds": 1.5106170810000208,
+      "peak_allocated_gib": 5.836717128753662,
+      "pipeline_seconds": 5.179076007000049,
+      "feasible_time_budgets": [],
+      "pose": {
+        "rotation_mean_deg": 3.8750454899481777,
+        "translation_direction_mean_deg": 10.062774695341522,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 4.775070747668616,
+            "translation_direction_deg": 12.060196689046911
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 5.648432972353898,
+            "translation_direction_deg": 10.74998702264419
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 1.2016327498220185,
+            "translation_direction_deg": 7.378140374333467
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 3.1421415208615477,
+        "abs_rel": 0.13251458470329255,
+        "delta_1_25": 0.8442404832462221,
+        "queries": [
+          {
+            "abs_rel": 0.03422653738162152,
+            "delta_1_25": 0.9980995367620857,
+            "valid_pixels": 16838
+          },
+          {
+            "abs_rel": 0.21622967163240192,
+            "delta_1_25": 0.7256471389645777,
+            "valid_pixels": 23488
+          },
+          {
+            "abs_rel": 0.1470875450958542,
+            "delta_1_25": 0.8089747740120029,
+            "valid_pixels": 40157
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "7",
+        "14",
+        "6",
+        "8",
+        "11",
+        "12",
+        "3",
+        "13",
+        "5",
+        "2",
+        "10"
+      ],
+      "query_ids": [
+        "1",
+        "7",
+        "14"
+      ],
+      "views": 12,
+      "long_edge": 518,
+      "seed": 0,
+      "id": "4ee062ba8910",
+      "scene": "pipes",
+      "depth_status": "not_available",
+      "pose_status": "not_available",
+      "preprocessing_seconds": 3.865611307999984,
+      "status": "oom_under_declared_cap"
+    },
+    {
+      "view_ids": [
+        "1",
+        "7",
+        "14",
+        "10",
+        "11",
+        "12",
+        "13",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "8",
+        "9"
+      ],
+      "query_ids": [
+        "1",
+        "7",
+        "14"
+      ],
+      "views": 14,
+      "long_edge": 224,
+      "seed": 0,
+      "id": "edb9756bc110",
+      "scene": "pipes",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 4.548826887000075,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 0.7384822279999526,
+          "peak_allocated_gib": 5.1147894859313965,
+          "peak_reserved_gib": 5.296875
+        },
+        {
+          "seconds": 0.7406699740000704,
+          "peak_allocated_gib": 5.1147894859313965,
+          "peak_reserved_gib": 5.296875
+        },
+        {
+          "seconds": 0.7302670689999786,
+          "peak_allocated_gib": 5.1147894859313965,
+          "peak_reserved_gib": 5.296875
+        }
+      ],
+      "inference_seconds": 0.7384822279999526,
+      "peak_allocated_gib": 5.1147894859313965,
+      "pipeline_seconds": 5.287309115000028,
+      "feasible_time_budgets": [],
+      "pose": {
+        "rotation_mean_deg": 2.6631968468953597,
+        "translation_direction_mean_deg": 22.692076048460923,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 2.788564491005699,
+            "translation_direction_deg": 20.188650826137494
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 1.3467794796031352,
+            "translation_direction_deg": 45.256759126873995
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 3.8542465700772444,
+            "translation_direction_deg": 2.630818192371286
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 3.7776249073852806,
+        "abs_rel": 0.24127694900638152,
+        "delta_1_25": 0.590028670143067,
+        "queries": [
+          {
+            "abs_rel": 0.1998162357593565,
+            "delta_1_25": 0.8499227936809597,
+            "valid_pixels": 16838
+          },
+          {
+            "abs_rel": 0.2361432799955995,
+            "delta_1_25": 0.6077145776566758,
+            "valid_pixels": 23488
+          },
+          {
+            "abs_rel": 0.28787133126418857,
+            "delta_1_25": 0.3124486390915656,
+            "valid_pixels": 40157
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "7",
+        "14",
+        "10",
+        "11",
+        "12",
+        "13",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "8",
+        "9"
+      ],
+      "query_ids": [
+        "1",
+        "7",
+        "14"
+      ],
+      "views": 14,
+      "long_edge": 336,
+      "seed": 0,
+      "id": "2c8ca1f317ea",
+      "scene": "pipes",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 4.526043877000006,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 1.863910044000022,
+          "peak_allocated_gib": 6.094825267791748,
+          "peak_reserved_gib": 6.244140625
+        },
+        {
+          "seconds": 1.8875607960000025,
+          "peak_allocated_gib": 6.094825267791748,
+          "peak_reserved_gib": 6.244140625
+        },
+        {
+          "seconds": 1.78550089700002,
+          "peak_allocated_gib": 6.094825267791748,
+          "peak_reserved_gib": 6.244140625
+        }
+      ],
+      "inference_seconds": 1.863910044000022,
+      "peak_allocated_gib": 6.094825267791748,
+      "pipeline_seconds": 6.3899539210000285,
+      "feasible_time_budgets": [],
+      "pose": {
+        "rotation_mean_deg": 5.026060761922825,
+        "translation_direction_mean_deg": 10.806720125550243,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 6.96304736215503,
+            "translation_direction_deg": 14.212911811391589
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 6.922080614803275,
+            "translation_direction_deg": 9.588299522935891
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 1.1930543088101686,
+            "translation_direction_deg": 8.618949042323251
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 3.283084640418737,
+        "abs_rel": 0.13732053414470077,
+        "delta_1_25": 0.8434964958844525,
+        "queries": [
+          {
+            "abs_rel": 0.04334659048464374,
+            "delta_1_25": 0.9977431999049768,
+            "valid_pixels": 16838
+          },
+          {
+            "abs_rel": 0.2060960752909234,
+            "delta_1_25": 0.7576634877384196,
+            "valid_pixels": 23488
+          },
+          {
+            "abs_rel": 0.16251893665853517,
+            "delta_1_25": 0.7750828000099609,
+            "valid_pixels": 40157
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "7",
+        "14",
+        "10",
+        "11",
+        "12",
+        "13",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "8",
+        "9"
+      ],
+      "query_ids": [
+        "1",
+        "7",
+        "14"
+      ],
+      "views": 14,
+      "long_edge": 518,
+      "seed": 0,
+      "id": "1fc168b7c977",
+      "scene": "pipes",
+      "depth_status": "not_available",
+      "pose_status": "not_available",
+      "preprocessing_seconds": 4.478474194,
+      "status": "oom_under_declared_cap"
+    },
+    {
+      "view_ids": [
+        "1",
+        "7",
+        "14",
+        "4"
+      ],
+      "query_ids": [
+        "1",
+        "7",
+        "14"
+      ],
+      "views": 4,
+      "long_edge": 224,
+      "seed": 1,
+      "id": "b08d5ef9d973",
+      "scene": "pipes",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 1.1575906499999746,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 0.246457386999964,
+          "peak_allocated_gib": 4.550633907318115,
+          "peak_reserved_gib": 4.716796875
+        },
+        {
+          "seconds": 0.2488144750000174,
+          "peak_allocated_gib": 4.550633907318115,
+          "peak_reserved_gib": 4.716796875
+        },
+        {
+          "seconds": 0.24595740200004457,
+          "peak_allocated_gib": 4.550633907318115,
+          "peak_reserved_gib": 4.716796875
+        }
+      ],
+      "inference_seconds": 0.246457386999964,
+      "peak_allocated_gib": 4.550633907318115,
+      "pipeline_seconds": 1.4040480369999386,
+      "feasible_time_budgets": [
+        2.0
+      ],
+      "pose": {
+        "rotation_mean_deg": 9.133592986171136,
+        "translation_direction_mean_deg": 36.74002141978719,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 1.7876511571302676,
+            "translation_direction_deg": 23.108788321693886
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 13.475359081012401,
+            "translation_direction_deg": 83.04606875634157
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 12.137768720370735,
+            "translation_direction_deg": 4.065207181326105
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 4.329518039732551,
+        "abs_rel": 0.36853262571233375,
+        "delta_1_25": 0.3169412039342409,
+        "queries": [
+          {
+            "abs_rel": 0.6232068135448798,
+            "delta_1_25": 0.001187789523696401,
+            "valid_pixels": 16838
+          },
+          {
+            "abs_rel": 0.2704727403479041,
+            "delta_1_25": 0.4323910081743869,
+            "valid_pixels": 23488
+          },
+          {
+            "abs_rel": 0.21191832324421733,
+            "delta_1_25": 0.5172448141046393,
+            "valid_pixels": 40157
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "7",
+        "14",
+        "4"
+      ],
+      "query_ids": [
+        "1",
+        "7",
+        "14"
+      ],
+      "views": 4,
+      "long_edge": 336,
+      "seed": 1,
+      "id": "10be86e7ec0e",
+      "scene": "pipes",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 1.4813261809999858,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 0.46690653800010296,
+          "peak_allocated_gib": 4.825689792633057,
+          "peak_reserved_gib": 5.232421875
+        },
+        {
+          "seconds": 0.481469901999958,
+          "peak_allocated_gib": 4.825689792633057,
+          "peak_reserved_gib": 5.232421875
+        },
+        {
+          "seconds": 0.48174102799998764,
+          "peak_allocated_gib": 4.825689792633057,
+          "peak_reserved_gib": 5.232421875
+        }
+      ],
+      "inference_seconds": 0.481469901999958,
+      "peak_allocated_gib": 4.825689792633057,
+      "pipeline_seconds": 1.9627960829999438,
+      "feasible_time_budgets": [
+        2.0
+      ],
+      "pose": {
+        "rotation_mean_deg": 6.29063077872003,
+        "translation_direction_mean_deg": 18.496082488334423,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 6.848617519119261,
+            "translation_direction_deg": 22.142070905717866
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 9.13836486449817,
+            "translation_direction_deg": 20.896244517609603
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 2.8849099525426594,
+            "translation_direction_deg": 12.449932041675801
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 3.5066167828435444,
+        "abs_rel": 0.14516210132814275,
+        "delta_1_25": 0.8228801565646875,
+        "queries": [
+          {
+            "abs_rel": 0.0590328113102163,
+            "delta_1_25": 0.9998218315714456,
+            "valid_pixels": 16838
+          },
+          {
+            "abs_rel": 0.1330178770565832,
+            "delta_1_25": 0.9505279291553134,
+            "valid_pixels": 23488
+          },
+          {
+            "abs_rel": 0.24343561561762878,
+            "delta_1_25": 0.5182907089673033,
+            "valid_pixels": 40157
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "7",
+        "14",
+        "4"
+      ],
+      "query_ids": [
+        "1",
+        "7",
+        "14"
+      ],
+      "views": 4,
+      "long_edge": 518,
+      "seed": 1,
+      "id": "3ceb37bcfad7",
+      "scene": "pipes",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 1.2147473559999753,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 1.1685073300000113,
+          "peak_allocated_gib": 5.5142717361450195,
+          "peak_reserved_gib": 5.775390625
+        },
+        {
+          "seconds": 1.1762808080000013,
+          "peak_allocated_gib": 5.5137529373168945,
+          "peak_reserved_gib": 5.904296875
+        },
+        {
+          "seconds": 1.1638821690000896,
+          "peak_allocated_gib": 5.5137529373168945,
+          "peak_reserved_gib": 5.904296875
+        }
+      ],
+      "inference_seconds": 1.1685073300000113,
+      "peak_allocated_gib": 5.5142717361450195,
+      "pipeline_seconds": 2.3832546859999866,
+      "feasible_time_budgets": [],
+      "pose": {
+        "rotation_mean_deg": 1.0708296912647741,
+        "translation_direction_mean_deg": 2.24504775076822,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 0.809310048257997,
+            "translation_direction_deg": 1.5029867089851416
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 0.8330114628548582,
+            "translation_direction_deg": 3.5043894166264202
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 1.5701675626814675,
+            "translation_direction_deg": 1.7277671266930987
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 3.5431472632502556,
+        "abs_rel": 0.06029827030366167,
+        "delta_1_25": 0.9724020891847139,
+        "queries": [
+          {
+            "abs_rel": 0.016622835060541165,
+            "delta_1_25": 1.0,
+            "valid_pixels": 16838
+          },
+          {
+            "abs_rel": 0.12322541872174056,
+            "delta_1_25": 0.9382237738419619,
+            "valid_pixels": 23488
+          },
+          {
+            "abs_rel": 0.04104655712870331,
+            "delta_1_25": 0.9789824937121797,
+            "valid_pixels": 40157
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "7",
+        "14",
+        "4",
+        "6",
+        "9",
+        "5",
+        "3"
+      ],
+      "query_ids": [
+        "1",
+        "7",
+        "14"
+      ],
+      "views": 8,
+      "long_edge": 224,
+      "seed": 1,
+      "id": "841b44150ab4",
+      "scene": "pipes",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 2.3959174990000065,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 0.41498805700007324,
+          "peak_allocated_gib": 4.774620532989502,
+          "peak_reserved_gib": 5.0
+        },
+        {
+          "seconds": 0.44126045999996677,
+          "peak_allocated_gib": 4.774620532989502,
+          "peak_reserved_gib": 5.0
+        },
+        {
+          "seconds": 0.45186361699995814,
+          "peak_allocated_gib": 4.774620532989502,
+          "peak_reserved_gib": 5.0
+        }
+      ],
+      "inference_seconds": 0.44126045999996677,
+      "peak_allocated_gib": 4.774620532989502,
+      "pipeline_seconds": 2.8371779589999733,
+      "feasible_time_budgets": [],
+      "pose": {
+        "rotation_mean_deg": 4.820275215855765,
+        "translation_direction_mean_deg": 25.855304203316646,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 2.07539156254197,
+            "translation_direction_deg": 22.528341863083647
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 7.109529905720362,
+            "translation_direction_deg": 49.29061504306884
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 5.275904179304962,
+            "translation_direction_deg": 5.7469557037974415
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 4.320196360869038,
+        "abs_rel": 0.3304609921233245,
+        "delta_1_25": 0.262127694326594,
+        "queries": [
+          {
+            "abs_rel": 0.3967223917069353,
+            "delta_1_25": 0.06425941323197529,
+            "valid_pixels": 16838
+          },
+          {
+            "abs_rel": 0.30884532378385526,
+            "delta_1_25": 0.3087959809264305,
+            "valid_pixels": 23488
+          },
+          {
+            "abs_rel": 0.28581526087918296,
+            "delta_1_25": 0.4133276888213761,
+            "valid_pixels": 40157
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "7",
+        "14",
+        "4",
+        "6",
+        "9",
+        "5",
+        "3"
+      ],
+      "query_ids": [
+        "1",
+        "7",
+        "14"
+      ],
+      "views": 8,
+      "long_edge": 336,
+      "seed": 1,
+      "id": "b886715dad47",
+      "scene": "pipes",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 2.4915319719999616,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 0.9921176479999758,
+          "peak_allocated_gib": 5.329224109649658,
+          "peak_reserved_gib": 5.69140625
+        },
+        {
+          "seconds": 0.985140415999922,
+          "peak_allocated_gib": 5.329224109649658,
+          "peak_reserved_gib": 5.69140625
+        },
+        {
+          "seconds": 0.9844576860000416,
+          "peak_allocated_gib": 5.329224109649658,
+          "peak_reserved_gib": 5.69140625
+        }
+      ],
+      "inference_seconds": 0.985140415999922,
+      "peak_allocated_gib": 5.329224109649658,
+      "pipeline_seconds": 3.4766723879998835,
+      "feasible_time_budgets": [],
+      "pose": {
+        "rotation_mean_deg": 6.5966426908251465,
+        "translation_direction_mean_deg": 6.830792790048929,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 9.55880737680303,
+            "translation_direction_deg": 9.743578904154125
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 8.56592724495599,
+            "translation_direction_deg": 1.7751252475912356
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 1.6651934507164243,
+            "translation_direction_deg": 8.973674218401428
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 3.513224131748622,
+        "abs_rel": 0.1330064726514849,
+        "delta_1_25": 0.8135682851566868,
+        "queries": [
+          {
+            "abs_rel": 0.028849886929001554,
+            "delta_1_25": 0.9989309894286732,
+            "valid_pixels": 16838
+          },
+          {
+            "abs_rel": 0.24420008529657158,
+            "delta_1_25": 0.5690991144414169,
+            "valid_pixels": 23488
+          },
+          {
+            "abs_rel": 0.1259694457288816,
+            "delta_1_25": 0.8726747515999701,
+            "valid_pixels": 40157
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "7",
+        "14",
+        "4",
+        "6",
+        "9",
+        "5",
+        "3"
+      ],
+      "query_ids": [
+        "1",
+        "7",
+        "14"
+      ],
+      "views": 8,
+      "long_edge": 518,
+      "seed": 1,
+      "id": "b548fa434259",
+      "scene": "pipes",
+      "depth_status": "not_available",
+      "pose_status": "not_available",
+      "preprocessing_seconds": 2.4907326570000805,
+      "status": "oom_under_declared_cap"
+    },
+    {
+      "view_ids": [
+        "1",
+        "7",
+        "14",
+        "4",
+        "6",
+        "9",
+        "5",
+        "3",
+        "13",
+        "10",
+        "2",
+        "11"
+      ],
+      "query_ids": [
+        "1",
+        "7",
+        "14"
+      ],
+      "views": 12,
+      "long_edge": 224,
+      "seed": 1,
+      "id": "5d20b7ca426e",
+      "scene": "pipes",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 3.723680376999937,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 0.6295403159999751,
+          "peak_allocated_gib": 5.0014472007751465,
+          "peak_reserved_gib": 5.154296875
+        },
+        {
+          "seconds": 0.6553028090000907,
+          "peak_allocated_gib": 5.0014472007751465,
+          "peak_reserved_gib": 5.154296875
+        },
+        {
+          "seconds": 0.6551037619999533,
+          "peak_allocated_gib": 5.0014472007751465,
+          "peak_reserved_gib": 5.154296875
+        }
+      ],
+      "inference_seconds": 0.6551037619999533,
+      "peak_allocated_gib": 5.0014472007751465,
+      "pipeline_seconds": 4.37878413899989,
+      "feasible_time_budgets": [],
+      "pose": {
+        "rotation_mean_deg": 3.0478711724225795,
+        "translation_direction_mean_deg": 25.576615996709723,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 3.1603654168617563,
+            "translation_direction_deg": 22.646063531498122
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 2.6086085344078147,
+            "translation_direction_deg": 51.011653550541936
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 3.3746395659981667,
+            "translation_direction_deg": 3.0721309080891253
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 3.661003967884957,
+        "abs_rel": 0.23780024048059267,
+        "delta_1_25": 0.5994162325125422,
+        "queries": [
+          {
+            "abs_rel": 0.1931637121105291,
+            "delta_1_25": 0.8781327948687493,
+            "valid_pixels": 16838
+          },
+          {
+            "abs_rel": 0.227873778002025,
+            "delta_1_25": 0.6411358991825613,
+            "valid_pixels": 23488
+          },
+          {
+            "abs_rel": 0.2923632313292239,
+            "delta_1_25": 0.2789800034863162,
+            "valid_pixels": 40157
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "7",
+        "14",
+        "4",
+        "6",
+        "9",
+        "5",
+        "3",
+        "13",
+        "10",
+        "2",
+        "11"
+      ],
+      "query_ids": [
+        "1",
+        "7",
+        "14"
+      ],
+      "views": 12,
+      "long_edge": 336,
+      "seed": 1,
+      "id": "5329540b66dd",
+      "scene": "pipes",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 3.946542634000025,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 1.5843372379999892,
+          "peak_allocated_gib": 5.836717128753662,
+          "peak_reserved_gib": 6.029296875
+        },
+        {
+          "seconds": 1.5687215849999347,
+          "peak_allocated_gib": 5.836717128753662,
+          "peak_reserved_gib": 6.029296875
+        },
+        {
+          "seconds": 1.4791524409999965,
+          "peak_allocated_gib": 5.836717128753662,
+          "peak_reserved_gib": 6.029296875
+        }
+      ],
+      "inference_seconds": 1.5687215849999347,
+      "peak_allocated_gib": 5.836717128753662,
+      "pipeline_seconds": 5.51526421899996,
+      "feasible_time_budgets": [],
+      "pose": {
+        "rotation_mean_deg": 5.249845156445171,
+        "translation_direction_mean_deg": 10.647481633214094,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 7.280757848736427,
+            "translation_direction_deg": 13.52679801456756
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 7.493219780156094,
+            "translation_direction_deg": 10.357384485111501
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 0.9755578404429918,
+            "translation_direction_deg": 8.058262399963215
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 3.199327956395328,
+        "abs_rel": 0.13759970232782093,
+        "delta_1_25": 0.8474885278266827,
+        "queries": [
+          {
+            "abs_rel": 0.03591325183124853,
+            "delta_1_25": 0.9995842736667062,
+            "valid_pixels": 16838
+          },
+          {
+            "abs_rel": 0.23015819144053073,
+            "delta_1_25": 0.6758344686648501,
+            "valid_pixels": 23488
+          },
+          {
+            "abs_rel": 0.1467276637116835,
+            "delta_1_25": 0.8670468411484922,
+            "valid_pixels": 40157
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "7",
+        "14",
+        "4",
+        "6",
+        "9",
+        "5",
+        "3",
+        "13",
+        "10",
+        "2",
+        "11"
+      ],
+      "query_ids": [
+        "1",
+        "7",
+        "14"
+      ],
+      "views": 12,
+      "long_edge": 518,
+      "seed": 1,
+      "id": "f97e9b8c7eaa",
+      "scene": "pipes",
+      "depth_status": "not_available",
+      "pose_status": "not_available",
+      "preprocessing_seconds": 3.861181375000001,
+      "status": "oom_under_declared_cap"
+    },
+    {
+      "view_ids": [
+        "1",
+        "7",
+        "14",
+        "5"
+      ],
+      "query_ids": [
+        "1",
+        "7",
+        "14"
+      ],
+      "views": 4,
+      "long_edge": 224,
+      "seed": 2,
+      "id": "349b52733ef3",
+      "scene": "pipes",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 1.357567538000012,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 0.2375976250000349,
+          "peak_allocated_gib": 4.550633907318115,
+          "peak_reserved_gib": 4.716796875
+        },
+        {
+          "seconds": 0.242381794000039,
+          "peak_allocated_gib": 4.550633907318115,
+          "peak_reserved_gib": 4.716796875
+        },
+        {
+          "seconds": 0.24447736499996608,
+          "peak_allocated_gib": 4.550633907318115,
+          "peak_reserved_gib": 4.716796875
+        }
+      ],
+      "inference_seconds": 0.242381794000039,
+      "peak_allocated_gib": 4.550633907318115,
+      "pipeline_seconds": 1.599949332000051,
+      "feasible_time_budgets": [
+        2.0
+      ],
+      "pose": {
+        "rotation_mean_deg": 14.008061353970497,
+        "translation_direction_mean_deg": 23.25758813667626,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 20.99046830139681,
+            "translation_direction_deg": 15.872494169124478
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 8.463271944152892,
+            "translation_direction_deg": 41.526600595599994
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 12.57044381636179,
+            "translation_direction_deg": 12.373669645304307
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 3.7887606141344246,
+        "abs_rel": 0.2623006479621031,
+        "delta_1_25": 0.4341482569246789,
+        "queries": [
+          {
+            "abs_rel": 0.2974915902348031,
+            "delta_1_25": 0.3081126024468464,
+            "valid_pixels": 16838
+          },
+          {
+            "abs_rel": 0.21976898404922576,
+            "delta_1_25": 0.7677963215258855,
+            "valid_pixels": 23488
+          },
+          {
+            "abs_rel": 0.26964136960228047,
+            "delta_1_25": 0.22653584680130487,
+            "valid_pixels": 40157
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "7",
+        "14",
+        "5"
+      ],
+      "query_ids": [
+        "1",
+        "7",
+        "14"
+      ],
+      "views": 4,
+      "long_edge": 336,
+      "seed": 2,
+      "id": "02535dba7b4d",
+      "scene": "pipes",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 1.481147897000028,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 0.476864356999954,
+          "peak_allocated_gib": 4.825689792633057,
+          "peak_reserved_gib": 5.232421875
+        },
+        {
+          "seconds": 0.4801480909999327,
+          "peak_allocated_gib": 4.825689792633057,
+          "peak_reserved_gib": 5.232421875
+        },
+        {
+          "seconds": 0.4667737219999708,
+          "peak_allocated_gib": 4.825689792633057,
+          "peak_reserved_gib": 5.232421875
+        }
+      ],
+      "inference_seconds": 0.476864356999954,
+      "peak_allocated_gib": 4.825689792633057,
+      "pipeline_seconds": 1.958012253999982,
+      "feasible_time_budgets": [
+        2.0
+      ],
+      "pose": {
+        "rotation_mean_deg": 6.869708372550963,
+        "translation_direction_mean_deg": 16.303843581002727,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 10.057181994611508,
+            "translation_direction_deg": 22.263672959170233
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 8.701518384541757,
+            "translation_direction_deg": 17.08602477957729
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 1.8504247384996215,
+            "translation_direction_deg": 9.561833004260665
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 3.46965522531097,
+        "abs_rel": 0.12011276204105736,
+        "delta_1_25": 0.9274642695376993,
+        "queries": [
+          {
+            "abs_rel": 0.055148258032864585,
+            "delta_1_25": 0.9998812210476303,
+            "valid_pixels": 16838
+          },
+          {
+            "abs_rel": 0.12604307332516992,
+            "delta_1_25": 0.9508259536784741,
+            "valid_pixels": 23488
+          },
+          {
+            "abs_rel": 0.17914695476513762,
+            "delta_1_25": 0.8316856338869936,
+            "valid_pixels": 40157
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "7",
+        "14",
+        "5"
+      ],
+      "query_ids": [
+        "1",
+        "7",
+        "14"
+      ],
+      "views": 4,
+      "long_edge": 518,
+      "seed": 2,
+      "id": "f7a666501da1",
+      "scene": "pipes",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 1.2791972019999776,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 1.2333549830000266,
+          "peak_allocated_gib": 5.5142717361450195,
+          "peak_reserved_gib": 5.775390625
+        },
+        {
+          "seconds": 1.2156904099999792,
+          "peak_allocated_gib": 5.5137529373168945,
+          "peak_reserved_gib": 5.904296875
+        },
+        {
+          "seconds": 1.164742115000081,
+          "peak_allocated_gib": 5.5137529373168945,
+          "peak_reserved_gib": 5.904296875
+        }
+      ],
+      "inference_seconds": 1.2156904099999792,
+      "peak_allocated_gib": 5.5142717361450195,
+      "pipeline_seconds": 2.494887611999957,
+      "feasible_time_budgets": [],
+      "pose": {
+        "rotation_mean_deg": 1.132087570432814,
+        "translation_direction_mean_deg": 1.744100071557772,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 0.9430029729183296,
+            "translation_direction_deg": 0.15619280128612792
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 0.9629721070522999,
+            "translation_direction_deg": 3.61437117166142
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 1.4902876313278124,
+            "translation_direction_deg": 1.4617362417257675
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 3.4814045982527206,
+        "abs_rel": 0.04240580306005167,
+        "delta_1_25": 0.982602395921847,
+        "queries": [
+          {
+            "abs_rel": 0.011662788636680134,
+            "delta_1_25": 1.0,
+            "valid_pixels": 16838
+          },
+          {
+            "abs_rel": 0.08414760317422085,
+            "delta_1_25": 0.9634707084468664,
+            "valid_pixels": 23488
+          },
+          {
+            "abs_rel": 0.03140701736925403,
+            "delta_1_25": 0.9843364793186742,
+            "valid_pixels": 40157
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "7",
+        "14",
+        "5",
+        "9",
+        "13",
+        "2",
+        "12"
+      ],
+      "query_ids": [
+        "1",
+        "7",
+        "14"
+      ],
+      "views": 8,
+      "long_edge": 224,
+      "seed": 2,
+      "id": "5c20c56a34a6",
+      "scene": "pipes",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 2.55558074399994,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 0.4524978590000046,
+          "peak_allocated_gib": 4.774620532989502,
+          "peak_reserved_gib": 5.0
+        },
+        {
+          "seconds": 0.4371956859999955,
+          "peak_allocated_gib": 4.774620532989502,
+          "peak_reserved_gib": 5.0
+        },
+        {
+          "seconds": 0.4408097360000056,
+          "peak_allocated_gib": 4.774620532989502,
+          "peak_reserved_gib": 5.0
+        }
+      ],
+      "inference_seconds": 0.4408097360000056,
+      "peak_allocated_gib": 4.774620532989502,
+      "pipeline_seconds": 2.9963904799999455,
+      "feasible_time_budgets": [],
+      "pose": {
+        "rotation_mean_deg": 2.70556771374199,
+        "translation_direction_mean_deg": 16.09587756948559,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 1.1388502584192928,
+            "translation_direction_deg": 17.2346647550932
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 3.570853826040355,
+            "translation_direction_deg": 30.467818480359636
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 3.406999056766321,
+            "translation_direction_deg": 0.5851494730039407
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 3.772996543747152,
+        "abs_rel": 0.18052310517701853,
+        "delta_1_25": 0.7452721200105027,
+        "queries": [
+          {
+            "abs_rel": 0.13985009648083122,
+            "delta_1_25": 0.9235657441501366,
+            "valid_pixels": 16838
+          },
+          {
+            "abs_rel": 0.1913507057076759,
+            "delta_1_25": 0.8291467983651226,
+            "valid_pixels": 23488
+          },
+          {
+            "abs_rel": 0.21036851334254844,
+            "delta_1_25": 0.4831038175162487,
+            "valid_pixels": 40157
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "7",
+        "14",
+        "5",
+        "9",
+        "13",
+        "2",
+        "12"
+      ],
+      "query_ids": [
+        "1",
+        "7",
+        "14"
+      ],
+      "views": 8,
+      "long_edge": 336,
+      "seed": 2,
+      "id": "d94654044a12",
+      "scene": "pipes",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 2.5866280879999977,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 0.9711567449999166,
+          "peak_allocated_gib": 5.329224109649658,
+          "peak_reserved_gib": 5.69140625
+        },
+        {
+          "seconds": 0.9660461700000269,
+          "peak_allocated_gib": 5.329224109649658,
+          "peak_reserved_gib": 5.69140625
+        },
+        {
+          "seconds": 0.9784385929999644,
+          "peak_allocated_gib": 5.329224109649658,
+          "peak_reserved_gib": 5.69140625
+        }
+      ],
+      "inference_seconds": 0.9711567449999166,
+      "peak_allocated_gib": 5.329224109649658,
+      "pipeline_seconds": 3.557784832999914,
+      "feasible_time_budgets": [],
+      "pose": {
+        "rotation_mean_deg": 5.53465455603186,
+        "translation_direction_mean_deg": 8.53069064109367,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 8.26372291718999,
+            "translation_direction_deg": 14.570617591787036
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 5.078795311947939,
+            "translation_direction_deg": 0.9036758693994403
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 3.261445438957651,
+            "translation_direction_deg": 10.117778462094535
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 3.2769028695393305,
+        "abs_rel": 0.1113036580229691,
+        "delta_1_25": 0.9089978181961648,
+        "queries": [
+          {
+            "abs_rel": 0.0285252141138299,
+            "delta_1_25": 0.9995248841905214,
+            "valid_pixels": 16838
+          },
+          {
+            "abs_rel": 0.18259457887347397,
+            "delta_1_25": 0.872275204359673,
+            "valid_pixels": 23488
+          },
+          {
+            "abs_rel": 0.12279118108160342,
+            "delta_1_25": 0.8551933660382997,
+            "valid_pixels": 40157
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "7",
+        "14",
+        "5",
+        "9",
+        "13",
+        "2",
+        "12"
+      ],
+      "query_ids": [
+        "1",
+        "7",
+        "14"
+      ],
+      "views": 8,
+      "long_edge": 518,
+      "seed": 2,
+      "id": "fbb69803de0f",
+      "scene": "pipes",
+      "depth_status": "not_available",
+      "pose_status": "not_available",
+      "preprocessing_seconds": 2.7752394689999846,
+      "status": "oom_under_declared_cap"
+    },
+    {
+      "view_ids": [
+        "1",
+        "7",
+        "14",
+        "5",
+        "9",
+        "13",
+        "2",
+        "12",
+        "6",
+        "4",
+        "3",
+        "8"
+      ],
+      "query_ids": [
+        "1",
+        "7",
+        "14"
+      ],
+      "views": 12,
+      "long_edge": 224,
+      "seed": 2,
+      "id": "b26d84fe3b33",
+      "scene": "pipes",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 3.8838561569999683,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 0.7351861279998957,
+          "peak_allocated_gib": 5.0014472007751465,
+          "peak_reserved_gib": 5.154296875
+        },
+        {
+          "seconds": 0.6949774699999125,
+          "peak_allocated_gib": 5.0014472007751465,
+          "peak_reserved_gib": 5.154296875
+        },
+        {
+          "seconds": 0.6843687840000712,
+          "peak_allocated_gib": 5.0014472007751465,
+          "peak_reserved_gib": 5.154296875
+        }
+      ],
+      "inference_seconds": 0.6949774699999125,
+      "peak_allocated_gib": 5.0014472007751465,
+      "pipeline_seconds": 4.578833626999881,
+      "feasible_time_budgets": [],
+      "pose": {
+        "rotation_mean_deg": 3.6475231643512784,
+        "translation_direction_mean_deg": 19.010746453260616,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 3.3032134259749037,
+            "translation_direction_deg": 16.180027561679747
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 4.60135734929486,
+            "translation_direction_deg": 39.210731415317504
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 3.037998717784071,
+            "translation_direction_deg": 1.6414803827846
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 4.132803926069212,
+        "abs_rel": 0.24905684550493812,
+        "delta_1_25": 0.5578347838700951,
+        "queries": [
+          {
+            "abs_rel": 0.21647735549768607,
+            "delta_1_25": 0.7209882408837154,
+            "valid_pixels": 16838
+          },
+          {
+            "abs_rel": 0.24358437451970402,
+            "delta_1_25": 0.6244039509536785,
+            "valid_pixels": 23488
+          },
+          {
+            "abs_rel": 0.28710880649742426,
+            "delta_1_25": 0.3281121597728914,
+            "valid_pixels": 40157
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "7",
+        "14",
+        "5",
+        "9",
+        "13",
+        "2",
+        "12",
+        "6",
+        "4",
+        "3",
+        "8"
+      ],
+      "query_ids": [
+        "1",
+        "7",
+        "14"
+      ],
+      "views": 12,
+      "long_edge": 336,
+      "seed": 2,
+      "id": "950eb88a37bf",
+      "scene": "pipes",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 4.050183586999992,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 1.5390873039999633,
+          "peak_allocated_gib": 5.836717128753662,
+          "peak_reserved_gib": 6.029296875
+        },
+        {
+          "seconds": 1.5157526399999597,
+          "peak_allocated_gib": 5.836717128753662,
+          "peak_reserved_gib": 6.029296875
+        },
+        {
+          "seconds": 1.473849272999928,
+          "peak_allocated_gib": 5.836717128753662,
+          "peak_reserved_gib": 6.029296875
+        }
+      ],
+      "inference_seconds": 1.5157526399999597,
+      "peak_allocated_gib": 5.836717128753662,
+      "pipeline_seconds": 5.565936226999952,
+      "feasible_time_budgets": [],
+      "pose": {
+        "rotation_mean_deg": 5.76987770357065,
+        "translation_direction_mean_deg": 8.871436588747857,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 8.526116777267738,
+            "translation_direction_deg": 15.441217566887646
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 6.121259684387398,
+            "translation_direction_deg": 0.7928491467281847
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 2.662256649056813,
+            "translation_direction_deg": 10.38024305262774
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 3.4781737780715116,
+        "abs_rel": 0.1336997955597471,
+        "delta_1_25": 0.8676772644379783,
+        "queries": [
+          {
+            "abs_rel": 0.0392993445364621,
+            "delta_1_25": 0.9975650314764224,
+            "valid_pixels": 16838
+          },
+          {
+            "abs_rel": 0.19006609594712479,
+            "delta_1_25": 0.8638027929155313,
+            "valid_pixels": 23488
+          },
+          {
+            "abs_rel": 0.17173394619565444,
+            "delta_1_25": 0.7416639689219813,
+            "valid_pixels": 40157
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "7",
+        "14",
+        "5",
+        "9",
+        "13",
+        "2",
+        "12",
+        "6",
+        "4",
+        "3",
+        "8"
+      ],
+      "query_ids": [
+        "1",
+        "7",
+        "14"
+      ],
+      "views": 12,
+      "long_edge": 518,
+      "seed": 2,
+      "id": "e77ba7ee1635",
+      "scene": "pipes",
+      "depth_status": "not_available",
+      "pose_status": "not_available",
+      "preprocessing_seconds": 3.759223870000028,
+      "status": "oom_under_declared_cap"
+    },
+    {
+      "view_ids": [
+        "1",
+        "19",
+        "38",
+        "17"
+      ],
+      "query_ids": [
+        "1",
+        "19",
+        "38"
+      ],
+      "views": 4,
+      "long_edge": 224,
+      "seed": 0,
+      "id": "69bcc3ba8367",
+      "scene": "courtyard",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 1.5125340280000046,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 0.25160931000004894,
+          "peak_allocated_gib": 4.550588607788086,
+          "peak_reserved_gib": 4.736328125
+        },
+        {
+          "seconds": 0.2516037589999769,
+          "peak_allocated_gib": 4.550588607788086,
+          "peak_reserved_gib": 4.736328125
+        },
+        {
+          "seconds": 0.25077543399993374,
+          "peak_allocated_gib": 4.550588607788086,
+          "peak_reserved_gib": 4.736328125
+        }
+      ],
+      "inference_seconds": 0.2516037589999769,
+      "peak_allocated_gib": 4.550588607788086,
+      "pipeline_seconds": 1.7641377869999815,
+      "feasible_time_budgets": [
+        2.0
+      ],
+      "pose": {
+        "rotation_mean_deg": 119.20464950507755,
+        "translation_direction_mean_deg": 75.45913123123965,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 177.86474039760867,
+            "translation_direction_deg": 121.3622157479891
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 7.154623103652401,
+            "translation_direction_deg": 19.978431487926244
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 172.59458501397157,
+            "translation_direction_deg": 85.03674645780359
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 12.686075538326229,
+        "abs_rel": 0.4860361652635575,
+        "delta_1_25": 0.6651784285241096,
+        "queries": [
+          {
+            "abs_rel": 1.3340306819595862,
+            "delta_1_25": 0.0,
+            "valid_pixels": 20803
+          },
+          {
+            "abs_rel": 0.07824102935818314,
+            "delta_1_25": 0.9962796740285815,
+            "valid_pixels": 16934
+          },
+          {
+            "abs_rel": 0.04583678447290298,
+            "delta_1_25": 0.9992556115437471,
+            "valid_pixels": 69856
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "19",
+        "38",
+        "17"
+      ],
+      "query_ids": [
+        "1",
+        "19",
+        "38"
+      ],
+      "views": 4,
+      "long_edge": 336,
+      "seed": 0,
+      "id": "581781ae9016",
+      "scene": "courtyard",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 1.467200430000048,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 0.4550868689999561,
+          "peak_allocated_gib": 4.82565975189209,
+          "peak_reserved_gib": 5.232421875
+        },
+        {
+          "seconds": 0.46462803100007477,
+          "peak_allocated_gib": 4.82565975189209,
+          "peak_reserved_gib": 5.232421875
+        },
+        {
+          "seconds": 0.4796919599999683,
+          "peak_allocated_gib": 4.82565975189209,
+          "peak_reserved_gib": 5.232421875
+        }
+      ],
+      "inference_seconds": 0.46462803100007477,
+      "peak_allocated_gib": 4.82565975189209,
+      "pipeline_seconds": 1.9318284610001228,
+      "feasible_time_budgets": [
+        2.0
+      ],
+      "pose": {
+        "rotation_mean_deg": 28.974353647003937,
+        "translation_direction_mean_deg": 41.41369114501357,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 42.72291046264575,
+            "translation_direction_deg": 101.47878898818846
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 5.989250135871771,
+            "translation_direction_deg": 8.831527181808656
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 38.2109003424943,
+            "translation_direction_deg": 13.930757265043615
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 11.078063208030837,
+        "abs_rel": 0.13144720484253372,
+        "delta_1_25": 0.7418798691386713,
+        "queries": [
+          {
+            "abs_rel": 0.3297854869192897,
+            "delta_1_25": 0.22722684228236312,
+            "valid_pixels": 20803
+          },
+          {
+            "abs_rel": 0.04179003148570485,
+            "delta_1_25": 0.9991142081020432,
+            "valid_pixels": 16934
+          },
+          {
+            "abs_rel": 0.02276609612260661,
+            "delta_1_25": 0.9992985570316079,
+            "valid_pixels": 69856
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "19",
+        "38",
+        "17"
+      ],
+      "query_ids": [
+        "1",
+        "19",
+        "38"
+      ],
+      "views": 4,
+      "long_edge": 518,
+      "seed": 0,
+      "id": "f6f6d89fb896",
+      "scene": "courtyard",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 1.4305580839999266,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 1.224670696999965,
+          "peak_allocated_gib": 5.5142717361450195,
+          "peak_reserved_gib": 5.775390625
+        },
+        {
+          "seconds": 1.2073020589999715,
+          "peak_allocated_gib": 5.5137529373168945,
+          "peak_reserved_gib": 5.904296875
+        },
+        {
+          "seconds": 1.1704827199999954,
+          "peak_allocated_gib": 5.5137529373168945,
+          "peak_reserved_gib": 5.904296875
+        }
+      ],
+      "inference_seconds": 1.2073020589999715,
+      "peak_allocated_gib": 5.5142717361450195,
+      "pipeline_seconds": 2.637860142999898,
+      "feasible_time_budgets": [],
+      "pose": {
+        "rotation_mean_deg": 19.659527454491826,
+        "translation_direction_mean_deg": 26.783311717336332,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 29.308701618251156,
+            "translation_direction_deg": 60.6526869704317
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 1.4802616739417993,
+            "translation_direction_deg": 1.0200142127685166
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 28.18961907128253,
+            "translation_direction_deg": 18.677233968808782
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 12.449108957083032,
+        "abs_rel": 0.07287125666411846,
+        "delta_1_25": 0.9961056183734079,
+        "queries": [
+          {
+            "abs_rel": 0.15144666644538904,
+            "delta_1_25": 0.9964428207470076,
+            "valid_pixels": 20803
+          },
+          {
+            "abs_rel": 0.04110681267372701,
+            "delta_1_25": 0.9930908231959372,
+            "valid_pixels": 16934
+          },
+          {
+            "abs_rel": 0.02606029087323935,
+            "delta_1_25": 0.998783211177279,
+            "valid_pixels": 69856
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "19",
+        "38",
+        "17",
+        "10",
+        "36",
+        "3",
+        "20"
+      ],
+      "query_ids": [
+        "1",
+        "19",
+        "38"
+      ],
+      "views": 8,
+      "long_edge": 224,
+      "seed": 0,
+      "id": "5062b2bf4f4b",
+      "scene": "courtyard",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 2.809224771000004,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 0.4318039069999031,
+          "peak_allocated_gib": 4.774620532989502,
+          "peak_reserved_gib": 5.0
+        },
+        {
+          "seconds": 0.4245057050000014,
+          "peak_allocated_gib": 4.774620532989502,
+          "peak_reserved_gib": 5.0
+        },
+        {
+          "seconds": 0.4244322380000085,
+          "peak_allocated_gib": 4.774620532989502,
+          "peak_reserved_gib": 5.0
+        }
+      ],
+      "inference_seconds": 0.4245057050000014,
+      "peak_allocated_gib": 4.774620532989502,
+      "pipeline_seconds": 3.233730476000005,
+      "feasible_time_budgets": [],
+      "pose": {
+        "rotation_mean_deg": 73.75856725447579,
+        "translation_direction_mean_deg": 54.89255997004077,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 108.75870988823577,
+            "translation_direction_deg": 121.27926913557987
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 7.734788043555695,
+            "translation_direction_deg": 17.725531277123515
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 104.7822038316359,
+            "translation_direction_deg": 25.672879497418933
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 11.495282965333574,
+        "abs_rel": 0.44597441682168854,
+        "delta_1_25": 0.66548741027181,
+        "queries": [
+          {
+            "abs_rel": 1.2185281344635794,
+            "delta_1_25": 0.0,
+            "valid_pixels": 20803
+          },
+          {
+            "abs_rel": 0.06191527866052919,
+            "delta_1_25": 0.9971064131333413,
+            "valid_pixels": 16934
+          },
+          {
+            "abs_rel": 0.057479837340956914,
+            "delta_1_25": 0.9993558176820889,
+            "valid_pixels": 69856
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "19",
+        "38",
+        "17",
+        "10",
+        "36",
+        "3",
+        "20"
+      ],
+      "query_ids": [
+        "1",
+        "19",
+        "38"
+      ],
+      "views": 8,
+      "long_edge": 336,
+      "seed": 0,
+      "id": "4880ac839612",
+      "scene": "courtyard",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 2.7090394419999484,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 0.9612131810000619,
+          "peak_allocated_gib": 5.329224109649658,
+          "peak_reserved_gib": 5.69140625
+        },
+        {
+          "seconds": 0.9598203650000414,
+          "peak_allocated_gib": 5.329224109649658,
+          "peak_reserved_gib": 5.69140625
+        },
+        {
+          "seconds": 1.040896005000036,
+          "peak_allocated_gib": 5.329224109649658,
+          "peak_reserved_gib": 5.69140625
+        }
+      ],
+      "inference_seconds": 0.9612131810000619,
+      "peak_allocated_gib": 5.329224109649658,
+      "pipeline_seconds": 3.6702526230000103,
+      "feasible_time_budgets": [],
+      "pose": {
+        "rotation_mean_deg": 16.628302478483537,
+        "translation_direction_mean_deg": 41.92988988329859,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 23.879647999925844,
+            "translation_direction_deg": 96.4322512398806
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 4.864877562623945,
+            "translation_direction_deg": 9.009426629338503
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 21.14038187290082,
+            "translation_direction_deg": 20.347991780676665
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 10.453202275837942,
+        "abs_rel": 0.1086668175027589,
+        "delta_1_25": 0.8447206288663763,
+        "queries": [
+          {
+            "abs_rel": 0.2620463408514586,
+            "delta_1_25": 0.5364130173532664,
+            "valid_pixels": 20803
+          },
+          {
+            "abs_rel": 0.03869844992493954,
+            "delta_1_25": 0.9984646273768749,
+            "valid_pixels": 16934
+          },
+          {
+            "abs_rel": 0.02525566173187852,
+            "delta_1_25": 0.9992842418689877,
+            "valid_pixels": 69856
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "19",
+        "38",
+        "17",
+        "10",
+        "36",
+        "3",
+        "20"
+      ],
+      "query_ids": [
+        "1",
+        "19",
+        "38"
+      ],
+      "views": 8,
+      "long_edge": 518,
+      "seed": 0,
+      "id": "71b0a1a6d2bb",
+      "scene": "courtyard",
+      "depth_status": "not_available",
+      "pose_status": "not_available",
+      "preprocessing_seconds": 2.8563228680000066,
+      "status": "oom_under_declared_cap"
+    },
+    {
+      "view_ids": [
+        "1",
+        "19",
+        "38",
+        "17",
+        "10",
+        "36",
+        "3",
+        "20",
+        "15",
+        "30",
+        "23",
+        "11"
+      ],
+      "query_ids": [
+        "1",
+        "19",
+        "38"
+      ],
+      "views": 12,
+      "long_edge": 224,
+      "seed": 0,
+      "id": "651e0e0a4f97",
+      "scene": "courtyard",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 4.06579864899993,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 0.6638212340000109,
+          "peak_allocated_gib": 5.0014472007751465,
+          "peak_reserved_gib": 5.154296875
+        },
+        {
+          "seconds": 0.66553972600002,
+          "peak_allocated_gib": 5.0014472007751465,
+          "peak_reserved_gib": 5.154296875
+        },
+        {
+          "seconds": 0.6451476500000126,
+          "peak_allocated_gib": 5.0014472007751465,
+          "peak_reserved_gib": 5.154296875
+        }
+      ],
+      "inference_seconds": 0.6638212340000109,
+      "peak_allocated_gib": 5.0014472007751465,
+      "pipeline_seconds": 4.729619882999941,
+      "feasible_time_budgets": [],
+      "pose": {
+        "rotation_mean_deg": 36.53625493534856,
+        "translation_direction_mean_deg": 50.44662950799273,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 52.59590255781954,
+            "translation_direction_deg": 118.76416231185566
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 5.885016674052235,
+            "translation_direction_deg": 19.580392810225447
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 51.1278455741739,
+            "translation_direction_deg": 12.995333401897124
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 11.207628527467449,
+        "abs_rel": 0.4280463705204858,
+        "delta_1_25": 0.6650698663794622,
+        "queries": [
+          {
+            "abs_rel": 1.1605062982524743,
+            "delta_1_25": 0.0,
+            "valid_pixels": 20803
+          },
+          {
+            "abs_rel": 0.07295996171741416,
+            "delta_1_25": 0.9959253572693988,
+            "valid_pixels": 16934
+          },
+          {
+            "abs_rel": 0.05067285159156883,
+            "delta_1_25": 0.9992842418689877,
+            "valid_pixels": 69856
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "19",
+        "38",
+        "17",
+        "10",
+        "36",
+        "3",
+        "20",
+        "15",
+        "30",
+        "23",
+        "11"
+      ],
+      "query_ids": [
+        "1",
+        "19",
+        "38"
+      ],
+      "views": 12,
+      "long_edge": 336,
+      "seed": 0,
+      "id": "75609ff47fbf",
+      "scene": "courtyard",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 5.38379119199999,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 1.5728269210000008,
+          "peak_allocated_gib": 5.836717128753662,
+          "peak_reserved_gib": 6.029296875
+        },
+        {
+          "seconds": 1.5979021050000028,
+          "peak_allocated_gib": 5.836717128753662,
+          "peak_reserved_gib": 6.029296875
+        },
+        {
+          "seconds": 1.468573450000008,
+          "peak_allocated_gib": 5.836717128753662,
+          "peak_reserved_gib": 6.029296875
+        }
+      ],
+      "inference_seconds": 1.5728269210000008,
+      "peak_allocated_gib": 5.836717128753662,
+      "pipeline_seconds": 6.9566181129999904,
+      "feasible_time_budgets": [],
+      "pose": {
+        "rotation_mean_deg": 10.353094912161927,
+        "translation_direction_mean_deg": 34.53699327149713,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 14.731738312165467,
+            "translation_direction_deg": 73.00265269159884
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 4.572616977762505,
+            "translation_direction_deg": 9.511046388096513
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 11.754929446557806,
+            "translation_direction_deg": 21.097280734796037
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 11.146577566446993,
+        "abs_rel": 0.11232971335396369,
+        "delta_1_25": 0.8421889427313638,
+        "queries": [
+          {
+            "abs_rel": 0.2608603263268482,
+            "delta_1_25": 0.5288179589482286,
+            "valid_pixels": 20803
+          },
+          {
+            "abs_rel": 0.04571464430004038,
+            "delta_1_25": 0.9984646273768749,
+            "valid_pixels": 16934
+          },
+          {
+            "abs_rel": 0.030414169435002508,
+            "delta_1_25": 0.9992842418689877,
+            "valid_pixels": 69856
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "19",
+        "38",
+        "17",
+        "10",
+        "36",
+        "3",
+        "20",
+        "15",
+        "30",
+        "23",
+        "11"
+      ],
+      "query_ids": [
+        "1",
+        "19",
+        "38"
+      ],
+      "views": 12,
+      "long_edge": 518,
+      "seed": 0,
+      "id": "510cfe5d8d0d",
+      "scene": "courtyard",
+      "depth_status": "not_available",
+      "pose_status": "not_available",
+      "preprocessing_seconds": 4.76797671099996,
+      "status": "oom_under_declared_cap"
+    },
+    {
+      "view_ids": [
+        "1",
+        "19",
+        "38",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "2",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "3",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "37",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "query_ids": [
+        "1",
+        "19",
+        "38"
+      ],
+      "views": 38,
+      "long_edge": 224,
+      "seed": 0,
+      "id": "f6dda5246b28",
+      "scene": "courtyard",
+      "depth_status": "not_available",
+      "pose_status": "not_available",
+      "preprocessing_seconds": 14.866554337000025,
+      "status": "oom_under_declared_cap"
+    },
+    {
+      "view_ids": [
+        "1",
+        "19",
+        "38",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "2",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "3",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "37",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "query_ids": [
+        "1",
+        "19",
+        "38"
+      ],
+      "views": 38,
+      "long_edge": 336,
+      "seed": 0,
+      "id": "29db0931f2bb",
+      "scene": "courtyard",
+      "depth_status": "not_available",
+      "pose_status": "not_available",
+      "preprocessing_seconds": 14.267712533000008,
+      "status": "oom_under_declared_cap"
+    },
+    {
+      "view_ids": [
+        "1",
+        "19",
+        "38",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "2",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "3",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "37",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "query_ids": [
+        "1",
+        "19",
+        "38"
+      ],
+      "views": 38,
+      "long_edge": 518,
+      "seed": 0,
+      "id": "159f3100337c",
+      "scene": "courtyard",
+      "depth_status": "not_available",
+      "pose_status": "not_available",
+      "preprocessing_seconds": 13.69005233100006,
+      "status": "oom_under_declared_cap"
+    },
+    {
+      "view_ids": [
+        "1",
+        "19",
+        "38",
+        "8"
+      ],
+      "query_ids": [
+        "1",
+        "19",
+        "38"
+      ],
+      "views": 4,
+      "long_edge": 224,
+      "seed": 1,
+      "id": "9b02d24c3b40",
+      "scene": "courtyard",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 1.2882366979999915,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 0.22921433400006208,
+          "peak_allocated_gib": 4.550633907318115,
+          "peak_reserved_gib": 4.716796875
+        },
+        {
+          "seconds": 0.24167697699999735,
+          "peak_allocated_gib": 4.550633907318115,
+          "peak_reserved_gib": 4.716796875
+        },
+        {
+          "seconds": 0.237508354000056,
+          "peak_allocated_gib": 4.550633907318115,
+          "peak_reserved_gib": 4.716796875
+        }
+      ],
+      "inference_seconds": 0.237508354000056,
+      "peak_allocated_gib": 4.550633907318115,
+      "pipeline_seconds": 1.5257450520000475,
+      "feasible_time_budgets": [
+        2.0
+      ],
+      "pose": {
+        "rotation_mean_deg": 120.72489963020455,
+        "translation_direction_mean_deg": 75.06719923908737,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 177.15204862230453,
+            "translation_direction_deg": 122.36897795671584
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 8.483471579140478,
+            "translation_direction_deg": 19.053308225400347
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 176.53917868916858,
+            "translation_direction_deg": 83.77931153514594
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 11.468730530470268,
+        "abs_rel": 0.47803683527370056,
+        "delta_1_25": 0.6642037587459044,
+        "queries": [
+          {
+            "abs_rel": 1.3213253393348634,
+            "delta_1_25": 0.0,
+            "valid_pixels": 20803
+          },
+          {
+            "abs_rel": 0.06449486473374764,
+            "delta_1_25": 0.9933270343687256,
+            "valid_pixels": 16934
+          },
+          {
+            "abs_rel": 0.04829030175249074,
+            "delta_1_25": 0.9992842418689877,
+            "valid_pixels": 69856
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "19",
+        "38",
+        "8"
+      ],
+      "query_ids": [
+        "1",
+        "19",
+        "38"
+      ],
+      "views": 4,
+      "long_edge": 336,
+      "seed": 1,
+      "id": "0403451008bb",
+      "scene": "courtyard",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 1.3337950909999563,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 0.47438590199999453,
+          "peak_allocated_gib": 4.825689792633057,
+          "peak_reserved_gib": 5.232421875
+        },
+        {
+          "seconds": 0.45912465099991095,
+          "peak_allocated_gib": 4.825689792633057,
+          "peak_reserved_gib": 5.232421875
+        },
+        {
+          "seconds": 0.4653402689998529,
+          "peak_allocated_gib": 4.825689792633057,
+          "peak_reserved_gib": 5.232421875
+        }
+      ],
+      "inference_seconds": 0.4653402689998529,
+      "peak_allocated_gib": 4.825689792633057,
+      "pipeline_seconds": 1.7991353599998092,
+      "feasible_time_budgets": [
+        2.0
+      ],
+      "pose": {
+        "rotation_mean_deg": 17.509968881765975,
+        "translation_direction_mean_deg": 35.72410694335516,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 25.346181131201895,
+            "translation_direction_deg": 80.94662054561162
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 6.383925004277368,
+            "translation_direction_deg": 7.978126004163292
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 20.799800509818656,
+            "translation_direction_deg": 18.247574280290557
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 9.859651344993264,
+        "abs_rel": 0.13572678629966597,
+        "delta_1_25": 0.7159347057911494,
+        "queries": [
+          {
+            "abs_rel": 0.3166576252585331,
+            "delta_1_25": 0.1496418785752055,
+            "valid_pixels": 20803
+          },
+          {
+            "abs_rel": 0.06838059740847949,
+            "delta_1_25": 0.9988779969292547,
+            "valid_pixels": 16934
+          },
+          {
+            "abs_rel": 0.02214213623198528,
+            "delta_1_25": 0.9992842418689877,
+            "valid_pixels": 69856
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "19",
+        "38",
+        "8"
+      ],
+      "query_ids": [
+        "1",
+        "19",
+        "38"
+      ],
+      "views": 4,
+      "long_edge": 518,
+      "seed": 1,
+      "id": "3b9a319b112b",
+      "scene": "courtyard",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 1.4702721230000861,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 1.2371683300000313,
+          "peak_allocated_gib": 5.5142717361450195,
+          "peak_reserved_gib": 5.775390625
+        },
+        {
+          "seconds": 1.238531944999977,
+          "peak_allocated_gib": 5.5137529373168945,
+          "peak_reserved_gib": 5.904296875
+        },
+        {
+          "seconds": 1.195923675999893,
+          "peak_allocated_gib": 5.5137529373168945,
+          "peak_reserved_gib": 5.904296875
+        }
+      ],
+      "inference_seconds": 1.2371683300000313,
+      "peak_allocated_gib": 5.5142717361450195,
+      "pipeline_seconds": 2.7074404530001175,
+      "feasible_time_budgets": [],
+      "pose": {
+        "rotation_mean_deg": 6.9841810693814494,
+        "translation_direction_mean_deg": 22.92629526796895,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 9.563669075340538,
+            "translation_direction_deg": 62.367845942438024
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 1.1716809167844904,
+            "translation_direction_deg": 1.1992175071562705
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 10.21719321601932,
+            "translation_direction_deg": 5.211822354312557
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 9.791002045312885,
+        "abs_rel": 0.07546385131179283,
+        "delta_1_25": 0.9986921630984563,
+        "queries": [
+          {
+            "abs_rel": 0.11830066419938683,
+            "delta_1_25": 0.9987982502523675,
+            "valid_pixels": 20803
+          },
+          {
+            "abs_rel": 0.08897096960515744,
+            "delta_1_25": 0.9980512578244951,
+            "valid_pixels": 16934
+          },
+          {
+            "abs_rel": 0.019119920130834214,
+            "delta_1_25": 0.9992269812185066,
+            "valid_pixels": 69856
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "19",
+        "38",
+        "8",
+        "31",
+        "12",
+        "4",
+        "29"
+      ],
+      "query_ids": [
+        "1",
+        "19",
+        "38"
+      ],
+      "views": 8,
+      "long_edge": 224,
+      "seed": 1,
+      "id": "527b1eb1b40a",
+      "scene": "courtyard",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 2.7073467230000006,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 0.4516739729999699,
+          "peak_allocated_gib": 4.774620532989502,
+          "peak_reserved_gib": 5.0
+        },
+        {
+          "seconds": 0.4351590560002023,
+          "peak_allocated_gib": 4.774620532989502,
+          "peak_reserved_gib": 5.0
+        },
+        {
+          "seconds": 0.44585826499996983,
+          "peak_allocated_gib": 4.774620532989502,
+          "peak_reserved_gib": 5.0
+        }
+      ],
+      "inference_seconds": 0.44585826499996983,
+      "peak_allocated_gib": 4.774620532989502,
+      "pipeline_seconds": 3.1532049879999704,
+      "feasible_time_budgets": [],
+      "pose": {
+        "rotation_mean_deg": 30.623648363518196,
+        "translation_direction_mean_deg": 48.71901574306616,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 43.52882428043451,
+            "translation_direction_deg": 108.91235971261695
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 7.880545891464761,
+            "translation_direction_deg": 19.89380616498646
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 40.46157491865531,
+            "translation_direction_deg": 17.350881351595074
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 10.999543309571502,
+        "abs_rel": 0.4122097545806184,
+        "delta_1_25": 0.6633537657440526,
+        "queries": [
+          {
+            "abs_rel": 1.1214786102715877,
+            "delta_1_25": 0.0,
+            "valid_pixels": 20803
+          },
+          {
+            "abs_rel": 0.07266437479237958,
+            "delta_1_25": 0.9913782921932207,
+            "valid_pixels": 16934
+          },
+          {
+            "abs_rel": 0.04248627867788796,
+            "delta_1_25": 0.9986830050389373,
+            "valid_pixels": 69856
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "19",
+        "38",
+        "8",
+        "31",
+        "12",
+        "4",
+        "29"
+      ],
+      "query_ids": [
+        "1",
+        "19",
+        "38"
+      ],
+      "views": 8,
+      "long_edge": 336,
+      "seed": 1,
+      "id": "1336cdd77b5d",
+      "scene": "courtyard",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 2.761821677999933,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 0.9731148700000176,
+          "peak_allocated_gib": 5.329224109649658,
+          "peak_reserved_gib": 5.69140625
+        },
+        {
+          "seconds": 0.9505797640001674,
+          "peak_allocated_gib": 5.329224109649658,
+          "peak_reserved_gib": 5.69140625
+        },
+        {
+          "seconds": 0.9576477600000999,
+          "peak_allocated_gib": 5.329224109649658,
+          "peak_reserved_gib": 5.69140625
+        }
+      ],
+      "inference_seconds": 0.9576477600000999,
+      "peak_allocated_gib": 5.329224109649658,
+      "pipeline_seconds": 3.719469438000033,
+      "feasible_time_budgets": [],
+      "pose": {
+        "rotation_mean_deg": 8.661610393595778,
+        "translation_direction_mean_deg": 39.13256181912613,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 11.317459387353582,
+            "translation_direction_deg": 83.57047124645167
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 5.458470814883551,
+            "translation_direction_deg": 9.267312338261714
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 9.208900978550195,
+            "translation_direction_deg": 24.55990187266501
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 9.461440499414795,
+        "abs_rel": 0.10086969380829107,
+        "delta_1_25": 0.8775297197170034,
+        "queries": [
+          {
+            "abs_rel": 0.22190537959383988,
+            "delta_1_25": 0.6342354468105562,
+            "valid_pixels": 20803
+          },
+          {
+            "abs_rel": 0.06124058791688835,
+            "delta_1_25": 0.9990551553088461,
+            "valid_pixels": 16934
+          },
+          {
+            "abs_rel": 0.01946311391414495,
+            "delta_1_25": 0.9992985570316079,
+            "valid_pixels": 69856
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "19",
+        "38",
+        "8",
+        "31",
+        "12",
+        "4",
+        "29"
+      ],
+      "query_ids": [
+        "1",
+        "19",
+        "38"
+      ],
+      "views": 8,
+      "long_edge": 518,
+      "seed": 1,
+      "id": "f06ef8d311e3",
+      "scene": "courtyard",
+      "depth_status": "not_available",
+      "pose_status": "not_available",
+      "preprocessing_seconds": 2.7281010660001357,
+      "status": "oom_under_declared_cap"
+    },
+    {
+      "view_ids": [
+        "1",
+        "19",
+        "38",
+        "8",
+        "31",
+        "12",
+        "4",
+        "29",
+        "35",
+        "32",
+        "27",
+        "7"
+      ],
+      "query_ids": [
+        "1",
+        "19",
+        "38"
+      ],
+      "views": 12,
+      "long_edge": 224,
+      "seed": 1,
+      "id": "7637373a7067",
+      "scene": "courtyard",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 4.396709932000022,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 0.6460770109999885,
+          "peak_allocated_gib": 5.0014472007751465,
+          "peak_reserved_gib": 5.154296875
+        },
+        {
+          "seconds": 0.6639666510000097,
+          "peak_allocated_gib": 5.0014472007751465,
+          "peak_reserved_gib": 5.154296875
+        },
+        {
+          "seconds": 0.6783345870001085,
+          "peak_allocated_gib": 5.0014472007751465,
+          "peak_reserved_gib": 5.154296875
+        }
+      ],
+      "inference_seconds": 0.6639666510000097,
+      "peak_allocated_gib": 5.0014472007751465,
+      "pipeline_seconds": 5.060676583000031,
+      "feasible_time_budgets": [],
+      "pose": {
+        "rotation_mean_deg": 31.331920275943272,
+        "translation_direction_mean_deg": 48.89530777408847,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 45.08840096397877,
+            "translation_direction_deg": 110.26246934038558
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 6.870767880911838,
+            "translation_direction_deg": 19.622818645281498
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 42.0365919829392,
+            "translation_direction_deg": 16.80063533659834
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 10.923901059803704,
+        "abs_rel": 0.35683789710571395,
+        "delta_1_25": 0.663264305135638,
+        "queries": [
+          {
+            "abs_rel": 0.9557264046481067,
+            "delta_1_25": 0.0,
+            "valid_pixels": 20803
+          },
+          {
+            "abs_rel": 0.0752765578356865,
+            "delta_1_25": 0.9919688201251919,
+            "valid_pixels": 16934
+          },
+          {
+            "abs_rel": 0.03951072883334862,
+            "delta_1_25": 0.9978240952817224,
+            "valid_pixels": 69856
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "19",
+        "38",
+        "8",
+        "31",
+        "12",
+        "4",
+        "29",
+        "35",
+        "32",
+        "27",
+        "7"
+      ],
+      "query_ids": [
+        "1",
+        "19",
+        "38"
+      ],
+      "views": 12,
+      "long_edge": 336,
+      "seed": 1,
+      "id": "22e6a11fcabb",
+      "scene": "courtyard",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 4.253591336999989,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 1.5456295270000737,
+          "peak_allocated_gib": 5.836717128753662,
+          "peak_reserved_gib": 6.029296875
+        },
+        {
+          "seconds": 1.5297532239999327,
+          "peak_allocated_gib": 5.836717128753662,
+          "peak_reserved_gib": 6.029296875
+        },
+        {
+          "seconds": 1.4802924370001165,
+          "peak_allocated_gib": 5.836717128753662,
+          "peak_reserved_gib": 6.029296875
+        }
+      ],
+      "inference_seconds": 1.5297532239999327,
+      "peak_allocated_gib": 5.836717128753662,
+      "pipeline_seconds": 5.783344560999922,
+      "feasible_time_budgets": [],
+      "pose": {
+        "rotation_mean_deg": 11.012503252137115,
+        "translation_direction_mean_deg": 33.08292617741528,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 15.528999257039153,
+            "translation_direction_deg": 68.41062637971625
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 6.838444041852267,
+            "translation_direction_deg": 9.336591286288167
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 10.670066457519924,
+            "translation_direction_deg": 21.501560866241412
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 9.868898831985717,
+        "abs_rel": 0.06579197807124164,
+        "delta_1_25": 0.9951299788820175,
+        "queries": [
+          {
+            "abs_rel": 0.129573450354541,
+            "delta_1_25": 0.9872133826851897,
+            "valid_pixels": 20803
+          },
+          {
+            "abs_rel": 0.041472544862178586,
+            "delta_1_25": 0.9988779969292547,
+            "valid_pixels": 16934
+          },
+          {
+            "abs_rel": 0.026329938997005368,
+            "delta_1_25": 0.9992985570316079,
+            "valid_pixels": 69856
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "19",
+        "38",
+        "8",
+        "31",
+        "12",
+        "4",
+        "29",
+        "35",
+        "32",
+        "27",
+        "7"
+      ],
+      "query_ids": [
+        "1",
+        "19",
+        "38"
+      ],
+      "views": 12,
+      "long_edge": 518,
+      "seed": 1,
+      "id": "5f3c999777b8",
+      "scene": "courtyard",
+      "depth_status": "not_available",
+      "pose_status": "not_available",
+      "preprocessing_seconds": 4.380799044000014,
+      "status": "oom_under_declared_cap"
+    },
+    {
+      "view_ids": [
+        "1",
+        "19",
+        "38",
+        "25"
+      ],
+      "query_ids": [
+        "1",
+        "19",
+        "38"
+      ],
+      "views": 4,
+      "long_edge": 224,
+      "seed": 2,
+      "id": "08acf99f10de",
+      "scene": "courtyard",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 1.3593355759999213,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 0.2623268929999085,
+          "peak_allocated_gib": 4.550633907318115,
+          "peak_reserved_gib": 4.716796875
+        },
+        {
+          "seconds": 0.3133602850000443,
+          "peak_allocated_gib": 4.550633907318115,
+          "peak_reserved_gib": 4.716796875
+        },
+        {
+          "seconds": 0.24913787600007709,
+          "peak_allocated_gib": 4.550633907318115,
+          "peak_reserved_gib": 4.716796875
+        }
+      ],
+      "inference_seconds": 0.2623268929999085,
+      "peak_allocated_gib": 4.550633907318115,
+      "pipeline_seconds": 1.6216624689998298,
+      "feasible_time_budgets": [
+        2.0
+      ],
+      "pose": {
+        "rotation_mean_deg": 66.36571086747914,
+        "translation_direction_mean_deg": 49.18145841701284,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 98.4670596596904,
+            "translation_direction_deg": 126.42599527623885
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 13.491124928955665,
+            "translation_direction_deg": 12.980922518622002
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 87.13894801379135,
+            "translation_direction_deg": 8.137457456177694
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 10.002439733539795,
+        "abs_rel": 0.35227687427670173,
+        "delta_1_25": 0.6620629456472825,
+        "queries": [
+          {
+            "abs_rel": 0.9380738416334635,
+            "delta_1_25": 0.0,
+            "valid_pixels": 20803
+          },
+          {
+            "abs_rel": 0.07352488887237654,
+            "delta_1_25": 0.9868902799102398,
+            "valid_pixels": 16934
+          },
+          {
+            "abs_rel": 0.04523189232426523,
+            "delta_1_25": 0.9992985570316079,
+            "valid_pixels": 69856
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "19",
+        "38",
+        "25"
+      ],
+      "query_ids": [
+        "1",
+        "19",
+        "38"
+      ],
+      "views": 4,
+      "long_edge": 336,
+      "seed": 2,
+      "id": "cefa49a3c766",
+      "scene": "courtyard",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 1.4180540059999203,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 0.4744742850000421,
+          "peak_allocated_gib": 4.825689792633057,
+          "peak_reserved_gib": 5.232421875
+        },
+        {
+          "seconds": 0.4963163530001111,
+          "peak_allocated_gib": 4.825689792633057,
+          "peak_reserved_gib": 5.232421875
+        },
+        {
+          "seconds": 0.5022508370000196,
+          "peak_allocated_gib": 4.825689792633057,
+          "peak_reserved_gib": 5.232421875
+        }
+      ],
+      "inference_seconds": 0.4963163530001111,
+      "peak_allocated_gib": 4.825689792633057,
+      "pipeline_seconds": 1.9143703590000314,
+      "feasible_time_budgets": [
+        2.0
+      ],
+      "pose": {
+        "rotation_mean_deg": 12.195832378596862,
+        "translation_direction_mean_deg": 36.05129894122327,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 16.924557234199913,
+            "translation_direction_deg": 77.57016837610989
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 7.44262435828471,
+            "translation_direction_deg": 8.217845582740992
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 12.220315543305963,
+            "translation_direction_deg": 22.365882864818932
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 9.683985272724284,
+        "abs_rel": 0.06073925054810392,
+        "delta_1_25": 0.995317218314962,
+        "queries": [
+          {
+            "abs_rel": 0.10565016508115957,
+            "delta_1_25": 0.987597942604432,
+            "valid_pixels": 20803
+          },
+          {
+            "abs_rel": 0.052390856058847475,
+            "delta_1_25": 0.9990551553088461,
+            "valid_pixels": 16934
+          },
+          {
+            "abs_rel": 0.024176730504304713,
+            "delta_1_25": 0.9992985570316079,
+            "valid_pixels": 69856
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "19",
+        "38",
+        "25"
+      ],
+      "query_ids": [
+        "1",
+        "19",
+        "38"
+      ],
+      "views": 4,
+      "long_edge": 518,
+      "seed": 2,
+      "id": "9e65e26c8ee7",
+      "scene": "courtyard",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 1.4831726969998726,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 1.266839617000187,
+          "peak_allocated_gib": 5.5142717361450195,
+          "peak_reserved_gib": 5.775390625
+        },
+        {
+          "seconds": 1.238878361000161,
+          "peak_allocated_gib": 5.5137529373168945,
+          "peak_reserved_gib": 5.904296875
+        },
+        {
+          "seconds": 1.2273716790000435,
+          "peak_allocated_gib": 5.5137529373168945,
+          "peak_reserved_gib": 5.904296875
+        }
+      ],
+      "inference_seconds": 1.238878361000161,
+      "peak_allocated_gib": 5.5142717361450195,
+      "pipeline_seconds": 2.7220510580000337,
+      "feasible_time_budgets": [],
+      "pose": {
+        "rotation_mean_deg": 8.492602173697348,
+        "translation_direction_mean_deg": 19.314596641761693,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 12.476387976523242,
+            "translation_direction_deg": 46.470928543459756
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 1.4834966811443084,
+            "translation_direction_deg": 0.4416063952782749
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 11.51792186342449,
+            "translation_direction_deg": 11.031254986547038
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 10.712684583267,
+        "abs_rel": 0.04176184504292559,
+        "delta_1_25": 0.9989716725402767,
+        "queries": [
+          {
+            "abs_rel": 0.04322533218584024,
+            "delta_1_25": 0.9989424602220833,
+            "valid_pixels": 20803
+          },
+          {
+            "abs_rel": 0.06179742712696917,
+            "delta_1_25": 0.9987598913428605,
+            "valid_pixels": 16934
+          },
+          {
+            "abs_rel": 0.02026277581596736,
+            "delta_1_25": 0.9992126660558864,
+            "valid_pixels": 69856
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "19",
+        "38",
+        "25",
+        "36",
+        "31",
+        "3",
+        "26"
+      ],
+      "query_ids": [
+        "1",
+        "19",
+        "38"
+      ],
+      "views": 8,
+      "long_edge": 224,
+      "seed": 2,
+      "id": "ce46b4adafed",
+      "scene": "courtyard",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 2.830699749000132,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 0.42916531600008057,
+          "peak_allocated_gib": 4.774620532989502,
+          "peak_reserved_gib": 5.0
+        },
+        {
+          "seconds": 0.4492753619999803,
+          "peak_allocated_gib": 4.774620532989502,
+          "peak_reserved_gib": 5.0
+        },
+        {
+          "seconds": 0.46394977699992523,
+          "peak_allocated_gib": 4.774620532989502,
+          "peak_reserved_gib": 5.0
+        }
+      ],
+      "inference_seconds": 0.4492753619999803,
+      "peak_allocated_gib": 4.774620532989502,
+      "pipeline_seconds": 3.2799751110001125,
+      "feasible_time_budgets": [],
+      "pose": {
+        "rotation_mean_deg": 46.47369779942658,
+        "translation_direction_mean_deg": 47.627118779696225,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 68.44532068531484,
+            "translation_direction_deg": 118.9584320830527
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 13.786718921576734,
+            "translation_direction_deg": 13.08221439150994
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 57.18905379138816,
+            "translation_direction_deg": 10.840709864526035
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 11.099270495489996,
+        "abs_rel": 0.38246486398378704,
+        "delta_1_25": 0.6653955528134045,
+        "queries": [
+          {
+            "abs_rel": 1.0369461944906722,
+            "delta_1_25": 0.0,
+            "valid_pixels": 20803
+          },
+          {
+            "abs_rel": 0.060962815885786864,
+            "delta_1_25": 0.996988307546947,
+            "valid_pixels": 16934
+          },
+          {
+            "abs_rel": 0.04948558157490198,
+            "delta_1_25": 0.9991983508932661,
+            "valid_pixels": 69856
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "19",
+        "38",
+        "25",
+        "36",
+        "31",
+        "3",
+        "26"
+      ],
+      "query_ids": [
+        "1",
+        "19",
+        "38"
+      ],
+      "views": 8,
+      "long_edge": 336,
+      "seed": 2,
+      "id": "ed5ef029d4bf",
+      "scene": "courtyard",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 2.7956637009999667,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 0.9641498900000443,
+          "peak_allocated_gib": 5.329224109649658,
+          "peak_reserved_gib": 5.69140625
+        },
+        {
+          "seconds": 0.9237184300000081,
+          "peak_allocated_gib": 5.329224109649658,
+          "peak_reserved_gib": 5.69140625
+        },
+        {
+          "seconds": 0.9667970620000688,
+          "peak_allocated_gib": 5.329224109649658,
+          "peak_reserved_gib": 5.69140625
+        }
+      ],
+      "inference_seconds": 0.9641498900000443,
+      "peak_allocated_gib": 5.329224109649658,
+      "pipeline_seconds": 3.759813591000011,
+      "feasible_time_budgets": [],
+      "pose": {
+        "rotation_mean_deg": 10.565597494414087,
+        "translation_direction_mean_deg": 29.6825893737969,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 14.635214316529227,
+            "translation_direction_deg": 57.773348116520665
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 6.949460952094122,
+            "translation_direction_deg": 9.084623108322749
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 10.112117214618909,
+            "translation_direction_deg": 22.189796896547293
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 10.514237766965215,
+        "abs_rel": 0.06522692453344532,
+        "delta_1_25": 0.9979766671820909,
+        "queries": [
+          {
+            "abs_rel": 0.11990945672038776,
+            "delta_1_25": 0.9968754506561553,
+            "valid_pixels": 20803
+          },
+          {
+            "abs_rel": 0.05425766326887529,
+            "delta_1_25": 0.9977559938585095,
+            "valid_pixels": 16934
+          },
+          {
+            "abs_rel": 0.0215136536110729,
+            "delta_1_25": 0.9992985570316079,
+            "valid_pixels": 69856
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "19",
+        "38",
+        "25",
+        "36",
+        "31",
+        "3",
+        "26"
+      ],
+      "query_ids": [
+        "1",
+        "19",
+        "38"
+      ],
+      "views": 8,
+      "long_edge": 518,
+      "seed": 2,
+      "id": "6e90f2dd209f",
+      "scene": "courtyard",
+      "depth_status": "not_available",
+      "pose_status": "not_available",
+      "preprocessing_seconds": 2.913953829000093,
+      "status": "oom_under_declared_cap"
+    },
+    {
+      "view_ids": [
+        "1",
+        "19",
+        "38",
+        "25",
+        "36",
+        "31",
+        "3",
+        "26",
+        "9",
+        "12",
+        "27",
+        "5"
+      ],
+      "query_ids": [
+        "1",
+        "19",
+        "38"
+      ],
+      "views": 12,
+      "long_edge": 224,
+      "seed": 2,
+      "id": "8523257761f8",
+      "scene": "courtyard",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 4.021936404000144,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 0.6474294499998905,
+          "peak_allocated_gib": 5.0014472007751465,
+          "peak_reserved_gib": 5.154296875
+        },
+        {
+          "seconds": 0.6812840350000897,
+          "peak_allocated_gib": 5.0014472007751465,
+          "peak_reserved_gib": 5.154296875
+        },
+        {
+          "seconds": 0.7112635440000759,
+          "peak_allocated_gib": 5.0014472007751465,
+          "peak_reserved_gib": 5.154296875
+        }
+      ],
+      "inference_seconds": 0.6812840350000897,
+      "peak_allocated_gib": 5.0014472007751465,
+      "pipeline_seconds": 4.7032204390002335,
+      "feasible_time_budgets": [],
+      "pose": {
+        "rotation_mean_deg": 40.95146316952947,
+        "translation_direction_mean_deg": 49.675779274691195,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 59.62881998193208,
+            "translation_direction_deg": 120.2371820119291
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 12.108363830482599,
+            "translation_direction_deg": 14.199687626093326
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 51.11720569617371,
+            "translation_direction_deg": 14.59046818605118
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 10.992907376028281,
+        "abs_rel": 0.3571238899815265,
+        "delta_1_25": 0.6647877447933949,
+        "queries": [
+          {
+            "abs_rel": 0.9597533637869468,
+            "delta_1_25": 0.0,
+            "valid_pixels": 20803
+          },
+          {
+            "abs_rel": 0.06126550591695552,
+            "delta_1_25": 0.9963387268217787,
+            "valid_pixels": 16934
+          },
+          {
+            "abs_rel": 0.050352800240677134,
+            "delta_1_25": 0.9980245075584059,
+            "valid_pixels": 69856
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "19",
+        "38",
+        "25",
+        "36",
+        "31",
+        "3",
+        "26",
+        "9",
+        "12",
+        "27",
+        "5"
+      ],
+      "query_ids": [
+        "1",
+        "19",
+        "38"
+      ],
+      "views": 12,
+      "long_edge": 336,
+      "seed": 2,
+      "id": "2574099192e1",
+      "scene": "courtyard",
+      "depth_status": "evaluated",
+      "pose_status": "evaluated",
+      "preprocessing_seconds": 4.110993452999992,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 1.5726614469999731,
+          "peak_allocated_gib": 5.836717128753662,
+          "peak_reserved_gib": 6.029296875
+        },
+        {
+          "seconds": 1.525292036999872,
+          "peak_allocated_gib": 5.836717128753662,
+          "peak_reserved_gib": 6.029296875
+        },
+        {
+          "seconds": 1.4874341830000049,
+          "peak_allocated_gib": 5.836717128753662,
+          "peak_reserved_gib": 6.029296875
+        }
+      ],
+      "inference_seconds": 1.525292036999872,
+      "peak_allocated_gib": 5.836717128753662,
+      "pipeline_seconds": 5.636285489999864,
+      "feasible_time_budgets": [],
+      "pose": {
+        "rotation_mean_deg": 10.382996984791333,
+        "translation_direction_mean_deg": 34.34499482217799,
+        "degenerate_translation_pairs": 0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "rotation_deg": 14.490337363415373,
+            "translation_direction_deg": 70.83338665131363
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "rotation_deg": 6.7633678488259905,
+            "translation_direction_deg": 8.96496723449046
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "rotation_deg": 9.895285742132636,
+            "translation_direction_deg": 23.23663058072986
+          }
+        ]
+      },
+      "depth": {
+        "shared_scale": 9.758512545980865,
+        "abs_rel": 0.06173497243684328,
+        "delta_1_25": 0.9986317662762433,
+        "queries": [
+          {
+            "abs_rel": 0.11407155275011689,
+            "delta_1_25": 0.9978368504542614,
+            "valid_pixels": 20803
+          },
+          {
+            "abs_rel": 0.03894922817440204,
+            "delta_1_25": 0.9987598913428605,
+            "valid_pixels": 16934
+          },
+          {
+            "abs_rel": 0.03218413638601092,
+            "delta_1_25": 0.9992985570316079,
+            "valid_pixels": 69856
+          }
+        ]
+      }
+    },
+    {
+      "view_ids": [
+        "1",
+        "19",
+        "38",
+        "25",
+        "36",
+        "31",
+        "3",
+        "26",
+        "9",
+        "12",
+        "27",
+        "5"
+      ],
+      "query_ids": [
+        "1",
+        "19",
+        "38"
+      ],
+      "views": 12,
+      "long_edge": 518,
+      "seed": 2,
+      "id": "1903655afcf6",
+      "scene": "courtyard",
+      "depth_status": "not_available",
+      "pose_status": "not_available",
+      "preprocessing_seconds": 4.258746241999916,
+      "status": "oom_under_declared_cap"
+    }
+  ]
+}

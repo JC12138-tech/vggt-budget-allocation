@@ -7,16 +7,16 @@
 在 WSL 项目根目录：
 
 ```bash
-export PYTHONPATH="$PWD/.linux-deps${PYTHONPATH:+:$PYTHONPATH}"
+export PYTHONPATH="$PWD/.linux-deps:$PWD/.data-deps${PYTHONPATH:+:$PYTHONPATH}"
 TASK_PYTHON=/home/junchif/miniconda3/envs/learning3d/bin/python
 "$TASK_PYTHON" -m vggt_budget doctor
 "$TASK_PYTHON" -m unittest discover -s tests -v
 ```
 
-`.linux-deps/` 是此前补充的局部依赖，不提交 Git；组员按新环境说明自行安装。在 PowerShell 项目目录也可启动：
+`.linux-deps/` 是推理局部依赖，`.data-deps/` 包含 py7zr 1.1.4、pycolmap 4.2.1 和固定 NumPy 1.26.4；均不提交 Git，未修改 conda 环境。组员按新环境说明自行安装。在 PowerShell 项目目录也可启动：
 
 ```powershell
-wsl -d Ubuntu --cd "$PWD" -- env PYTHONPATH=.linux-deps /home/junchif/miniconda3/envs/learning3d/bin/python -m vggt_budget doctor
+wsl -d Ubuntu --cd "$PWD" -- env PYTHONPATH=.linux-deps:.data-deps /home/junchif/miniconda3/envs/learning3d/bin/python -m vggt_budget doctor
 ```
 
 已测试：Python 3.10.21，torch 2.4.1+cu121，torchvision 0.19.1+cu121，NumPy 1.26.4，Pillow 12.3.0，safetensors 0.5.3，huggingface_hub 0.28.1，einops 0.8.1。GPU 为 RTX 4060 Laptop 8GB。
@@ -32,7 +32,7 @@ python3.10 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
 python -m pip install torch==2.4.1 torchvision==0.19.1 --index-url https://download.pytorch.org/whl/cu121
-python -m pip install -e '.[inference]'
+python -m pip install -e '.[inference,data]'
 python scripts/bootstrap.py --weights
 python -m vggt_budget doctor
 python -m unittest discover -s tests -v

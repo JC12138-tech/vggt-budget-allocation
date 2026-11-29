@@ -8,13 +8,14 @@ Junchi Fan and Chenzhe Zhang
 
 We study whether a fixed inference budget should be spent on more viewpoints or higher input resolution, and whether this choice depends on the scene. Eight views are not a prescribed target; higher resolution is not assumed to be better.
 
-**Status:** research protocol and Linux experiment setup are available. Local capacity tests passed on an RTX 4060 Laptop 8GB. Ground-truth geometry experiments and adaptive-policy gains remain unmeasured. The earlier RobustVGGT outlier-filtering pilot is supporting infrastructure, not the current objective.
+**Status:** the two-scene ETH3D development grid has completed on Linux / RTX 4060 Laptop 8GB: 44 valid geometry results and 16 OOM records across 60 configurations, plus 12 detail controls and 2 exact native-output repeat checks. Depth alignment is independently checked against provider RGB and camera geometry. Formal held-out evaluation and adaptive-policy gains remain unmeasured. See the [pilot report](docs/PILOT_RESULTS.md) and [decisions left open](docs/DECISIONS_PENDING.md).
 
 ## Start here
 
 - [Research setup, hypotheses, milestones and team tasks](docs/EXPERIMENT_SETUP.md)
 - [Literature and measured feasibility](proposal/VIEW_RESOLUTION_FEASIBILITY.md)
 - [Dataset preparation and ETH3D depth alignment](docs/DATA.md)
+- [Measured development results](docs/PILOT_RESULTS.md) and [fixed-canvas detail control](docs/DETAIL_CONTROL.md)
 - [Linux installation and existing WSL environment](docs/LINUX_SETUP.md)
 - [Current proposal PDF](proposal/main.pdf) and [LaTeX source](proposal/main.tex)
 - [Collaboration workflow](CONTRIBUTING.md)
@@ -28,7 +29,7 @@ python3.10 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
 python -m pip install torch==2.4.1 torchvision==0.19.1 --index-url https://download.pytorch.org/whl/cu121
-python -m pip install -e '.[inference]'
+python -m pip install -e '.[inference,data]'
 python scripts/bootstrap.py --weights
 python -m vggt_budget doctor
 python -m unittest discover -s tests -v
@@ -65,11 +66,11 @@ Initial grid: long edge **224 / 336 / 518**, **4 / 8 / 12 / all** views, seeds *
 ```text
 configs/       Declared grid, smoke configuration and proposed scene split
 vggt_budget/   Manifest import, deterministic plans, CUDA runner and metrics
-scripts/       Pinned source/weight bootstrap
+scripts/       Bootstrap, verified ETH3D preparation, controls and analysis
 tests/         Geometry, pixel mapping, depth-scale and sampling checks
 docs/          Research protocol, data and Linux setup
 proposal/      Current proposal, literature review and archived directions
-results/       Small curated measurement records
+results/       Small curated measurements and scientific figures
 pilot/         Earlier RobustVGGT reproduction and capacity probes
 data/          Local data/manifests (ignored)
 external/      Downloaded upstream source (ignored)

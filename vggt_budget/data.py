@@ -51,7 +51,7 @@ def import_eth3d(scene, cameras_path, images_path, image_root, query_count=3):
             "query_ids": [views[i]["id"] for i in query_indices], "views": views}
 
 
-def letterbox(image_path, long_edge):
+def letterbox(image_path, long_edge, detail_long_edge=None):
     """Resize directly from native RGB, preserve aspect, white-pad to a square.
 
     Pixel-center mapping is x'=(x+0.5)*scale_x-0.5+left (likewise y).
@@ -63,12 +63,20 @@ def letterbox(image_path, long_edge):
         factor = long_edge / max(width, height)
         new_w, new_h = max(1, round(width*factor)), max(1, round(height*factor))
         left, top = (long_edge-new_w)//2, (long_edge-new_h)//2
+        if detail_long_edge is not None:
+            if not 1 <= detail_long_edge < long_edge:
+                raise ValueError("Detail-control edge must be smaller than the input canvas")
+            low_scale = detail_long_edge / max(width, height)
+            image = image.resize((max(1, round(width*low_scale)), max(1, round(height*low_scale))),
+                                 Image.Resampling.BICUBIC)
         canvas = Image.new("RGB", (long_edge, long_edge), color=(255, 255, 255))
         canvas.paste(image.resize((new_w, new_h), Image.Resampling.BICUBIC), (left, top))
         pixels = np.asarray(canvas, dtype=np.float32).transpose(2, 0, 1) / 255.0
     transform = {"original_width": width, "original_height": height,
                  "resized_width": new_w, "resized_height": new_h,
                  "left": left, "top": top, "long_edge": long_edge}
+    if detail_long_edge is not None:
+        transform["detail_long_edge"] = detail_long_edge
     return pixels, transform
 
 

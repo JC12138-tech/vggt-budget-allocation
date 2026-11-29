@@ -1,6 +1,7 @@
 .venv/
 .cache/
 .linux-deps/
+.data-deps/
 checkpoints/
 external/
 __pycache__/

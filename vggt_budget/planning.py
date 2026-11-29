@@ -52,6 +52,9 @@ def make_plan(manifest, config, check_files=True):
         raise ValueError("Invalid configuration")
     if any(r < 112 or r % 14 for r in config["long_edges"]):
         raise ValueError("Resolutions must be multiples of 14 and at least 112")
+    detail = config.get("detail_long_edge")
+    if detail is not None and (not isinstance(detail, int) or detail < 1 or detail >= min(config["long_edges"])):
+        raise ValueError("Detail-control edge must be smaller than every input canvas")
     context = sorted(v["id"] for v in manifest["views"] if v["id"] not in queries)
     count = len(manifest["views"])
     configs, skipped, seen = [], [], set()
@@ -75,6 +78,8 @@ def make_plan(manifest, config, check_files=True):
                 seen.add(key)
                 setting = {"view_ids": selected, "query_ids": queries, "views": n,
                            "long_edge": resolution, "seed": seed}
+                if detail is not None:
+                    setting["detail_long_edge"] = detail
                 setting["id"] = fingerprint(setting)[:12]
                 configs.append(setting)
     if not configs:

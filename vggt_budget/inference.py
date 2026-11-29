@@ -106,7 +106,8 @@ def run_plan(plan, output, limit=None, weights=None, upstream=None):
         torch.cuda.empty_cache()
         row = {**setting, "scene": plan["scene"], "depth_status": "not_available", "pose_status": "not_available"}
         start = time.perf_counter()
-        loaded = [letterbox(lookup[i]["image"], setting["long_edge"]) for i in setting["view_ids"]]
+        loaded = [letterbox(lookup[i]["image"], setting["long_edge"], config.get("detail_long_edge"))
+                  for i in setting["view_ids"]]
         images = np.stack([x[0] for x in loaded])
         transforms = [x[1] for x in loaded]
         row["preprocessing_seconds"] = time.perf_counter()-start
