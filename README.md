@@ -19,6 +19,7 @@ The latest work is on `experiment/eth3d-pilot` in [PR #1](https://github.com/JC1
 ## Start here
 
 - **Results:** [Chinese explanation](docs/FORMAL_RESULTS_ZH.md) · [complete results index](results/formal_v1/README.md) · [budget CSV](results/formal_v1/policy_summary.csv) · [generated report](results/formal_v1/report.md)
+- **Poster visuals and real 3D outputs:** [six-scene point clouds, matched depth/error panels and offline viewer instructions](results/poster_visuals/README.md)
 - **Reproducibility:** [frozen protocol](docs/FORMAL_PROTOCOL.md) · [execution provenance](results/formal_v1/execution_provenance.json) · [decision record](docs/DECISIONS_PENDING.md)
 - **This computer:** [status/start/resume instructions](docs/RUN_FORMAL_ZH.md). The run is complete; no rerun is needed to read results.
 - [Research setup, hypotheses, milestones and team tasks](docs/EXPERIMENT_SETUP.md)

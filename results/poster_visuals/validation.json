@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-29",
+  "ply_files_verified": 6,
+  "exported_points": 2150736,
+  "prediction_and_ply_sha256_match_provenance": true,
+  "all_exported_coordinates_finite": true,
+  "official_geometry_cross_check": {
+    "implementation": "pinned RobustVGGT/vggt/utils/geometry.py:depth_to_world_coords_points",
+    "scenes": 6,
+    "views_per_scene": [0, 3, 7],
+    "pixel_sampling_stride_y_x": [11, 13],
+    "maximum_coordinate_difference": 1.13e-7
+  },
+  "budget_examples_share_query_ids_and_satisfy_2_second_cap": true,
+  "detail_examples_share_identical_view_ids_and_order": true,
+  "viewer_embedded_point_and_color_buffer_sizes_verified": true,
+  "viewer_javascript_syntax_check": "node --check passed",
+  "viewer_browser_interaction_test": "not performed: browser tool security policy blocks file URLs",
+  "three_figure_pdfs_rendered_and_visually_inspected": true,
+  "formal_publication_audit": "passed: 206 records, 200 valid plus 6 OOM, 360 policy slots, 36 controls, frozen source unchanged"
+}
