@@ -1,6 +1,6 @@
 # More Views or More Pixels? — Project setup v1
 
-确认方向：2026-11-28。成员：Junchi Fan / Chenzhe Zhang。主干：冻结 VGGT。运行：Linux + 8GB GPU。两个开发场景的完整主网格已完成，正式留出评价尚未开始。见 [pilot 结果](PILOT_RESULTS.md)；重要决策按用户要求[保留空白](DECISIONS_PENDING.md)。
+确认方向：2026-11-28。成员：Junchi Fan / Chenzhe Zhang。主干：冻结 VGGT。运行：Linux + 8GB GPU。两个开发场景的完整主网格已完成，正式留出评价尚未开始。见 [pilot 结果](PILOT_RESULTS.md)；2026-11-29 已按用户授权确认成本口径与评价范围，其余重要决策见[决定记录](DECISIONS_PENDING.md)。
 
 ## 科学问题
 
@@ -37,6 +37,8 @@ HD-VGGT/ReDT 已研究高分辨率与分辨率敏感性，DA-VGGT 已研究冗�
 诊断对照：将高清原图先缩小，再升回统一输入尺寸，区分细节损失与模型分辨率敏感性。ReDT 已用类似诊断，应引用，不能当作新提出的机制。
 
 ## 评价与预算约定
+
+2026-11-29 确认：主预算采用固定 camera+depth heads 的完整模型前向；另列传输、读图/缩放和 pipeline 时间。主指标为深度 AbsRel，辅助 delta1.25，相机增加 AUC@30 / AUC@5，范围为多视图几何预测。论文依据、与官方 benchmark 的区别及尚待实现的计时拆分/AUC 见 [EVALUATION_STANDARDS.md](EVALUATION_STANDARDS.md)。下述时间记录描述既有 pilot，不是重新定义旧结果。
 
 共同 query pairs 的相机 rotation / translation-direction error；共同 query 像素上的 depth AbsRel / delta1.25，整组共享尺度。不能让少图方法只评价更容易的区域。
 
