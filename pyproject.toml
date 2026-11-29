@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vggt-budget-allocation"
+version = "0.1.0"
+description = "More Views or More Pixels? A controlled compute-budget study of frozen VGGT."
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26,<3", "Pillow>=10"]
+
+[project.optional-dependencies]
+inference = ["safetensors==0.5.3", "huggingface-hub==0.28.1", "einops==0.8.1", "matplotlib>=3.8,<4"]
+
+[project.scripts]
+vggt-budget = "vggt_budget.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["vggt_budget*", "pilot*"]

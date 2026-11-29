@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "name": "demo-smoke-no-ground-truth",
+  "long_edges": [224],
+  "view_counts": [4],
+  "seeds": [0],
+  "query_count": 3,
+  "eval_long_edge": 518,
+  "time_budgets_seconds": [1.0],
+  "allocator_cap_gib": 6.25,
+  "warmups": 1,
+  "repeats": 3,
+  "precision": "fp32_weights_bf16_aggregator_fp32_heads",
+  "depth_alignment": "one_median_ratio_scale_for_all_queries"
+}

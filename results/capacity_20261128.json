@@ -1,0 +1,308 @@
+{
+  "status": "completed",
+  "scope": "capacity only; mixed-scene demo; no geometry ground truth",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch": "2.4.1+cu121",
+  "cuda": "12.1",
+  "upstream_commit": "a1dd6310c9447ca6d25cf4efbd5c46fb625d8a58",
+  "weight_revision": "860abec7937da0a4c03c41d3c269c366e82abdf9",
+  "free_before_loading_gib": 6.9326171875,
+  "allocator_cap_gib": 6.25,
+  "precision": "FP32 weights, BF16 aggregator autocast, FP32 camera/depth heads",
+  "implementation": "existing RobustVGGT fork; all aggregator layers retained until heads; head chunks=1",
+  "timing_scope": "preprocessed CPU tensor to GPU camera/depth/confidence; excludes model load, preprocessing, export, ground-truth evaluation",
+  "original_sizes": {
+    "1.jpeg": [
+      264,
+      191
+    ],
+    "2.jpeg": [
+      183,
+      275
+    ],
+    "3.jpeg": [
+      328,
+      153
+    ],
+    "4.jpeg": [
+      315,
+      160
+    ],
+    "5.jpeg": [
+      230,
+      219
+    ],
+    "6.jpeg": [
+      259,
+      194
+    ],
+    "7.jpeg": [
+      275,
+      183
+    ],
+    "8.jpeg": [
+      201,
+      251
+    ],
+    "9.jpeg": [
+      275,
+      183
+    ],
+    "10.jpeg": [
+      259,
+      194
+    ],
+    "11.jpeg": [
+      259,
+      194
+    ],
+    "12.jpeg": [
+      284,
+      177
+    ],
+    "13.jpeg": [
+      275,
+      183
+    ],
+    "14.jpeg": [
+      300,
+      168
+    ]
+  },
+  "official_preprocess_shape": [
+    14,
+    3,
+    518,
+    518
+  ],
+  "warmups_per_configuration": 1,
+  "measured_repeats": 3,
+  "configurations": [
+    {
+      "views": 4,
+      "height": 224,
+      "width": 224,
+      "patch_tokens": 1024,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 0.26721000999999944,
+          "peak_allocated_gib": 4.550588607788086,
+          "peak_reserved_gib": 4.734375,
+          "finite": true
+        },
+        {
+          "seconds": 0.2661797270000079,
+          "peak_allocated_gib": 4.550588607788086,
+          "peak_reserved_gib": 4.734375,
+          "finite": true
+        },
+        {
+          "seconds": 0.26510418299999117,
+          "peak_allocated_gib": 4.550588607788086,
+          "peak_reserved_gib": 4.734375,
+          "finite": true
+        }
+      ],
+      "median_seconds": 0.2661797270000079,
+      "peak_allocated_gib": 4.550588607788086,
+      "peak_reserved_gib": 4.734375,
+      "finite": true
+    },
+    {
+      "views": 8,
+      "height": 224,
+      "width": 224,
+      "patch_tokens": 2048,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 0.46797215000000847,
+          "peak_allocated_gib": 4.774575233459473,
+          "peak_reserved_gib": 5.0,
+          "finite": true
+        },
+        {
+          "seconds": 0.43950216100000716,
+          "peak_allocated_gib": 4.774575233459473,
+          "peak_reserved_gib": 5.0,
+          "finite": true
+        },
+        {
+          "seconds": 0.4233628850000031,
+          "peak_allocated_gib": 4.774575233459473,
+          "peak_reserved_gib": 5.0,
+          "finite": true
+        }
+      ],
+      "median_seconds": 0.43950216100000716,
+      "peak_allocated_gib": 4.774575233459473,
+      "peak_reserved_gib": 5.0,
+      "finite": true
+    },
+    {
+      "views": 14,
+      "height": 224,
+      "width": 224,
+      "patch_tokens": 3584,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 0.7649724249999963,
+          "peak_allocated_gib": 5.115320205688477,
+          "peak_reserved_gib": 5.271484375,
+          "finite": true
+        },
+        {
+          "seconds": 0.767114853999999,
+          "peak_allocated_gib": 5.115320205688477,
+          "peak_reserved_gib": 5.271484375,
+          "finite": true
+        },
+        {
+          "seconds": 0.7717369589999947,
+          "peak_allocated_gib": 5.115320205688477,
+          "peak_reserved_gib": 5.271484375,
+          "finite": true
+        }
+      ],
+      "median_seconds": 0.767114853999999,
+      "peak_allocated_gib": 5.115320205688477,
+      "peak_reserved_gib": 5.271484375,
+      "finite": true
+    },
+    {
+      "views": 4,
+      "height": 336,
+      "width": 336,
+      "patch_tokens": 2304,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 0.4698446940000025,
+          "peak_allocated_gib": 4.82565975189209,
+          "peak_reserved_gib": 5.248046875,
+          "finite": true
+        },
+        {
+          "seconds": 0.487105518000007,
+          "peak_allocated_gib": 4.82565975189209,
+          "peak_reserved_gib": 5.248046875,
+          "finite": true
+        },
+        {
+          "seconds": 0.49180847899999947,
+          "peak_allocated_gib": 4.82565975189209,
+          "peak_reserved_gib": 5.248046875,
+          "finite": true
+        }
+      ],
+      "median_seconds": 0.487105518000007,
+      "peak_allocated_gib": 4.82565975189209,
+      "peak_reserved_gib": 5.248046875,
+      "finite": true
+    },
+    {
+      "views": 8,
+      "height": 336,
+      "width": 336,
+      "patch_tokens": 4608,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 1.0016888739999956,
+          "peak_allocated_gib": 5.329194068908691,
+          "peak_reserved_gib": 5.6796875,
+          "finite": true
+        },
+        {
+          "seconds": 0.9578083859999964,
+          "peak_allocated_gib": 5.329194068908691,
+          "peak_reserved_gib": 5.6796875,
+          "finite": true
+        },
+        {
+          "seconds": 0.9511050229999967,
+          "peak_allocated_gib": 5.329194068908691,
+          "peak_reserved_gib": 5.6796875,
+          "finite": true
+        }
+      ],
+      "median_seconds": 0.9578083859999964,
+      "peak_allocated_gib": 5.329194068908691,
+      "peak_reserved_gib": 5.6796875,
+      "finite": true
+    },
+    {
+      "views": 14,
+      "height": 336,
+      "width": 336,
+      "patch_tokens": 8064,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 1.7948069219999923,
+          "peak_allocated_gib": 6.094795227050781,
+          "peak_reserved_gib": 6.244140625,
+          "finite": true
+        },
+        {
+          "seconds": 1.74593188099999,
+          "peak_allocated_gib": 6.094795227050781,
+          "peak_reserved_gib": 6.244140625,
+          "finite": true
+        },
+        {
+          "seconds": 1.7508354320000024,
+          "peak_allocated_gib": 6.094795227050781,
+          "peak_reserved_gib": 6.244140625,
+          "finite": true
+        }
+      ],
+      "median_seconds": 1.7508354320000024,
+      "peak_allocated_gib": 6.094795227050781,
+      "peak_reserved_gib": 6.244140625,
+      "finite": true
+    },
+    {
+      "views": 4,
+      "height": 518,
+      "width": 518,
+      "patch_tokens": 5476,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 1.1721249279999881,
+          "peak_allocated_gib": 5.5142717361450195,
+          "peak_reserved_gib": 5.775390625,
+          "finite": true
+        },
+        {
+          "seconds": 1.143139313000006,
+          "peak_allocated_gib": 5.5137529373168945,
+          "peak_reserved_gib": 5.904296875,
+          "finite": true
+        },
+        {
+          "seconds": 1.1501733239999794,
+          "peak_allocated_gib": 5.5137529373168945,
+          "peak_reserved_gib": 5.904296875,
+          "finite": true
+        }
+      ],
+      "median_seconds": 1.1501733239999794,
+      "peak_allocated_gib": 5.5142717361450195,
+      "peak_reserved_gib": 5.904296875,
+      "finite": true
+    },
+    {
+      "views": 8,
+      "height": 518,
+      "width": 518,
+      "patch_tokens": 10952,
+      "status": "oom_under_declared_cap",
+      "error": "CUDA out of memory. Tried to allocate 44.00 MiB. GPU 0 has a total capacity of 8.00 GiB of which 270.07 MiB is free. Including non-PyTorch memory, this process has 17179869184.00 GiB memory in use. Of the allocated memory 6.20 GiB is allocated by PyTorch, and 49.73 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    }
+  ],
+  "model_load_seconds": 20.162444193000013
+}

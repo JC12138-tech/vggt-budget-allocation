@@ -1,0 +1,99 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{times}
+\usepackage{amsmath,amssymb,booktabs,tabularx,enumitem}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pageanchor=false}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{1em}
+\setlist[itemize]{leftmargin=*,itemsep=2pt,topsep=3pt}
+\pagenumbering{gobble}
+\title{\vspace{-1.6em}\textbf{More Views or More Pixels?}\\[3pt]
+\large Scene-Dependent Compute Allocation for Frozen VGGT}
+\author{\normalsize\textbf{Chenzhe Zhang}\\
+\normalsize Civil and Computer Engineering\\
+\normalsize\href{mailto:chenzhez@andrew.cmu.edu}{\texttt{chenzhez@andrew.cmu.edu}}
+\and
+\normalsize\textbf{Junchi Fan}\\
+\normalsize Civil and Environmental Engineering\\
+\normalsize\href{mailto:junchif@andrew.cmu.edu}{\texttt{junchif@andrew.cmu.edu}}}
+\date{}
+\begin{document}
+\maketitle
+\vspace{-1.5em}
+\begin{center}CMU 16-825: Learning for 3D Vision\end{center}
+\vspace{-0.7em}
+
+\section{Motivation and Objective}
+
+VGGT can reconstruct geometry from a few or hundreds of images~\cite{vggt}. The practical question is therefore not whether a fixed small number of views is sufficient, but how a limited inference budget should be divided between viewpoint coverage and spatial detail. More views provide additional observations, while higher input resolution preserves finer image information. Neither choice is guaranteed to improve a frozen model.
+
+We ask: \textbf{does the best allocation of view count and input resolution depend on the scene, and can that allocation be predicted better than using one fixed configuration everywhere?} We will characterize this trade-off with a frozen VGGT backbone, actual runtime measurements and common-target geometry evaluation. A lightweight allocation policy is a conditional extension after establishing that meaningful scene-dependent gains exist. The project does not prescribe selecting eight images or claim that an 8GB GPU limitation itself is a scientific contribution.
+
+\section{Questions, Research Bets and Falsification}
+
+\textbf{Q1: Is the budget-optimal configuration scene-dependent?} We hypothesize that feasible configurations have reproducibly different rankings across scenes. We will compare those differences against variation from repeated image-subset sampling. A single configuration that consistently dominates, or differences explained by sampling noise, would count against the hypothesis.
+
+\textbf{Q2: What explains the allocation preference?} We hypothesize that image detail and complementary viewpoint coverage help explain the trade-off. We will examine texture/detail statistics and coverage-related observations, and separate changes in source information from changes in model input sampling. If apparent gains are mainly explained by resolution sensitivity, padding, or changes in the evaluation target, the intended information-based explanation is unsupported.
+
+\textbf{Q3: Can scene information support a useful allocation policy?} If Q1 identifies sufficient headroom, we will fit a small predictor for the configuration using development-scene evidence. It must beat the strongest fixed configuration on held-out scenes after charging all decision overhead. Failure to generalize or overhead that eliminates the benefit will be reported as a negative result. Backbone training is outside the core scope.
+
+\section{Related Work and Intended Contribution}
+
+HD-VGGT~\cite{hdvggt} and ReDT~\cite{redt} address high-resolution reconstruction through architectural changes; ReDT also analyzes input-resolution sensitivity. DA-VGGT~\cite{davggt} studies redundant views and diversity-aware organization. SGAR~\cite{sgar} compares reconstruction coverage under fixed time budgets by using as many views as each model can process. Thus high-resolution inference, redundancy and fixed-budget evaluation are established topics.
+
+Our intended contribution is a controlled study of \emph{joint view-count and resolution allocation for a fixed backbone}, including scene-dependent configuration rankings, common-target geometric errors, and an explicit test of whether adaptation is worthwhile. We do not claim that this is an entirely unexplored problem. The earlier RobustVGGT~\cite{robustvggt} reproduction provides tested infrastructure, but distractor rejection is no longer the main objective.
+
+\section{Experimental Setup}
+
+\textbf{Model and inputs.} We freeze VGGT-1B and hold its checkpoint, implementation, precision and enabled camera/depth heads constant. Initial input long edges are $R\in\{224,336,518\}$ and counts are $N\in\{4,8,12,\mathrm{all}\}$. Resolution 518 is only the relatively higher setting of this study, not a claim of HD/2K inference. Images are resized directly from native RGB, with preserved aspect ratio and a recorded square-letterbox transform. Missing views are never replaced with duplicated images.
+
+\textbf{Controlled subsets.} Three query images $Q$ occur first in every configuration in a fixed order. Other images are context. For each of three seeds, we generate nested context subsets and reuse exactly the same subset across resolutions. Full-scene inputs use a fixed order and are deduplicated across seeds. Query identities and data splits are frozen before final comparisons; changes during development are recorded.
+
+\textbf{Budget definition.} For configuration $c=(N,R)$, measure pipeline cost $T(c)$ and peak memory $M(c)$. The feasible set is
+\[
+\mathcal{C}_{B,H}=\{c:T(c)\leq B,\ M(c)\leq H\}.
+\]
+Initial timing windows are 0.5, 1 and 2 seconds, calibrated on development scenes before freezing the evaluation. We use one warmup and three synchronized timing repetitions, reporting the median. Preprocessing and any future decision overhead are charged to the pipeline; one-time model loading and offline evaluation are reported separately. Token counts are not treated as equivalent to measured time or memory. OOM means infeasible, not inaccurate.
+
+\textbf{Data.} We use ETH3D high-resolution public training scenes~\cite{eth3d}, initially \texttt{pipes} and \texttt{courtyard} for development. Proposed evaluation scenes are \texttt{office}, \texttt{terrace}, \texttt{relief}, \texttt{playground}, \texttt{delivery\_area} and \texttt{electro}; availability and geometry are checked before freezing this split. \texttt{relief\_2} is excluded as a related scene. Held-out refers to our experimental decisions, not to the backbone's pretraining. Eight scenes, three resolutions, four counts and three seeds imply at most 288 quality settings before deduplication, timing repeats and diagnostic controls.
+
+\textbf{Ground-truth gate.} ETH3D's downloadable rendered depth maps correspond to the original distorted photos, not the pre-undistorted RGB. We first validate camera-only evaluation on undistorted images. Depth evaluation is enabled only after distortion-aware reprojection or scan rendering into the undistorted cameras has been independently checked. A renamed or resized depth file is insufficient. This gate is part of the project implementation, not an already completed result.
+
+\section{Evaluation and Comparisons}
+
+\textbf{Common targets.} Every configuration is evaluated on the same query camera pairs and, after validation, the same native-image depth coordinates. We report relative rotation and translation-direction error, explicitly counting degenerate baselines. Query-depth AbsRel and $\delta_{1.25}$ use one shared positive scale across all query maps, preserving cross-view consistency errors. Invalid GT masks are fixed independently of the prediction. Query-depth quality is not whole-scene completeness; a full-surface claim would require an additional validated scan/occlusion evaluation.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}p{0.27\linewidth}X@{}}
+\toprule
+Comparison & Purpose \\
+\midrule
+Maximal feasible view count & Tests spending the budget on additional viewpoints. \\
+Maximal feasible resolution & Tests spending the budget on per-image detail. \\
+Best fixed configuration & Chosen on development scenes and reused without test tuning. \\
+Feasible all-view settings & Ensures comparison with the model's native multi-view capability. \\
+Per-scene reference best & Uses test GT only to estimate headroom; not a deployable method. \\
+Conditional learned policy & Evaluated only if headroom exists, with decision cost included. \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+We report each scene and sampling seed, not just the best examples. The main analysis compares the feasible cost--quality frontier and the gap between the per-scene reference best and the development-selected fixed configuration. A future learned policy must use scene-level validation; repeated subsets are not independent new scenes.
+
+\textbf{Information control.} Following the type of diagnostic used in ReDT, we also downsample native images and then restore a common input size without adding source detail. Together with the native-resolution sweep, this helps distinguish information loss from resolution-dependent model behavior. This control is credited to prior work rather than claimed as a novel technique.
+
+\section{Feasibility, Milestones and Deliverables}
+
+Local capacity tests on an RTX 4060 Laptop 8GB successfully ran 14 images at $224^2$ in 0.77s, 8 at $336^2$ in 0.96s and 4 at $518^2$ in 1.15s. These are warmed model timings under a declared 6.25GiB allocator cap, excluding preprocessing and loading. The mixed-scene demo inputs are low-resolution and have no geometry GT: these results establish executable configurations, not an accuracy trade-off. The inherited fork stores redundant intermediate tensors; any memory improvement will be applied consistently and reprofiled, rather than used to make claims about VGGT's absolute capacity.
+
+The sequence of work is: (1) shared Linux setup and tests; (2) one real-scene camera/depth alignment check; (3) a two-scene pilot with repeated subsets and budget calibration; (4) frozen evaluation on the remaining scenes and diagnostic controls. A small allocation predictor is attempted only if stable headroom exists. If it does not, we report saturation, sensitivity and failure boundaries and narrow the adaptive-policy claim.
+
+Deliverables are reproducible code/configurations, cost--quality curves, per-scene tables, controlled diagnoses and an explicit accounting of failures. Junchi will initially focus on inference and profiling, Chenzhe on data and evaluation checks, with joint protocol review, interpretation and presentation. These roles are adjustable. AI assistance with setup, code and drafting will be disclosed; the team is responsible for understanding and validating the experiments and conclusions.
+
+\clearpage
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

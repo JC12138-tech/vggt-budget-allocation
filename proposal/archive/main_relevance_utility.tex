@@ -1,0 +1,108 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{times}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,tabularx}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pageanchor=false}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{1em}
+\setlist[itemize]{leftmargin=*,itemsep=2pt,topsep=3pt}
+\setlist[enumerate]{leftmargin=*,itemsep=2pt,topsep=3pt}
+\pagenumbering{gobble}
+\title{\vspace{-1.6em}\textbf{Project Proposal: Which Views Actually Help?}\\[3pt]
+\large Testing View Relevance against Geometric Utility in VGGT}
+\author{%
+\normalsize\textbf{Chenzhe Zhang}\\
+\normalsize Civil and Computer Engineering\\
+\normalsize\href{mailto:chenzhez@andrew.cmu.edu}{\texttt{chenzhez@andrew.cmu.edu}}
+\and
+\normalsize\textbf{Junchi Fan}\\
+\normalsize Civil and Environmental Engineering\\
+\normalsize\href{mailto:junchif@andrew.cmu.edu}{\texttt{junchif@andrew.cmu.edu}}}
+\date{}
+\begin{document}
+\maketitle
+\vspace{-1.5em}
+\begin{center}CMU 16-825: Learning for 3D Vision\end{center}
+\vspace{-0.7em}
+
+\section{Motivation and Revised Goal}
+
+VGGT can reconstruct from hundreds of images~\cite{vggt}. We ask: \textbf{does estimated view relevance predict actual improvement in reconstructed geometry?} A redundant photograph may look highly relevant yet add little information; a different viewpoint may receive a low score while providing useful geometric constraints. Our motivation is input quality, rather than an assumed limit on image count.
+
+We use a frozen VGGT backbone and controlled image sets with known geometry. The existing RobustVGGT~\cite{robustvggt} method provides the relevance filter. Our contribution is to measure its decisions against actual reconstruction changes and test an intervention for harmful rejection. Using all candidate views is a required baseline; subset sizes are experimental controls and resource operating points.
+
+\section{Scientific Questions and Research Bets}
+
+\textbf{Q1: Is relevance a good proxy for geometric utility?} We hypothesize that the relationship depends on input composition: redundant views can receive high scores but have small benefits, while some less-overlapping, same-scene views have low scores but positive benefits. We will compare scores with measured leave-one-view-out changes in geometry, separating these cases from unrelated distractors. Consistently strong ranking agreement and few harmful rejections across these conditions would count against this hypothesis.
+
+\textbf{Q2: Can geometric support identify useful views rejected by a relevance threshold?} Our research bet is that sparse, geometrically verified matches to retained views can identify some low-score photographs worth restoring. We will compare restoring such views against restoring the same number at random. If both perform similarly, or restored views mainly reintroduce outliers, the proposed mechanism is unsupported. The intervention is a diagnostic hypothesis, not an assumed successful selector.
+
+\textbf{Q3: When is filtering worthwhile compared with using everything?} We will measure geometry together with total selection and reconstruction cost. Removing distractors alone is insufficient evidence: geometric gains must justify any extra cost, and a shorter second pass does not establish an overall speedup. We allow the outcome that all-view VGGT is preferable for clean collections.
+
+\section{Related Work and Scope of Contribution}
+
+RobustVGGT~\cite{robustvggt} already rejects distractors using internal representations. Diversity-aware view partitioning~\cite{davggt} studies redundancy and efficient view organization; FreeView~\cite{freeview} addresses reference selection and adaptive rejection. Our empirical focus is \emph{agreement between relevance decisions and measured geometric utility in a fixed context}. We do not claim discovery of redundancy, anchor sensitivity, or view filtering. Frozen representations permit controlled interventions without changing backbone training. The original DINOv2/SIFT heuristic becomes a diagnostic component. DUSt3R~\cite{dust3r} is an optional transfer check after the main study.
+
+\section{Method and Controlled Measurements}
+
+\textbf{Common target views.} Each experiment fixes three clean query images $Q$ defining the target scene and a context pool $C$, with $S=Q\cup C$. Every method retains $Q$ and is evaluated on the same query pixels and camera pairs. The query images are supplied RGB inputs, not hidden ground-truth supervision. This query-conditioned task deliberately avoids claiming fully automatic discovery of the target scene. Query triplets and input order will be fixed before comparing methods. One query is the filtering reference; a separate sensitivity check changes that reference while holding the evaluation queries fixed.
+
+\textbf{Relevance and measured utility.} We reproduce the RobustVGGT feature score using final-layer global patch tokens, excluding special tokens, with its fixed threshold $0.65$. For context view $j$, define
+\[
+u_j(S)=E_Q\bigl(G(S\setminus\{j\})\bigr)-E_Q\bigl(G(S)\bigr),
+\]
+where $G$ is frozen VGGT and $E_Q$ is query-depth error against ground truth. Positive $u_j$ means that retaining $j$ helps in this particular input set. We rerun the model after deletion; this is not inferred from its confidence scores. The utility is context-dependent and is not a universal importance label. Ground truth is used only by the evaluator, never by the selectors. We report rank correlation, sign agreement, and the fraction of positive-utility context views rejected. Near-zero effects are separated using a tolerance fixed from pilot repeat/order variability.
+
+\textbf{Input interventions.} Starting from a fixed query set, we construct context pools dominated by (i) similar, overlapping target-scene views; (ii) target-scene views spanning a wider range of viewpoints; or (iii) target views mixed with other scenes. At a fixed total count, we replace context views to isolate composition from count. A separate nested-pool sweep measures the effect of adding images. Ground-truth visibility/cameras may label overlap strata in this controlled study, but are unavailable to the selector. Same-scene low-overlap views are not labeled as unrelated distractors. Conditions that cannot be constructed for a scene are reported, rather than forced.
+
+\textbf{A targeted intervention.} Begin with the feature-filtered set. Among rejected context views, identify those with sufficient SIFT~\cite{sift} correspondences verified by fundamental-matrix RANSAC to a retained view. Rank candidates by verified spatial support and restore at most two, without forcing a restoration when no candidate qualifies. Match thresholds and the restoration budget are fixed on pilot scenes. We compare against random restoration of exactly the same number of rejected views and against selecting the highest relevance scores at the same final count. This isolates whether geometric support matters beyond simply using more images. Sparse matching can fail on textureless surfaces or repeated patterns; those failures are part of the study.
+
+\section{Evaluation Protocol}
+
+\textbf{Data and experimental size.} We use ETH3D high-resolution training scenes, whose public images, cameras, scans, and depth maps support local evaluation~\cite{eth3d}. Our proposed calibration scenes are \texttt{pipes} and \texttt{courtyard}; held-out evaluation scenes are \texttt{office}, \texttt{terrace}, \texttt{relief}, and \texttt{playground}. Held-out refers to our experiment design, not to VGGT's pretraining. Distractor-source scenes are disjoint between calibration and evaluation; \texttt{relief\_2} is excluded to avoid a closely related scene. Dataset availability and manifests must be checked before freezing this split; changes will be recorded before evaluating outcomes.
+
+Core experiments use $|S|=8$ (three queries and five context views), three composition conditions, and three predetermined sampling seeds. This gives 36 evaluation pools on four scenes. Full-set and five deletions per pool require 216 VGGT forwards before selection-method comparisons. We then test nested counts $N\in\{5,8,12\}$ and a full-scene input wherever a common resolution fits. Larger counts are feasibility-gated and are not required to establish the core utility analysis. Resolution is frozen after profiling; all methods in a comparison use identical image preprocessing, checkpoint, precision, and output heads.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}p{0.23\linewidth}X@{}}
+\toprule
+Comparison & Purpose \\
+\midrule
+All-view VGGT & Required practical baseline; keep the entire candidate pool. \\
+Random / diversity & At matched final counts, test whether explicit relevance is necessary. \\
+RobustVGGT-F & Existing fixed-threshold filter, with queries protected for common evaluation. \\
+Geometric restoration & Test the proposed explanation for harmful rejection. \\
+Random restoration / relevance top-$k$ & Same final count as restoration; isolate the restoration criterion. \\
+Clean-pool oracle & Evaluation-only reference using known scene membership; not a deployable method or guaranteed optimum. \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+The protected-query filter is labeled as an adaptation. A separate small run retains only the original method's designated anchor by force to check method fidelity. For diversity comparisons we use frozen DINOv2 descriptors~\cite{dinov2}. FreeView is a priority optional comparator if its implementation can be validated in time; we do not claim superiority to methods we have not evaluated.
+
+\textbf{Geometry and fairness.} The primary endpoint is mean AbsRel depth error on the fixed queries and fixed valid-pixel masks. We fit one positive scale jointly across all query maps for each reconstruction to handle scale ambiguity; no per-image scale or shift is allowed. The same crop/resize transformation is applied to ground-truth depth and its validity mask. Relative camera rotation and translation-direction errors on the same query pairs provide a complementary check, with degenerate translations reported. Geometry evaluation must pass synthetic scale/camera-convention checks and a clean-scene sanity check before comparisons. We do not use point confidence as accuracy. Surface completeness using the official scan/occlusion evaluation is an extension; no scene-coverage improvement will be claimed from query-depth or retention results alone.
+
+\textbf{Cost and uncertainty.} Report per-scene paired changes, the distribution over sampled pools, and all failed runs. Four scenes do not justify broad generalization or treating every pixel as an independent sample. Measure preprocessing, feature extraction, matching, both VGGT passes, total time, and peak allocated/reserved GPU memory. Late-feature filtering already requires a forward pass on the full pool: it cannot solve a first-pass out-of-memory problem. All methods use the same memory-saving implementation; an all-view OOM is reported as a resource limit, not an accuracy win for selection. Quality--cost curves, including all-view points, replace a claim that smaller $k$ is inherently better.
+
+\section{Feasibility, Deliverables, and Decision Gates}
+
+A five-image smoke test ran in Linux \texttt{learning3d} on an 8GB RTX 4060 Laptop GPU. At $392\times518$, filtering retained three target images and rejected two distractors, using 5.45 GiB peak allocated memory and approximately 2.47 seconds for two measured forwards. This sample has no geometric ground truth: formal accuracy and larger-pool capacity remain untested.
+
+The course slides list a poster around December 2 and a report on December 9. This November 28 revision prioritizes validated geometry and the core questions:
+\begin{itemize}
+\item \textbf{First gate:} validate ETH3D loading/evaluation and eight-view memory on two pilot scenes; freeze settings and manifests. If this gate fails, reduce optional scope rather than replace geometric evidence with demo pictures.
+\item \textbf{Poster target:} present the questions, verified reproduction, pilot score--utility plots, and explicit unfinished work. Do not promise complete held-out results before they exist.
+\item \textbf{Report target:} complete four-scene utility analysis and matched restoration controls, then add count/anchor sensitivity if time permits. DUSt3R transfer, DTU surface evaluation, and a learned utility predictor are stretch work, not dependencies.
+\end{itemize}
+
+Deliverables include evaluation code, score--utility plots, quality/cost comparisons, and counterexamples or null results. Chenzhe Zhang leads geometry evaluation; Junchi Fan leads probes, interventions, and cost measurement. Both analyze results and prepare presentations. The final contribution statement will disclose AI assistance in literature review, proposal revision, and smoke-test code, alongside the team's own work and understanding.
+
+\clearpage
+\bibliographystyle{unsrt}
+\bibliography{references}
+\end{document}

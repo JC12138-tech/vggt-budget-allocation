@@ -1,0 +1,8 @@
+{
+  "status": "proposed; freeze before evaluating outcomes",
+  "dataset": "ETH3D high-res public training split",
+  "development": ["pipes", "courtyard"],
+  "evaluation": ["office", "terrace", "relief", "playground", "delivery_area", "electro"],
+  "excluded_related_scene": ["relief_2"],
+  "note": "Held out refers to this project's decisions, not VGGT pretraining. No learned selector split is committed yet."
+}

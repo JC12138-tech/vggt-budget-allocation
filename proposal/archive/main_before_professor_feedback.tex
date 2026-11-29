@@ -1,0 +1,105 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{times}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,tabularx}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlist[itemize]{leftmargin=*,itemsep=2pt,topsep=3pt}
+\setlist[enumerate]{leftmargin=*,itemsep=2pt,topsep=3pt}
+\newcommand{\method}{overlap-constrained diversity selection}
+% Two-person proposal; typography follows the supplied course template.
+\pagenumbering{gobble}
+\title{\vspace{-1.6em}\textbf{Project Proposal: Which Views Matter?}\\[3pt]
+\large Balancing Diversity and Overlap for Few-View 3D Reconstruction}
+\author{%
+\normalsize\textbf{Chenzhe Zhang}\\
+\normalsize Civil and Computer Engineering\\
+\normalsize\href{mailto:chenzhez@andrew.cmu.edu}{\texttt{chenzhez@andrew.cmu.edu}}
+\and
+\normalsize\textbf{Junchi Fan}\\
+\normalsize Civil and Environmental Engineering\\
+\normalsize\href{mailto:junchif@andrew.cmu.edu}{\texttt{junchif@andrew.cmu.edu}}}
+\date{}
+\begin{document}
+\maketitle
+\vspace{-1.5em}
+\begin{center}CMU 16-825: Learning for 3D Vision\end{center}
+\vspace{-0.7em}
+
+\section{Goal and Motivation}
+
+A scene may have many photos, but a 3D reconstruction system may only be able to use a few of them. Choosing very similar photos may provide little new information. However, if the photos are too different and have little shared content, it may be difficult to connect them in 3D. This project asks: \textbf{when the number of input photos is fixed, how should we balance image differences and shared content to improve reconstruction?}
+
+We will use a pretrained DUSt3R model without changing its weights. For each scene, we will select 3, 5, or 8 photos for reconstruction. We expect that photos with different content can help reconstruct more of the object. At the same time, the photos should share enough common content so that their reconstructed parts fit together correctly. We will test a simple selection method that considers both image differences and shared content. This method will use only RGB images, without using the true 3D shape or camera positions.
+
+Our goal is to compare different photo selection methods and build a tool that others can use to repeat our experiments. We want to understand when selecting more different photos helps reconstruct more of the object, and when it makes the result less accurate. We will also measure the extra time needed to select photos and check whether the improvement is worth this cost. Our experiments will test whether the proposed method improves reconstruction quality.
+
+\section{Related Work and Project Positioning}
+DUSt3R predicts dense pointmaps and confidence maps from image pairs, then aligns pairwise predictions for multi-image reconstruction~\cite{dust3r}. Its original pipeline already discusses image retrieval and confidence-based overlap estimation when constructing the pairwise graph. Therefore, incorporating overlap is an established idea. Our variable of interest is \emph{which images enter a fixed-size subset}, while the downstream reconstruction settings remain fixed.
+
+Spann3R studies reconstruction with spatial memory and includes confidence-guided selection for unordered collections~\cite{spann3r}. This also establishes that view selection is not an unexplored topic. Our scope is a small-budget comparison of inexpensive RGB-based subset selection rules with one frozen reconstruction backbone. We do not claim the first overlap-aware selector or propose a new reconstruction network.
+
+For implementation, we will use frozen DINOv2 image descriptors~\cite{dinov2} as an appearance-diversity proxy, and SIFT correspondences~\cite{sift} for matchability estimation. Appearance distance is not a direct measure of camera baseline or newly visible surface area; testing this mismatch is part of the study. DTU provides multi-view images, calibrated cameras, and reference scans for quantitative evaluation~\cite{dtu}.
+
+\section{Proposed Approach}
+\textbf{Problem setup.} Let $\mathcal{I}=\{I_1,\ldots,I_N\}$ be a candidate image collection for one scene. We select a subset $S\subset\mathcal{I}$ with $|S|=k$, then reconstruct using only $S$. The candidate pool and $k$ will be identical across competing selectors. Reference cameras and geometry will be available only to the evaluator.
+
+\textbf{RGB-based signals.} Each image will receive a normalized descriptor $f_i$ from a small frozen DINOv2 model. The diversity distance is $d(i,j)=1-f_i^\top f_j$. For each candidate pair, we will match SIFT features and reject inconsistent matches with robust fundamental-matrix estimation. A symmetric score $o(i,j)$ will combine the fraction of verified matches with their spatial spread across image-grid cells. This is a proxy for usable shared content, not a calibrated overlap probability. Pairs with insufficient features or no valid geometric verification will receive zero score. We will cap keypoints per image to control matching cost.
+
+\textbf{Greedy selection.} We will initialize with the image having the largest summed matchability to other candidates. Given the current subset $S$, admissible candidates satisfy
+\[
+\max_{j\in S}o(i,j)\geq\tau.
+\]
+Among these candidates, we choose the image maximizing $\min_{j\in S}d(i,j)$ and repeat until $k$ images have been selected. This encourages appearance diversity while maintaining a path of matchable images back to the seed. It does not guarantee correct geometry. If no admissible candidate remains, we will add the candidate with the highest matchability to $S$, use diversity to break ties, and record that the constraint was relaxed. We will tune $\tau$ and matching settings on pilot scenes, then freeze them before evaluation.
+
+\textbf{Reconstruction.} All methods will use the same DUSt3R checkpoint, image resolution, complete pair graph within the selected subset, alignment schedule, and point-confidence filter. Complete pairing keeps the pairing policy fixed while subset membership changes. No backbone fine-tuning is planned. The checkpoint and resolution will be finalized during the memory and runtime pilot and reported with all results.
+
+\section{Evaluation Plan}
+\textbf{Data and scope.} We will begin with two DTU pilot scenes and then evaluate on eight different scenes from the standard evaluation split. Scene IDs will be fixed before comparing final results. We will use one consistent lighting condition and all available camera views for each candidate pool, so lighting changes do not dominate the main experiment. A separate pilot/evaluation split will prevent tuning selection parameters on evaluation geometry. The study is intentionally limited in scale and will not support claims of broad cross-dataset generalization.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}p{0.23\linewidth}X@{}}
+\toprule
+Selector & Definition \\
+\midrule
+Random & Uniform subset sampling, repeated with five fixed seeds. \\
+Index-uniform & Even spacing over the provided acquisition-index order; an order-dependent baseline, not guaranteed equal angular spacing. \\
+Diversity-only & Greedy farthest-feature selection without the overlap constraint. \\
+Overlap + diversity & The proposed constrained selector with the documented fallback. \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\textbf{Ablations.} At $k=5$, we will add an overlap-only rule that prioritizes matchability, and remove the constraint from our selector. The overlap-only, diversity-only, and combined rules will share the same initialization to isolate their selection criteria. We will examine constraint-relaxation frequency and threshold sensitivity. If resources permit, a confidence-based selector using DUSt3R pair scores will serve as an additional reference; all candidate-pair inference costs will be counted. This extension is not required for the core study.
+
+\textbf{Geometric metrics.} After reconstruction, we will estimate one global similarity transform from predicted and reference camera poses to account for coordinate and scale ambiguity. This evaluation-only transform will be applied to the point cloud without adjusting individual predicted points or rerunning reconstruction with reference cameras. Alignment degeneracies or failures will be reported. We will use the same fixed DTU evaluation region, observation masks, sampling density, and distance rules for every method. Following the benchmark, we will report mean predicted-to-reference distance (accuracy error), mean reference-to-predicted distance (completeness error), and their average; lower is better. We will also report failures and point counts so filtering cannot be mistaken for an improvement in both accuracy and coverage.
+
+\textbf{Efficiency and uncertainty.} We will measure feature extraction, pair matching, subset selection, reconstruction, and total wall-clock time on the same hardware, together with peak GPU memory. The fixed view budget is not a claim of equal total compute. Cold selection cost will be included in the primary comparison; any amortized reuse across budgets will be reported separately. Results will include per-scene paired differences and random-selection variation. We will visualize selected photographs, matchability graphs, point clouds, and geometric error maps for both successful and failed cases.
+
+\textbf{Success criteria.} The main question is whether the combined selector improves the accuracy/completeness tradeoff relative to random and diversity-only selection, and whether any benefit justifies its overhead. We will distinguish consistent per-scene gains from effects within random-subset variation. If the hypothesis fails, a useful outcome will identify whether the cause is a poor diversity proxy, unreliable sparse matching, or reconstruction sensitivity, supported by ablations rather than selected examples alone.
+
+\section{Feasibility, Milestones, and Deliverables}
+The project requires pretrained-model inference, feature extraction, matching, and evaluation code. We plan to use AWS compute, selecting a GPU instance after checking available credits and pilot memory requirements. We will measure runtime and avoid committing to a large evaluation before the pilot. The main implementation risks are sparse-feature failure on low-texture objects and reliable coordinate alignment for evaluation. We will retain the basic baselines if the combined selector is ineffective. If compute is limited, we will prioritize the five-view study and all evaluation scenes before expanding to other budgets, documenting any scope change.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}p{0.19\linewidth}X@{}}
+\toprule
+Period & Milestone \\
+\midrule
+Weeks 1--2 & Run DUSt3R on pilot data, validate geometry evaluation, and measure memory and runtime. \\
+Weeks 3--4 & Implement selectors, freeze evaluation scenes and settings, and complete the five-view comparison. \\
+Weeks 5--6 & Evaluate other budgets, run ablations, and analyze failures and selection overhead. \\
+Weeks 7--8 & Prepare figures, poster, recorded presentation, reproducible code, and final report. \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+Deliverables will include a configurable selector, an evaluation script with fixed splits and seeds, comparative tables and plots, and a report explaining the diversity/overlap tradeoff. Our tentative division of work is for Chenzhe Zhang to lead DUSt3R integration and geometry evaluation, and Junchi Fan to lead feature extraction, selection methods, and ablations. Both members will run experiments, analyze failures, and prepare the presentation and report. AI assistance was used to develop and draft this proposal. The final report will disclose subsequent AI use and summarize each member's contributions.
+
+\bibliographystyle{unsrt}
+\bibliography{references}
+\end{document}

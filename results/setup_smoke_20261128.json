@@ -1,0 +1,95 @@
+{
+  "scope": "software smoke only; no geometry ground truth",
+  "metadata": {
+    "status": "completed",
+    "plan_sha256": "4570a41937ec8ede0ea2d6dae0a21567b3f6f39169719ef83a6796c4509f6051",
+    "upstream_commit": "a1dd6310c9447ca6d25cf4efbd5c46fb625d8a58",
+    "weight_revision": "860abec7937da0a4c03c41d3c269c366e82abdf9",
+    "weight_bytes": 5026367224,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "torch": "2.4.1+cu121",
+    "cuda": "12.1",
+    "allocator_cap_gib": 6.25,
+    "config": {
+      "schema_version": 1,
+      "name": "demo-smoke-no-ground-truth",
+      "long_edges": [
+        224
+      ],
+      "view_counts": [
+        4
+      ],
+      "seeds": [
+        0
+      ],
+      "query_count": 3,
+      "eval_long_edge": 518,
+      "time_budgets_seconds": [
+        1.0
+      ],
+      "allocator_cap_gib": 6.25,
+      "warmups": 1,
+      "repeats": 3,
+      "precision": "fp32_weights_bf16_aggregator_fp32_heads",
+      "depth_alignment": "one_median_ratio_scale_for_all_queries"
+    },
+    "timing_scope": "CPU preprocessing once + warmed CPU-tensor-to-GPU-predictions median; excludes model loading, metrics and disk export",
+    "source_sha256": "1b5e0e0282572a9ebaa3618cc42c69e8e30e38c9a4192da0d31aee5ccbf46743",
+    "memory_implementation": "pinned RobustVGGT fork, all AA outputs until heads, FP32 head taps, depth chunks=1",
+    "model_load_seconds": 19.479020403999996,
+    "attempted_configurations": 1
+  },
+  "results": [
+    {
+      "view_ids": [
+        "1",
+        "3",
+        "6",
+        "7"
+      ],
+      "query_ids": [
+        "1",
+        "3",
+        "6"
+      ],
+      "views": 4,
+      "long_edge": 224,
+      "seed": 0,
+      "id": "4c92442e17ad",
+      "scene": "trevi-demo-smoke",
+      "depth_status": "not_available",
+      "pose_status": "not_available",
+      "preprocessing_seconds": 0.05458595400000377,
+      "status": "ok",
+      "runs": [
+        {
+          "seconds": 0.2669396269999993,
+          "peak_allocated_gib": 4.550588607788086,
+          "peak_reserved_gib": 4.736328125
+        },
+        {
+          "seconds": 0.27155545400000136,
+          "peak_allocated_gib": 4.550588607788086,
+          "peak_reserved_gib": 4.736328125
+        },
+        {
+          "seconds": 0.2784423370000013,
+          "peak_allocated_gib": 4.550588607788086,
+          "peak_reserved_gib": 4.736328125
+        }
+      ],
+      "inference_seconds": 0.27155545400000136,
+      "peak_allocated_gib": 4.550588607788086,
+      "pipeline_seconds": 0.32614140800000513,
+      "feasible_time_budgets": [
+        1.0
+      ]
+    }
+  ],
+  "tests": {
+    "linux_total": 12,
+    "linux_passed": 12,
+    "windows_setup_total": 8,
+    "windows_setup_passed": 8
+  }
+}
