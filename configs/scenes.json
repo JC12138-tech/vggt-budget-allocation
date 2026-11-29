@@ -1,5 +1,5 @@
 {
-  "status": "proposed; freeze before evaluating outcomes",
+  "status": "adopted; local formal plans frozen in results/preflight_20261129/freeze.json before inference",
   "dataset": "ETH3D high-res public training split",
   "development": ["pipes", "courtyard"],
   "evaluation": ["office", "terrace", "relief", "playground", "delivery_area", "electro"],

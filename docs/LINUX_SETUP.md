@@ -28,6 +28,7 @@ wsl -d Ubuntu --cd "$PWD" -- env PYTHONPATH=.linux-deps:.data-deps /home/junchif
 ```bash
 git clone https://github.com/JC12138-tech/vggt-budget-allocation.git
 cd vggt-budget-allocation
+git checkout experiment/eth3d-pilot
 python3.10 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
@@ -46,4 +47,6 @@ python -m unittest discover -s tests -v
 
 无 GT 演示的 `pose_status` / `depth_status` 应为 `not_available`；不能用 confidence 替代真值。
 
-默认分配上限 6.25GiB，并按剩余显存留桌面余量。当前 pinned fork 保存较多中间层；正式实验前可统一采用数值等价的内存修复，但必须统一版本并重测所有成本。当前容量不是现代 VGGT 的绝对上限。
+历史 smoke 会按剩余显存调整 cap；正式 v2 固定 6.25GiB，不足则停止。正式配置统一采用经过数值核对的 head-tap 缓存修复，并重新测量成本。当前容量不是现代 VGGT 的绝对上限。
+
+本机正式实验使用 [简单启动说明](RUN_FORMAL_ZH.md)：在 Windows 项目目录运行 `.\Run-Formal.cmd` 仅检查，`.\Run-Formal.cmd run` 才开始。直接在 WSL 中也可使用上述环境变量与 Python 路径执行 `scripts/formal.py check` / `run` / `status`。冻结配置和数据均需预先准备。冻结记录对应本机绝对路径和硬件；组员先复核代码/数据，不直接覆盖此记录来混跑其他硬件成本。

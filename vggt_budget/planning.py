@@ -14,7 +14,9 @@ def read_json(path):
 def write_json(path, value):
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(value, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    temporary = path.with_name(path.name+".tmp")
+    temporary.write_text(json.dumps(value, indent=2, ensure_ascii=False, allow_nan=False) + "\n", encoding="utf-8")
+    temporary.replace(path)
 
 
 def fingerprint(value):
@@ -78,10 +80,21 @@ def make_plan(manifest, config, check_files=True):
                 seen.add(key)
                 setting = {"view_ids": selected, "query_ids": queries, "views": n,
                            "long_edge": resolution, "seed": seed}
+                if config.get("protocol_version", 1) >= 2:
+                    setting["requested_views"] = requested
                 if detail is not None:
                     setting["detail_long_edge"] = detail
                 setting["id"] = fingerprint(setting)[:12]
                 configs.append(setting)
+    control = config.get("detail_controls")
+    if control:
+        for detail_edge in control["detail_long_edges"]:
+            detail_config = {**config, "long_edges": [control["input_long_edge"]],
+                             "view_counts": [control["view_count"]], "detail_long_edge": detail_edge}
+            detail_config.pop("detail_controls")
+            configs.extend(make_plan(manifest, detail_config, check_files=False)["configurations"])
+    if config.get("execution_order_seed") is not None:
+        random.Random(f"{config['execution_order_seed']}:{manifest['scene']}").shuffle(configs)
     if not configs:
         raise ValueError("No valid experimental configurations")
     return {"schema_version": 1, "scene": manifest["scene"], "manifest": manifest,

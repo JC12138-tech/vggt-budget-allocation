@@ -16,7 +16,7 @@
 - 如果以后添加配置选择器，它的试跑或匹配开销必须纳入对应方法预算。
 - 具体预算秒数只由开发场景校准，在查看正式评价场景结果前冻结。
 
-**实施状态：** pilot 的 `inference_seconds` 包含 CPU tensor → GPU 传输，`pipeline_seconds` 为预处理一次 + 该时间中位数；这些历史数据保持原定义。正式 runner 需拆分传输和完整前向再计时，不将旧数值重新贴成纯前向时间。本次确认的是口径，没有重跑 GPU 实验。
+**实施状态：** v2 runner 已拆分 GPU 前向、输入传输和 CPU 返回，重新测量开发集。历史 pilot 的 `inference_seconds` 包含 CPU tensor → GPU 传输，`pipeline_seconds` 为预处理一次 + 该时间中位数；这些数据保持原定义。新协议见 [FORMAL_PROTOCOL.md](FORMAL_PROTOCOL.md)。
 
 ## 第 4 项：深度为主、相机评价同时报告
 
@@ -31,4 +31,4 @@
 
 **范围边界：** [VGGT §4.2–4.3](https://arxiv.org/html/2503.11651v1#S4.SS3) 在 DTU / ETH3D 的重建评价还使用点云 Accuracy、Completeness 和 Overall/Chamfer distance。因此目前的任务应称为多视图深度/相机几何预测；若要主张完整重建更准确或覆盖更完整，必须增加这些表面/点云指标。用户原第 4 项建议已明确该范围，此处据此采用，不自动扩展为表面重建实验。
 
-**实施状态：** 已有 AbsRel、delta1.25、共享尺度和逐对相机角误差；AUC 尚未实现/补算。本次仅确认指标与范围，不改变已经存档的 pilot 结果，也不将新指标标成已完成。
+**实施状态：** v2 已增加 AUC，并与 [VGGT 官方固定版本](https://github.com/facebookresearch/vggt/blob/4b8be14b574b58c91ecd699122daf3d8004901d4/evaluation/test_co3d.py)独立比较：44 组历史有效预测的 AUC@5/@30 完全一致。官方使用 `T_i inverse(T_j)`、符号不敏感的平移角和 1 度分箱累计均值，不是连续梯形积分。原带方向角误差作为单独诊断保留。证据在 `results/preflight_20261129/auc_reference.json`；历史归档未覆盖。

@@ -1,0 +1,9 @@
+{
+  "reference_commit": "4b8be14b574b58c91ecd699122daf3d8004901d4",
+  "reference_file_sha256": "911c10b62f7abb533e453d344c2fbf95326b44e9b9838cff666294f0e26d9c49",
+  "settings_checked": 44,
+  "auc5_and_auc30_exact_match": true,
+  "max_rotation_difference_degrees": 0.0001534265982060523,
+  "max_translation_difference_degrees": 2.300060142346183e-11,
+  "note": "float64 oracle; trace vs quaternion rotation rounding may differ near zero"
+}

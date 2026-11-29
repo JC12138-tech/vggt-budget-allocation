@@ -1,0 +1,578 @@
+{
+  "bitwise_equal": true,
+  "settings_checked": 44,
+  "comparisons": [
+    {
+      "scene": "pipes",
+      "views": 8,
+      "long_edge": 336,
+      "seed": 0,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 5.329224109649658,
+      "new_peak_gib": 4.7297258377075195
+    },
+    {
+      "scene": "pipes",
+      "views": 4,
+      "long_edge": 224,
+      "seed": 1,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 4.550633907318115,
+      "new_peak_gib": 4.467721939086914
+    },
+    {
+      "scene": "pipes",
+      "views": 4,
+      "long_edge": 336,
+      "seed": 0,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 4.82565975189209,
+      "new_peak_gib": 4.650484085083008
+    },
+    {
+      "scene": "pipes",
+      "views": 12,
+      "long_edge": 336,
+      "seed": 0,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 5.836717128753662,
+      "new_peak_gib": 4.810277938842773
+    },
+    {
+      "scene": "pipes",
+      "views": 14,
+      "long_edge": 336,
+      "seed": 0,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 6.094825267791748,
+      "new_peak_gib": 4.849735260009766
+    },
+    {
+      "scene": "pipes",
+      "views": 4,
+      "long_edge": 518,
+      "seed": 2,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 5.5142717361450195,
+      "new_peak_gib": 5.09652853012085
+    },
+    {
+      "scene": "pipes",
+      "views": 8,
+      "long_edge": 224,
+      "seed": 0,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 4.774620532989502,
+      "new_peak_gib": 4.503350734710693
+    },
+    {
+      "scene": "pipes",
+      "views": 4,
+      "long_edge": 224,
+      "seed": 0,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 4.550588607788086,
+      "new_peak_gib": 4.467751979827881
+    },
+    {
+      "scene": "pipes",
+      "views": 12,
+      "long_edge": 224,
+      "seed": 2,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 5.0014472007751465,
+      "new_peak_gib": 4.538949489593506
+    },
+    {
+      "scene": "pipes",
+      "views": 12,
+      "long_edge": 224,
+      "seed": 1,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 5.0014472007751465,
+      "new_peak_gib": 4.538949489593506
+    },
+    {
+      "scene": "pipes",
+      "views": 8,
+      "long_edge": 336,
+      "seed": 2,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 5.329224109649658,
+      "new_peak_gib": 4.729764461517334
+    },
+    {
+      "scene": "pipes",
+      "views": 12,
+      "long_edge": 336,
+      "seed": 1,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 5.836717128753662,
+      "new_peak_gib": 4.81030797958374
+    },
+    {
+      "scene": "pipes",
+      "views": 4,
+      "long_edge": 518,
+      "seed": 1,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 5.5142717361450195,
+      "new_peak_gib": 5.09652853012085
+    },
+    {
+      "scene": "pipes",
+      "views": 8,
+      "long_edge": 224,
+      "seed": 1,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 4.774620532989502,
+      "new_peak_gib": 4.503350734710693
+    },
+    {
+      "scene": "pipes",
+      "views": 4,
+      "long_edge": 336,
+      "seed": 2,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 4.825689792633057,
+      "new_peak_gib": 4.650514125823975
+    },
+    {
+      "scene": "pipes",
+      "views": 8,
+      "long_edge": 224,
+      "seed": 2,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 4.774620532989502,
+      "new_peak_gib": 4.503350734710693
+    },
+    {
+      "scene": "pipes",
+      "views": 4,
+      "long_edge": 224,
+      "seed": 2,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 4.550633907318115,
+      "new_peak_gib": 4.467751979827881
+    },
+    {
+      "scene": "pipes",
+      "views": 8,
+      "long_edge": 336,
+      "seed": 1,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 5.329224109649658,
+      "new_peak_gib": 4.729764461517334
+    },
+    {
+      "scene": "pipes",
+      "views": 14,
+      "long_edge": 224,
+      "seed": 0,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 5.1147894859313965,
+      "new_peak_gib": 4.558011531829834
+    },
+    {
+      "scene": "pipes",
+      "views": 4,
+      "long_edge": 336,
+      "seed": 1,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 4.825689792633057,
+      "new_peak_gib": 4.650514125823975
+    },
+    {
+      "scene": "pipes",
+      "views": 12,
+      "long_edge": 336,
+      "seed": 2,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 5.836717128753662,
+      "new_peak_gib": 4.81030797958374
+    },
+    {
+      "scene": "pipes",
+      "views": 12,
+      "long_edge": 224,
+      "seed": 0,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 5.0014472007751465,
+      "new_peak_gib": 4.538949489593506
+    },
+    {
+      "scene": "pipes",
+      "views": 4,
+      "long_edge": 518,
+      "seed": 0,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 5.5142717361450195,
+      "new_peak_gib": 5.09652853012085
+    },
+    {
+      "scene": "courtyard",
+      "views": 8,
+      "long_edge": 224,
+      "seed": 0,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 4.774620532989502,
+      "new_peak_gib": 4.502527236938477
+    },
+    {
+      "scene": "courtyard",
+      "views": 12,
+      "long_edge": 336,
+      "seed": 1,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 5.836717128753662,
+      "new_peak_gib": 4.809499740600586
+    },
+    {
+      "scene": "courtyard",
+      "views": 12,
+      "long_edge": 224,
+      "seed": 0,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 5.0014472007751465,
+      "new_peak_gib": 4.538141250610352
+    },
+    {
+      "scene": "courtyard",
+      "views": 4,
+      "long_edge": 224,
+      "seed": 1,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 4.550633907318115,
+      "new_peak_gib": 4.466943740844727
+    },
+    {
+      "scene": "courtyard",
+      "views": 12,
+      "long_edge": 336,
+      "seed": 2,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 5.836717128753662,
+      "new_peak_gib": 4.809499740600586
+    },
+    {
+      "scene": "courtyard",
+      "views": 4,
+      "long_edge": 224,
+      "seed": 2,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 4.550633907318115,
+      "new_peak_gib": 4.466943740844727
+    },
+    {
+      "scene": "courtyard",
+      "views": 12,
+      "long_edge": 224,
+      "seed": 2,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 5.0014472007751465,
+      "new_peak_gib": 4.538141250610352
+    },
+    {
+      "scene": "courtyard",
+      "views": 4,
+      "long_edge": 336,
+      "seed": 2,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 4.825689792633057,
+      "new_peak_gib": 4.649735927581787
+    },
+    {
+      "scene": "courtyard",
+      "views": 8,
+      "long_edge": 336,
+      "seed": 1,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 5.329224109649658,
+      "new_peak_gib": 4.7288641929626465
+    },
+    {
+      "scene": "courtyard",
+      "views": 12,
+      "long_edge": 224,
+      "seed": 1,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 5.0014472007751465,
+      "new_peak_gib": 4.538171291351318
+    },
+    {
+      "scene": "courtyard",
+      "views": 4,
+      "long_edge": 224,
+      "seed": 0,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 4.550588607788086,
+      "new_peak_gib": 4.466973781585693
+    },
+    {
+      "scene": "courtyard",
+      "views": 4,
+      "long_edge": 518,
+      "seed": 1,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 5.5142717361450195,
+      "new_peak_gib": 5.095750331878662
+    },
+    {
+      "scene": "courtyard",
+      "views": 4,
+      "long_edge": 336,
+      "seed": 0,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 4.82565975189209,
+      "new_peak_gib": 4.649735927581787
+    },
+    {
+      "scene": "courtyard",
+      "views": 4,
+      "long_edge": 336,
+      "seed": 1,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 4.825689792633057,
+      "new_peak_gib": 4.649735927581787
+    },
+    {
+      "scene": "courtyard",
+      "views": 4,
+      "long_edge": 518,
+      "seed": 2,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 5.5142717361450195,
+      "new_peak_gib": 5.095750331878662
+    },
+    {
+      "scene": "courtyard",
+      "views": 12,
+      "long_edge": 336,
+      "seed": 0,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 5.836717128753662,
+      "new_peak_gib": 4.809529781341553
+    },
+    {
+      "scene": "courtyard",
+      "views": 8,
+      "long_edge": 336,
+      "seed": 2,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 5.329224109649658,
+      "new_peak_gib": 4.7288641929626465
+    },
+    {
+      "scene": "courtyard",
+      "views": 8,
+      "long_edge": 336,
+      "seed": 0,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 5.329224109649658,
+      "new_peak_gib": 4.7288641929626465
+    },
+    {
+      "scene": "courtyard",
+      "views": 8,
+      "long_edge": 224,
+      "seed": 2,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 4.774620532989502,
+      "new_peak_gib": 4.502572536468506
+    },
+    {
+      "scene": "courtyard",
+      "views": 4,
+      "long_edge": 518,
+      "seed": 0,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 5.5142717361450195,
+      "new_peak_gib": 5.095750331878662
+    },
+    {
+      "scene": "courtyard",
+      "views": 8,
+      "long_edge": 224,
+      "seed": 1,
+      "max_absolute_difference": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "old_peak_gib": 4.774620532989502,
+      "new_peak_gib": 4.502572536468506
+    }
+  ]
+}

@@ -54,7 +54,7 @@ The same general pycolmap mapping is also used by [NVIDIA DVLT preprocessing](ht
 
 Manifests contain local absolute paths and are regenerated on each machine. Dense predictions, datasets and manifests stay out of Git. A query's `depth_alignment_verified: true` is written only after the checks above; a manually supplied flag alone cannot certify correctness.
 
-- Camera metrics use the same query pairs, with world-to-camera extrinsics. Translation sign is retained and degenerate baselines are counted.
+- Camera metrics use the same query pairs, with world-to-camera extrinsics. The oriented diagnostic retains translation sign; v2 AUC separately follows released VGGT's sign-ambiguous convention. Degenerate baselines are counted. See [metric conventions](FORMAL_PROTOCOL.md).
 - RGB is resized directly from the original full-resolution undistorted image, preserving aspect ratio and white-padding to a square.
 - All predictions are sampled at the same native-image coordinates on a common longest-edge-518 evaluation grid. GT uses nearest-neighbor; predictions use bilinear interpolation. The same GT validity mask applies to every configuration.
 - One median GT/prediction scale is shared across all three queries. AbsRel and delta1.25 are computed per query and then averaged equally.
