@@ -1,0 +1,400 @@
+{
+  "status": "passed",
+  "fresh_settings": 114,
+  "evaluation_settings": 108,
+  "baseline_anchors_bitwise_equal": 38,
+  "all_anchors": [
+    {
+      "scene": "courtyard",
+      "id": "133bc22e4237",
+      "prior_id": "ca974922d82b",
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "courtyard",
+      "id": "dcf3f7966b5c",
+      "prior_id": "780a3f3783df",
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "office",
+      "id": "fd38dc6d6a42",
+      "prior_id": "912ccd327871",
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "office",
+      "id": "a3e19a9842e7",
+      "prior_id": "d2bb3fe38ecc",
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "office",
+      "id": "c1567451339a",
+      "prior_id": "912ccd327871",
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "office",
+      "id": "efefea76b5aa",
+      "prior_id": "95cada82fff4",
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "office",
+      "id": "06c4d14e51d5",
+      "prior_id": "721109061e65",
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "office",
+      "id": "6217c5bfd5d8",
+      "prior_id": "4d587bfc881c",
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "terrace",
+      "id": "10054178dfea",
+      "prior_id": "da4d8b614fc6",
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "terrace",
+      "id": "fedf0e6bddbb",
+      "prior_id": "01673ab82dbf",
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "terrace",
+      "id": "2be82d017f53",
+      "prior_id": "2ce90c5cb2dc",
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "terrace",
+      "id": "d99ac4f4885b",
+      "prior_id": "012a227fcd38",
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "terrace",
+      "id": "b3360def2eb2",
+      "prior_id": "baf8f3127d3b",
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "terrace",
+      "id": "9b2c63ef567f",
+      "prior_id": "a8433b1a843e",
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "relief",
+      "id": "4f59018cd32e",
+      "prior_id": "5e90c2add2c5",
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "relief",
+      "id": "7c6006dad968",
+      "prior_id": "43dcd867705a",
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "relief",
+      "id": "88785628e866",
+      "prior_id": "e0bc79fc210c",
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "relief",
+      "id": "84b91714d892",
+      "prior_id": "ee9ae502a870",
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "relief",
+      "id": "927105e951f5",
+      "prior_id": "0403efcc8fc8",
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "relief",
+      "id": "ff1bc87dc3a9",
+      "prior_id": "e0bc79fc210c",
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "playground",
+      "id": "c7c3e6e7ea6c",
+      "prior_id": "3b5a9ffc7d39",
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "playground",
+      "id": "2b64b4697373",
+      "prior_id": "aded0f8c7436",
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "playground",
+      "id": "020dec636251",
+      "prior_id": "222ea19f4eb9",
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "playground",
+      "id": "7bc5cf575150",
+      "prior_id": "9aceabef3824",
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "playground",
+      "id": "133bc22e4237",
+      "prior_id": "ca974922d82b",
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "playground",
+      "id": "dcf3f7966b5c",
+      "prior_id": "780a3f3783df",
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "delivery_area",
+      "id": "d1ac9e135f21",
+      "prior_id": "b4757dffea18",
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "delivery_area",
+      "id": "089bdd73e72f",
+      "prior_id": "37981813ca01",
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "delivery_area",
+      "id": "8db02d580c8a",
+      "prior_id": "c8fc9f20fd01",
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "delivery_area",
+      "id": "433d6da612b2",
+      "prior_id": "36ef386268fd",
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "delivery_area",
+      "id": "02b893c5c901",
+      "prior_id": "501968d154ba",
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "delivery_area",
+      "id": "b17ffe150eed",
+      "prior_id": "08489ab854bc",
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "electro",
+      "id": "29ecb8e643bc",
+      "prior_id": "7e7c6545252c",
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "electro",
+      "id": "0a98188247a5",
+      "prior_id": "18b7150b0aed",
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "electro",
+      "id": "1c24daa08d20",
+      "prior_id": "8d1220314473",
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "electro",
+      "id": "cca2ec09bbdf",
+      "prior_id": "83f2f98f5d21",
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "electro",
+      "id": "eba545a65cf0",
+      "prior_id": "4ed1dff7c40c",
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "electro",
+      "id": "a4ab1dd214cc",
+      "prior_id": "36afd6ab6873",
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    }
+  ],
+  "unique_evaluation_input_configurations": 104,
+  "source_sha256": {
+    "outputs/common_start_v1/courtyard/scored.jsonl": "00bf2f4df01c4ec465343a7ff4f2f8ef3daf2226842868d0c1ed13461bb35763",
+    "outputs/common_start_v1/office/scored.jsonl": "1359f8c1d31bf8233a1ca6f0fabfe8ef9d31811cd939659b07f58ed8eda64fd1",
+    "outputs/common_start_v1/terrace/scored.jsonl": "9d39cd176bd870836e98afe4d9dea0b4a1c5d735a2e1086a19c2a45baca3e83e",
+    "outputs/common_start_v1/relief/scored.jsonl": "02ac63b4c5b6ce4e758d82cabc42a0eeb290e4f6edaaac06697ece764d815fa8",
+    "outputs/common_start_v1/playground/scored.jsonl": "8a8538ab8255632e5b2fc28b1f66e6426cee7e53e5c0b0a7b484bfb75a120a82",
+    "outputs/common_start_v1/delivery_area/scored.jsonl": "fe2a20ee5f38d4cfcac36ae7a6a130a145494895d3f0c3fd0df39ab1ea31848b",
+    "outputs/common_start_v1/electro/scored.jsonl": "d8ce3068ad3977cc87fe0ee7035663b2b2804764c5f551bc57f675fe99e48b57"
+  },
+  "published_records_sha256": "63b516eab839c0f089b9f0f6bf30516c9afd70c689ca7cee423a3b1599c0749e",
+  "summary_sha256": "54ae9cdde97b2170bbb4733b102036240cb98631038f89bf9276c5bb09fe467f"
+}

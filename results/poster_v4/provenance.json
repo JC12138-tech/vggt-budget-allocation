@@ -1,0 +1,187 @@
+{
+  "size_inches": [
+    36,
+    27
+  ],
+  "status": "results-first draft for review",
+  "new_inference_runs": 0,
+  "hardware_excluded": true,
+  "retired_mechanism_figures_excluded": true,
+  "hypotheses_unconfirmed": true,
+  "sources": {
+    "results/chamfer_v1/policy_summary.csv": "293c5db25e867e739ec9b3d816c950418e69fab24902e6ef244ed6b0b93e6321",
+    "results/chamfer_v1/paired_scene_differences.json": "6de5ac96f2bc5a35ad6b1eb37df836d2b1e8c84f695b8394492e1ab8caa9af4d",
+    "results/chamfer_v1/policy_choices.json": "1dc9ab80868f613cbfc15c0bdc126b6b431919c6541510d293ab4ebc55311944",
+    "results/figure_drafts_v3/geometry_provenance.json": "80a9b1336ba2376f8cbe5a1763ad4795d8a9c77455982e995957ddeebadc7a03",
+    "results/figure_drafts_v3/assets/input.jpg": "c59cf7ab8824235cd8cb8e6408bc6e731e84ab317a57074cb3bc3eb81690e379",
+    "results/poster_v4/assets/error_provenance.json": "04e08c37aab1bfdf511a724605a3adc006e49d3d61aa21df1f9330132d79b140",
+    "results/poster_v4/assets/more_views_error_cloud.png": "dd22b17fdd73a6aec7d4ae6cf3d56f4b8d2a3805ac1262604a443ada8564bbb6",
+    "results/poster_v4/assets/more_pixels_error_cloud.png": "478f4598d3337543b11f6e26c805975489fb421069ed64a1ca822778c5e30349",
+    "results/poster_v4/assets/more_views_rgb_dense.png": "76bb0d72d59563118aa79eec370b2468f009d2ddf4ddbc5b92fc6b72ffe0c86a",
+    "results/poster_v4/assets/more_pixels_rgb_dense.png": "1e65ea9ff4598c21550ef569e4f2c26cef7ddb330bc82f17af6a063edff63002",
+    "results/poster_v4/assets/error_colourbar.png": "d375ae196590b380694087189e4ff960322827bcc05749f9b4225695af01f67a"
+  },
+  "pdf_sha256": "db5096deb1dd92ca1037ee79846ca8b5f50e7e054103d27f47fee153783c40e1",
+  "svg_sha256": "c7cf5a81954276cb91c92cfdf9e164382ad855014c758e56a66298b0cec01d52",
+  "budget_results": [
+    {
+      "seconds": 0.5,
+      "count_error": 1.1570980543669496,
+      "resolution_error": 0.8668973056073083,
+      "reduction_percent": 25.080048113848974
+    },
+    {
+      "seconds": 1,
+      "count_error": 1.0014809372257716,
+      "resolution_error": 0.7105213919785263,
+      "reduction_percent": 29.052928960708925
+    },
+    {
+      "seconds": 2,
+      "count_error": 1.0216122513607533,
+      "resolution_error": 0.6276263675132605,
+      "reduction_percent": 38.56510954353932
+    },
+    {
+      "seconds": 4,
+      "count_error": 0.8691443080309863,
+      "resolution_error": 0.39745680662916805,
+      "reduction_percent": 54.270331985537425
+    },
+    {
+      "seconds": 8,
+      "count_error": 0.5356633718011524,
+      "resolution_error": 0.16441452123585582,
+      "reduction_percent": 69.30637226827423
+    },
+    {
+      "seconds": 10,
+      "count_error": 0.4487203148575394,
+      "resolution_error": 0.16441452123585582,
+      "reduction_percent": 63.359242763935384
+    }
+  ],
+  "scene_wins_at_4s": 6,
+  "main_chart": {
+    "type": "grouped_two_policy_mean_chamfer",
+    "budgets_seconds": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "axis_min": 0,
+    "axis_max": 1.2,
+    "lower_is_better": true,
+    "bars_per_budget": 2,
+    "pairs": [
+      {
+        "seconds": 1,
+        "count_error": 1.0014809372257716,
+        "resolution_error": 0.7105213919785263,
+        "reduction_percent": 29.052928960708925
+      },
+      {
+        "seconds": 2,
+        "count_error": 1.0216122513607533,
+        "resolution_error": 0.6276263675132605,
+        "reduction_percent": 38.56510954353932
+      },
+      {
+        "seconds": 4,
+        "count_error": 0.8691443080309863,
+        "resolution_error": 0.39745680662916805,
+        "reduction_percent": 54.270331985537425
+      },
+      {
+        "seconds": 8,
+        "count_error": 0.5356633718011524,
+        "resolution_error": 0.16441452123585582,
+        "reduction_percent": 69.30637226827423
+      }
+    ]
+  },
+  "sections": [
+    "Question & experiment",
+    "Results",
+    "Open hypotheses"
+  ],
+  "qualitative_example_merged_into_results": true,
+  "duplicate_example_error_chart_removed": true,
+  "percentage_banner_removed": true,
+  "headline": "Higher resolution yields lower 3D error under the same budget",
+  "example": {
+    "more_views": {
+      "grid": "expanded",
+      "scene": "office",
+      "budget_seconds": 4.0,
+      "seed": 0,
+      "policy": "more_views",
+      "status": "ok",
+      "selected_id": "c19b6a42540a",
+      "views": 26,
+      "requested_views": "all",
+      "long_edge": 336,
+      "abs_rel": 0.05937035907070776,
+      "delta_1_25": 0.9717167068218062,
+      "auc_30": 0.7333333333333333,
+      "inference_seconds": 3.535867373999963,
+      "pipeline_seconds": 12.58557142899997,
+      "peak_allocated_gib": 5.292422771453857,
+      "overall": 0.16011476299248995,
+      "accuracy": 0.1710361734280968,
+      "completeness": 0.14919335255688307,
+      "correspondence_error": 0.3502304358432134,
+      "normalized_overall": 0.07518467628157101
+    },
+    "more_pixels": {
+      "grid": "expanded",
+      "scene": "office",
+      "budget_seconds": 4.0,
+      "seed": 0,
+      "policy": "more_pixels",
+      "status": "ok",
+      "selected_id": "8f000f9d8a96",
+      "views": 8,
+      "requested_views": 8,
+      "long_edge": 518,
+      "abs_rel": 0.04138773149439875,
+      "delta_1_25": 0.9898549185786275,
+      "auc_30": 0.6555555555555554,
+      "inference_seconds": 2.6035260620000145,
+      "pipeline_seconds": 5.604103182000003,
+      "peak_allocated_gib": 5.286275386810303,
+      "overall": 0.05827735747854354,
+      "accuracy": 0.05518901325075454,
+      "completeness": 0.061365701706332536,
+      "correspondence_error": 0.10934861518464258,
+      "normalized_overall": 0.027365148439030578
+    }
+  },
+  "display": {
+    "bounds": [
+      0.07007244502502569,
+      -0.04692101103268492,
+      1.5436416512087168,
+      0.9944486388026739
+    ],
+    "bounds_source": "GT-only projected 1st-99th percentiles plus 12% margin",
+    "yaw": 12,
+    "pitch": -5,
+    "distance": 1.25,
+    "geometry": "predicted points after the recorded pooled Sim(3)",
+    "clipping": "same display window for both; no score filtering; no smoothing or inpainting"
+  },
+  "colour_quantity": "unsquared predicted-to-GT nearest-neighbour distance",
+  "colour_limits_gt_units": [
+    0,
+    0.5
+  ],
+  "rgb_reconstruction_beside_error": true,
+  "rgb_display": {
+    "source": "native query photograph colours on saved predicted points",
+    "sampling": "full first-query 518-long-edge grid, including pixels without GT",
+    "same_camera_scale_bounds_alignment_as_error": true,
+    "note": "error display uses GT-supported points; RGB uses the full grid only for reconstruction illustration"
+  }
+}

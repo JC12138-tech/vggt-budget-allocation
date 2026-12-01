@@ -1,0 +1,762 @@
+[
+  {
+    "text": "More Images or Higher Resolution?",
+    "bbox": [
+      60,
+      48,
+      1385.0712890625,
+      82
+    ],
+    "size": 82
+  },
+  {
+    "text": "Allocating a fixed inference budget for 3D reconstruction with VGGT",
+    "bbox": [
+      63,
+      151,
+      1020.5146484375001,
+      34
+    ],
+    "size": 34
+  },
+  {
+    "text": "Junchi Fan  |  Chenzhe Zhang  ·  Carnegie Mellon University",
+    "bbox": [
+      63,
+      211,
+      722.8564453125,
+      27
+    ],
+    "size": 27
+  },
+  {
+    "text": "16-825 Learning for 3D Vision",
+    "bbox": [
+      2199.8466796875,
+      211,
+      332.1533203125,
+      25
+    ],
+    "size": 25
+  },
+  {
+    "text": "Higher resolution yields lower 3D error under the same budget",
+    "bbox": [
+      93,
+      310,
+      1635.068359375,
+      55
+    ],
+    "size": 55
+  },
+  {
+    "text": "Resolution-first vs image-count-first allocation in our experiments: 1, 2, 4 and 8 s caps.",
+    "bbox": [
+      96,
+      385,
+      1185.43212890625,
+      31
+    ],
+    "size": 31
+  },
+  {
+    "text": "01",
+    "bbox": [
+      60,
+      493,
+      31.14453125,
+      28
+    ],
+    "size": 28
+  },
+  {
+    "text": "Question & experiment",
+    "bbox": [
+      120,
+      491,
+      394.08398437500006,
+      36
+    ],
+    "size": 36
+  },
+  {
+    "text": "•",
+    "bbox": [
+      60,
+      585,
+      9.802734375,
+      28
+    ],
+    "size": 28
+  },
+  {
+    "text": "Under the same time cap, should we process more images or",
+    "bbox": [
+      88,
+      585,
+      762.5625,
+      28
+    ],
+    "size": 28
+  },
+  {
+    "text": "higher-resolution images?",
+    "bbox": [
+      88,
+      624,
+      322.177734375,
+      28
+    ],
+    "size": 28
+  },
+  {
+    "text": "One ETH3D input image",
+    "bbox": [
+      325.271484375,
+      1030,
+      261.45703125,
+      24
+    ],
+    "size": 24
+  },
+  {
+    "text": "Images",
+    "bbox": [
+      85,
+      1116,
+      99.9423828125,
+      29
+    ],
+    "size": 29
+  },
+  {
+    "text": "Frozen VGGT",
+    "bbox": [
+      311,
+      1116,
+      185.28564453125,
+      29
+    ],
+    "size": 29
+  },
+  {
+    "text": "3D points",
+    "bbox": [
+      649,
+      1116,
+      132.1142578125,
+      29
+    ],
+    "size": 29
+  },
+  {
+    "text": "Image count: 4 / 8 / 12 / 16 / 24 / 32 / all",
+    "bbox": [
+      60,
+      1216,
+      490.7197265625,
+      27
+    ],
+    "size": 27
+  },
+  {
+    "text": "Input resolution: 224 / 336 / 518 px (long edge)",
+    "bbox": [
+      60,
+      1261,
+      559.89404296875,
+      27
+    ],
+    "size": 27
+  },
+  {
+    "text": "•",
+    "bbox": [
+      60,
+      1330,
+      9.45263671875,
+      27
+    ],
+    "size": 27
+  },
+  {
+    "text": "Same 3 query images; aligned Chamfer on their common",
+    "bbox": [
+      88,
+      1330,
+      684.333984375,
+      27
+    ],
+    "size": 27
+  },
+  {
+    "text": "visible geometry.",
+    "bbox": [
+      88,
+      1369,
+      202.5791015625,
+      27
+    ],
+    "size": 27
+  },
+  {
+    "text": "6 evaluation scenes; 23-45 available images per scene.",
+    "bbox": [
+      60,
+      1433,
+      566.40869140625,
+      23
+    ],
+    "size": 23
+  },
+  {
+    "text": "02",
+    "bbox": [
+      900,
+      493,
+      31.14453125,
+      28
+    ],
+    "size": 28
+  },
+  {
+    "text": "Results: higher resolution, lower 3D error",
+    "bbox": [
+      960,
+      491,
+      710.1386718750001,
+      36
+    ],
+    "size": 36
+  },
+  {
+    "text": "Mean Chamfer ↓  |  lower is better",
+    "bbox": [
+      900,
+      585,
+      459.34130859375,
+      29
+    ],
+    "size": 29
+  },
+  {
+    "text": "More images first",
+    "bbox": [
+      934,
+      637,
+      207.0068359375,
+      25
+    ],
+    "size": 25
+  },
+  {
+    "text": "Higher resolution first",
+    "bbox": [
+      1342,
+      637,
+      261.1328125,
+      25
+    ],
+    "size": 25
+  },
+  {
+    "text": "Six-scene mean; same time cap within each pair.",
+    "bbox": [
+      900,
+      690,
+      521.56640625,
+      24
+    ],
+    "size": 24
+  },
+  {
+    "text": "0.0",
+    "bbox": [
+      936.63671875,
+      1208.0,
+      33.36328125,
+      24
+    ],
+    "size": 24
+  },
+  {
+    "text": "0.2",
+    "bbox": [
+      936.63671875,
+      1131.3333333333333,
+      33.36328125,
+      24
+    ],
+    "size": 24
+  },
+  {
+    "text": "0.4",
+    "bbox": [
+      936.63671875,
+      1054.6666666666667,
+      33.36328125,
+      24
+    ],
+    "size": 24
+  },
+  {
+    "text": "0.6",
+    "bbox": [
+      936.63671875,
+      978.0,
+      33.36328125,
+      24
+    ],
+    "size": 24
+  },
+  {
+    "text": "0.8",
+    "bbox": [
+      936.63671875,
+      901.3333333333333,
+      33.36328125,
+      24
+    ],
+    "size": 24
+  },
+  {
+    "text": "1.0",
+    "bbox": [
+      936.63671875,
+      824.6666666666666,
+      33.36328125,
+      24
+    ],
+    "size": 24
+  },
+  {
+    "text": "1.2",
+    "bbox": [
+      936.63671875,
+      748.0,
+      33.36328125,
+      24
+    ],
+    "size": 24
+  },
+  {
+    "text": "1.001",
+    "bbox": [
+      1007.344482421875,
+      797.0989740634542,
+      62.56103515625,
+      25
+    ],
+    "size": 25
+  },
+  {
+    "text": "0.711",
+    "bbox": [
+      1079.344482421875,
+      908.6334664082316,
+      62.56103515625,
+      25
+    ],
+    "size": 25
+  },
+  {
+    "text": "1 s",
+    "bbox": [
+      1054.468017578125,
+      1245,
+      40.31396484375,
+      29
+    ],
+    "size": 29
+  },
+  {
+    "text": "1.022",
+    "bbox": [
+      1176.594482421875,
+      789.3819703117113,
+      62.56103515625,
+      25
+    ],
+    "size": 25
+  },
+  {
+    "text": "0.628",
+    "bbox": [
+      1248.594482421875,
+      940.4098924532501,
+      62.56103515625,
+      25
+    ],
+    "size": 25
+  },
+  {
+    "text": "2 s",
+    "bbox": [
+      1223.718017578125,
+      1245,
+      40.31396484375,
+      29
+    ],
+    "size": 29
+  },
+  {
+    "text": "0.869",
+    "bbox": [
+      1345.844482421875,
+      847.8280152547886,
+      62.56103515625,
+      25
+    ],
+    "size": 25
+  },
+  {
+    "text": "0.397",
+    "bbox": [
+      1417.844482421875,
+      1028.6415574588189,
+      62.56103515625,
+      25
+    ],
+    "size": 25
+  },
+  {
+    "text": "4 s",
+    "bbox": [
+      1392.968017578125,
+      1245,
+      40.31396484375,
+      29
+    ],
+    "size": 29
+  },
+  {
+    "text": "0.536",
+    "bbox": [
+      1515.094482421875,
+      975.6623741428916,
+      62.56103515625,
+      25
+    ],
+    "size": 25
+  },
+  {
+    "text": "0.164",
+    "bbox": [
+      1587.094482421875,
+      1117.9744335262553,
+      62.56103515625,
+      25
+    ],
+    "size": 25
+  },
+  {
+    "text": "8 s",
+    "bbox": [
+      1562.218017578125,
+      1245,
+      40.31396484375,
+      29
+    ],
+    "size": 29
+  },
+  {
+    "text": "Inference time budget",
+    "bbox": [
+      1207.58935546875,
+      1294,
+      241.8212890625,
+      25
+    ],
+    "size": 25
+  },
+  {
+    "text": "Lower mean error with resolution priority at each cap.",
+    "bbox": [
+      900,
+      1345,
+      664.5996093750001,
+      26
+    ],
+    "size": 26
+  },
+  {
+    "text": "Count priority: maximize count, then resolution.",
+    "bbox": [
+      900,
+      1393,
+      500.2265625,
+      24
+    ],
+    "size": 24
+  },
+  {
+    "text": "Resolution priority: maximize resolution, then count.",
+    "bbox": [
+      900,
+      1427,
+      549.5859375,
+      24
+    ],
+    "size": 24
+  },
+  {
+    "text": "Unsquared Chamfer, GT units; six scene means weighted equally.",
+    "bbox": [
+      900,
+      1460,
+      645.6484375,
+      22
+    ],
+    "size": 22
+  },
+  {
+    "text": "Geometry error and 3D reconstruction",
+    "bbox": [
+      1740,
+      585,
+      526.97021484375,
+      29
+    ],
+    "size": 29
+  },
+  {
+    "text": "Office, 4 s; same camera, scale and display bounds",
+    "bbox": [
+      1740,
+      634,
+      572.509765625,
+      25
+    ],
+    "size": 25
+  },
+  {
+    "text": "3D error",
+    "bbox": [
+      1881.421875,
+      680,
+      101.15625000000001,
+      26
+    ],
+    "size": 26
+  },
+  {
+    "text": "RGB point cloud",
+    "bbox": [
+      2237.4599609375,
+      680,
+      205.08007812500003,
+      26
+    ],
+    "size": 26
+  },
+  {
+    "text": "26 images × 336 px  |  3.54 s",
+    "bbox": [
+      1956.97998046875,
+      730,
+      358.0400390625,
+      27
+    ],
+    "size": 27
+  },
+  {
+    "text": "8 images × 518 px  |  2.60 s",
+    "bbox": [
+      1964.488037109375,
+      1063,
+      343.02392578125,
+      27
+    ],
+    "size": 27
+  },
+  {
+    "text": "Error colours: predicted-to-GT distance (GT units)",
+    "bbox": [
+      1893.9248046875,
+      1380,
+      484.150390625,
+      22
+    ],
+    "size": 22
+  },
+  {
+    "text": "0",
+    "bbox": [
+      1815.160400390625,
+      1446,
+      11.67919921875,
+      21
+    ],
+    "size": 21
+  },
+  {
+    "text": "0.1",
+    "bbox": [
+      1932.403564453125,
+      1446,
+      29.192871093750004,
+      21
+    ],
+    "size": 21
+  },
+  {
+    "text": "0.25",
+    "bbox": [
+      2115.56396484375,
+      1446,
+      40.8720703125,
+      21
+    ],
+    "size": 21
+  },
+  {
+    "text": "≥0.5",
+    "bbox": [
+      2430.640869140625,
+      1446,
+      40.71826171875,
+      21
+    ],
+    "size": 21
+  },
+  {
+    "text": "Error: GT-supported samples. RGB: full query grid.",
+    "bbox": [
+      1740,
+      1480,
+      472.66406250000006,
+      21
+    ],
+    "size": 21
+  },
+  {
+    "text": "03",
+    "bbox": [
+      60,
+      1520,
+      31.14453125,
+      28
+    ],
+    "size": 28
+  },
+  {
+    "text": "Why? Three hypotheses remain open",
+    "bbox": [
+      120,
+      1518,
+      640.1250000000001,
+      36
+    ],
+    "size": 36
+  },
+  {
+    "text": "We have conducted mechanism experiments, but have not yet established the cause.",
+    "bbox": [
+      60,
+      1605,
+      1255.87841796875,
+      31
+    ],
+    "size": 31
+  },
+  {
+    "text": "VGGT-specific behavior",
+    "bbox": [
+      84,
+      1690,
+      340.0927734375,
+      30
+    ],
+    "size": 30
+  },
+  {
+    "text": "Feature extraction or cross-image fusion may favor finer inputs.",
+    "bbox": [
+      84,
+      1739,
+      700.29296875,
+      25
+    ],
+    "size": 25
+  },
+  {
+    "text": "Geometric precision limits",
+    "bbox": [
+      924,
+      1690,
+      376.787109375,
+      30
+    ],
+    "size": 30
+  },
+  {
+    "text": "Finer sampling may improve correspondence localization [3].",
+    "bbox": [
+      924,
+      1739,
+      672.5341796875,
+      25
+    ],
+    "size": 25
+  },
+  {
+    "text": "Correlated observations",
+    "bbox": [
+      1764,
+      1690,
+      345.1025390625,
+      30
+    ],
+    "size": 30
+  },
+  {
+    "text": "Added images may share errors and provide fewer independent",
+    "bbox": [
+      1764,
+      1739,
+      705.96923828125,
+      25
+    ],
+    "size": 25
+  },
+  {
+    "text": "constraints.",
+    "bbox": [
+      1764,
+      1772,
+      127.83203125,
+      25
+    ],
+    "size": 25
+  },
+  {
+    "text": "Next: develop the mechanism analysis in the final report.",
+    "bbox": [
+      60,
+      1831,
+      626.708984375,
+      25
+    ],
+    "size": 25
+  },
+  {
+    "text": "[1] VGGT, CVPR 2025.  [2] ETH3D, CVPR 2017.  [3] Gallup et al., Variable Baseline/Resolution Stereo, CVPR 2008.",
+    "bbox": [
+      60,
+      1895,
+      929.4609375000001,
+      18
+    ],
+    "size": 18
+  },
+  {
+    "text": "Scope: six-scene mean common-query Chamfer; same budget caps, different actual times. Images: ETH3D, CC BY-NC-SA 4.0.",
+    "bbox": [
+      60,
+      1920,
+      962.7744140625001,
+      17
+    ],
+    "size": 17
+  }
+]

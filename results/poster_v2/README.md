@@ -1,5 +1,10 @@
 # Research poster v2
 
+**Archived; do not use for the next presentation.** The user withdrew the old
+detail/resize mechanism experiment from the poster on 2026-12-01. Poster work is
+paused; the subsequent additional-image diagnostic is also excluded. See
+[current hypotheses and evidence limits](../../docs/BUDGET_MECHANISM_HYPOTHESES_ZH.md).
+
 **More Images or Higher Resolution?**  
 Compute allocation and the role of image detail in frozen VGGT
 

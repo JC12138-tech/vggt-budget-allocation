@@ -1,0 +1,18 @@
+{
+  "name": "common_start_v1",
+  "development_scenes": ["courtyard"],
+  "evaluation_scenes": ["office", "terrace", "relief", "playground", "delivery_area", "electro"],
+  "development_seeds": [0],
+  "seeds": [0, 1, 2],
+  "warmups": 1,
+  "repeats": 5,
+  "execution_order_seed": 20261202,
+  "conditions": [
+    {"condition": "base4", "baseline": 4, "arm": "baseline", "views": 4, "long_edge": 336},
+    {"condition": "images4", "baseline": 4, "arm": "images", "views": 9, "long_edge": 336},
+    {"condition": "resolution4", "baseline": 4, "arm": "resolution", "views": 4, "long_edge": 504},
+    {"condition": "base8", "baseline": 8, "arm": "baseline", "views": 8, "long_edge": 336},
+    {"condition": "images8", "baseline": 8, "arm": "images", "views": 18, "long_edge": 336},
+    {"condition": "resolution8", "baseline": 8, "arm": "resolution", "views": 8, "long_edge": 504}
+  ]
+}

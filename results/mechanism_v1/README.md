@@ -1,5 +1,9 @@
 # VGGT input-size mechanism study
 
+**Archived direction (2026-12-01): excluded from the current poster at the user's
+request.** Original evidence is preserved. Current explanations are recorded as
+[unconfirmed hypotheses](../../docs/BUDGET_MECHANISM_HYPOTHESES_ZH.md).
+
 Completed 192 successful runs with 24 exact old-output anchors. The study follows
 the literature review and frozen protocol; it does not retrain VGGT.
 

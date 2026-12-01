@@ -1,0 +1,42 @@
+{
+  "source_hashes_verified": true,
+  "unchanged_poster": true,
+  "policies": {
+    "more_views": {
+      "points": 32221,
+      "mean": 0.24442432303740033,
+      "median": 0.2210029966422533,
+      "p90": 0.44324423549291303,
+      "p95": 0.5903259546649428,
+      "fractions_below": {
+        "0.025": 0.020111107662704446,
+        "0.05": 0.04838459389838925,
+        "0.1": 0.1675615281958971,
+        "0.125": 0.23925390273424163,
+        "0.25": 0.5746873157257689,
+        "0.5": 0.9200211042487818
+      },
+      "colour_values_match_raw_distances": true,
+      "brute_force_NN_samples_verified": 25,
+      "pooled_bidirectional_chamfer": 0.16011476299248995
+    },
+    "more_pixels": {
+      "points": 32221,
+      "mean": 0.035400455850268485,
+      "median": 0.03204753101911374,
+      "p90": 0.06177222109916447,
+      "p95": 0.06915883320020737,
+      "fractions_below": {
+        "0.025": 0.35104434995810185,
+        "0.05": 0.7615530244250645,
+        "0.1": 0.9966481487228825,
+        "0.125": 0.9985413239812545,
+        "0.25": 0.9996896434002669,
+        "0.5": 0.9999689643400267
+      },
+      "colour_values_match_raw_distances": true,
+      "brute_force_NN_samples_verified": 25,
+      "pooled_bidirectional_chamfer": 0.05827735747854354
+    }
+  }
+}

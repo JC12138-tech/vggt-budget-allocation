@@ -1,0 +1,1655 @@
+{
+  "status": "archived exploratory inventory; superseded by the user-approved common_start_v1 rerun; unique-record candidate means are diagnostic only, not the main reported seed-slot means",
+  "actual_policy_scene_means": [
+    {
+      "budget_seconds": 1,
+      "policy": "more_views",
+      "scene": "office",
+      "mean_chamfer": 0.44021769606777295,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 16,
+          "long_edge": 224,
+          "chamfer": 0.4580402851380143,
+          "seconds": 0.8614929590000884
+        },
+        {
+          "seed": 1,
+          "views": 12,
+          "long_edge": 224,
+          "chamfer": 0.4719938590415562,
+          "seconds": 0.6025059989999875
+        },
+        {
+          "seed": 2,
+          "views": 16,
+          "long_edge": 224,
+          "chamfer": 0.3906189440237483,
+          "seconds": 0.9017730620000748
+        }
+      ]
+    },
+    {
+      "budget_seconds": 1,
+      "policy": "more_views",
+      "scene": "terrace",
+      "mean_chamfer": 1.2090381695253722,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 16,
+          "long_edge": 224,
+          "chamfer": 1.340089701191086,
+          "seconds": 0.8645633119999729
+        },
+        {
+          "seed": 1,
+          "views": 16,
+          "long_edge": 224,
+          "chamfer": 1.2261215760535782,
+          "seconds": 0.909974628999862
+        },
+        {
+          "seed": 2,
+          "views": 16,
+          "long_edge": 224,
+          "chamfer": 1.0609032313314526,
+          "seconds": 0.8840268540000125
+        }
+      ]
+    },
+    {
+      "budget_seconds": 1,
+      "policy": "more_views",
+      "scene": "relief",
+      "mean_chamfer": 0.7612097341013714,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 16,
+          "long_edge": 224,
+          "chamfer": 0.8284428037336801,
+          "seconds": 0.9059573850001925
+        },
+        {
+          "seed": 1,
+          "views": 16,
+          "long_edge": 224,
+          "chamfer": 0.6671296960390477,
+          "seconds": 0.8938171769998462
+        },
+        {
+          "seed": 2,
+          "views": 16,
+          "long_edge": 224,
+          "chamfer": 0.7880567025313863,
+          "seconds": 0.8580629320001663
+        }
+      ]
+    },
+    {
+      "budget_seconds": 1,
+      "policy": "more_views",
+      "scene": "playground",
+      "mean_chamfer": 0.4480811660899249,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 16,
+          "long_edge": 224,
+          "chamfer": 0.4361152951012332,
+          "seconds": 0.876865749999979
+        },
+        {
+          "seed": 1,
+          "views": 16,
+          "long_edge": 224,
+          "chamfer": 0.5046374938877445,
+          "seconds": 0.907644067000092
+        },
+        {
+          "seed": 2,
+          "views": 16,
+          "long_edge": 224,
+          "chamfer": 0.403490709280797,
+          "seconds": 0.8653752559998793
+        }
+      ]
+    },
+    {
+      "budget_seconds": 1,
+      "policy": "more_views",
+      "scene": "delivery_area",
+      "mean_chamfer": 2.4004567723977672,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 16,
+          "long_edge": 224,
+          "chamfer": 3.578064149144635,
+          "seconds": 0.8858951600000182
+        },
+        {
+          "seed": 1,
+          "views": 16,
+          "long_edge": 224,
+          "chamfer": 1.7893813221786234,
+          "seconds": 0.8669738000003235
+        },
+        {
+          "seed": 2,
+          "views": 16,
+          "long_edge": 224,
+          "chamfer": 1.8339248458700426,
+          "seconds": 0.8648600399997122
+        }
+      ]
+    },
+    {
+      "budget_seconds": 1,
+      "policy": "more_views",
+      "scene": "electro",
+      "mean_chamfer": 0.7498820851724208,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 16,
+          "long_edge": 224,
+          "chamfer": 0.6779013927605939,
+          "seconds": 0.8687519619998056
+        },
+        {
+          "seed": 1,
+          "views": 16,
+          "long_edge": 224,
+          "chamfer": 0.8630286901750188,
+          "seconds": 0.8787262619998728
+        },
+        {
+          "seed": 2,
+          "views": 16,
+          "long_edge": 224,
+          "chamfer": 0.7087161725816499,
+          "seconds": 0.8835921579998285
+        }
+      ]
+    },
+    {
+      "budget_seconds": 1,
+      "policy": "more_pixels",
+      "scene": "office",
+      "mean_chamfer": 0.1828747009528289,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 8,
+          "long_edge": 336,
+          "chamfer": 0.209578643674387,
+          "seconds": 0.909757194000008
+        },
+        {
+          "seed": 1,
+          "views": 8,
+          "long_edge": 336,
+          "chamfer": 0.175468706152774,
+          "seconds": 0.9605696309999985
+        },
+        {
+          "seed": 2,
+          "views": 8,
+          "long_edge": 336,
+          "chamfer": 0.16357675303132568,
+          "seconds": 0.9368147030000102
+        }
+      ]
+    },
+    {
+      "budget_seconds": 1,
+      "policy": "more_pixels",
+      "scene": "terrace",
+      "mean_chamfer": 0.6705670911187874,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 8,
+          "long_edge": 336,
+          "chamfer": 0.6618182500460705,
+          "seconds": 0.8937387149999267
+        },
+        {
+          "seed": 1,
+          "views": 8,
+          "long_edge": 336,
+          "chamfer": 0.6753326070526506,
+          "seconds": 0.9116139550000071
+        },
+        {
+          "seed": 2,
+          "views": 8,
+          "long_edge": 336,
+          "chamfer": 0.6745504162576412,
+          "seconds": 0.920234368000024
+        }
+      ]
+    },
+    {
+      "budget_seconds": 1,
+      "policy": "more_pixels",
+      "scene": "relief",
+      "mean_chamfer": 0.5080593273351987,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 8,
+          "long_edge": 336,
+          "chamfer": 0.3705005295476358,
+          "seconds": 0.9491368949999242
+        },
+        {
+          "seed": 1,
+          "views": 8,
+          "long_edge": 336,
+          "chamfer": 0.7957854018128946,
+          "seconds": 0.9244102440000006
+        },
+        {
+          "seed": 2,
+          "views": 8,
+          "long_edge": 336,
+          "chamfer": 0.3578920506450656,
+          "seconds": 0.8977405089999593
+        }
+      ]
+    },
+    {
+      "budget_seconds": 1,
+      "policy": "more_pixels",
+      "scene": "playground",
+      "mean_chamfer": 0.41702064736948974,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 8,
+          "long_edge": 336,
+          "chamfer": 0.3601449385049207,
+          "seconds": 0.919310276999795
+        },
+        {
+          "seed": 1,
+          "views": 8,
+          "long_edge": 336,
+          "chamfer": 0.44257788657483466,
+          "seconds": 0.9145477029999256
+        },
+        {
+          "seed": 2,
+          "views": 8,
+          "long_edge": 336,
+          "chamfer": 0.4483391170287138,
+          "seconds": 0.9063290220001363
+        }
+      ]
+    },
+    {
+      "budget_seconds": 1,
+      "policy": "more_pixels",
+      "scene": "delivery_area",
+      "mean_chamfer": 2.1174171271627418,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 8,
+          "long_edge": 336,
+          "chamfer": 2.3068346289307033,
+          "seconds": 0.9633990019999601
+        },
+        {
+          "seed": 1,
+          "views": 8,
+          "long_edge": 336,
+          "chamfer": 1.7470290486712994,
+          "seconds": 0.912126532000002
+        },
+        {
+          "seed": 2,
+          "views": 8,
+          "long_edge": 336,
+          "chamfer": 2.298387703886222,
+          "seconds": 0.9541994799999429
+        }
+      ]
+    },
+    {
+      "budget_seconds": 1,
+      "policy": "more_pixels",
+      "scene": "electro",
+      "mean_chamfer": 0.3671894579321108,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 8,
+          "long_edge": 336,
+          "chamfer": 0.3727693351517024,
+          "seconds": 0.9152040510002735
+        },
+        {
+          "seed": 1,
+          "views": 8,
+          "long_edge": 336,
+          "chamfer": 0.341799673776689,
+          "seconds": 0.8930929640000613
+        },
+        {
+          "seed": 2,
+          "views": 8,
+          "long_edge": 336,
+          "chamfer": 0.38699936486794095,
+          "seconds": 0.9444150250001258
+        }
+      ]
+    },
+    {
+      "budget_seconds": 2,
+      "policy": "more_views",
+      "scene": "office",
+      "mean_chamfer": 0.46411500287280805,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 26,
+          "long_edge": 224,
+          "chamfer": 0.46411500287280805,
+          "seconds": 1.4367051179999635
+        },
+        {
+          "seed": 1,
+          "views": 26,
+          "long_edge": 224,
+          "chamfer": 0.46411500287280805,
+          "seconds": 1.4367051179999635
+        },
+        {
+          "seed": 2,
+          "views": 26,
+          "long_edge": 224,
+          "chamfer": 0.46411500287280805,
+          "seconds": 1.4367051179999635
+        }
+      ]
+    },
+    {
+      "budget_seconds": 2,
+      "policy": "more_views",
+      "scene": "terrace",
+      "mean_chamfer": 1.3179462786968417,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 23,
+          "long_edge": 224,
+          "chamfer": 1.3179462786968417,
+          "seconds": 1.2262270490000446
+        },
+        {
+          "seed": 1,
+          "views": 23,
+          "long_edge": 224,
+          "chamfer": 1.3179462786968417,
+          "seconds": 1.2262270490000446
+        },
+        {
+          "seed": 2,
+          "views": 23,
+          "long_edge": 224,
+          "chamfer": 1.3179462786968417,
+          "seconds": 1.2262270490000446
+        }
+      ]
+    },
+    {
+      "budget_seconds": 2,
+      "policy": "more_views",
+      "scene": "relief",
+      "mean_chamfer": 0.7482011021914412,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 31,
+          "long_edge": 224,
+          "chamfer": 0.7482011021914412,
+          "seconds": 1.8019395750000058
+        },
+        {
+          "seed": 1,
+          "views": 31,
+          "long_edge": 224,
+          "chamfer": 0.7482011021914412,
+          "seconds": 1.8019395750000058
+        },
+        {
+          "seed": 2,
+          "views": 31,
+          "long_edge": 224,
+          "chamfer": 0.7482011021914412,
+          "seconds": 1.8019395750000058
+        }
+      ]
+    },
+    {
+      "budget_seconds": 2,
+      "policy": "more_views",
+      "scene": "playground",
+      "mean_chamfer": 0.4380085301064516,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 32,
+          "long_edge": 224,
+          "chamfer": 0.4638017582786961,
+          "seconds": 1.9582387820000804
+        },
+        {
+          "seed": 1,
+          "views": 32,
+          "long_edge": 224,
+          "chamfer": 0.4553614106400192,
+          "seconds": 1.9634237740001481
+        },
+        {
+          "seed": 2,
+          "views": 24,
+          "long_edge": 224,
+          "chamfer": 0.3948624214006395,
+          "seconds": 1.403047800999957
+        }
+      ]
+    },
+    {
+      "budget_seconds": 2,
+      "policy": "more_views",
+      "scene": "delivery_area",
+      "mean_chamfer": 2.3150397001841614,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 32,
+          "long_edge": 224,
+          "chamfer": 2.190706487484126,
+          "seconds": 1.9765849690002142
+        },
+        {
+          "seed": 1,
+          "views": 32,
+          "long_edge": 224,
+          "chamfer": 2.3060403263695735,
+          "seconds": 1.9600694220002879
+        },
+        {
+          "seed": 2,
+          "views": 32,
+          "long_edge": 224,
+          "chamfer": 2.4483722866987847,
+          "seconds": 1.980875370999911
+        }
+      ]
+    },
+    {
+      "budget_seconds": 2,
+      "policy": "more_views",
+      "scene": "electro",
+      "mean_chamfer": 0.8463628941128165,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 32,
+          "long_edge": 224,
+          "chamfer": 0.8636375808390513,
+          "seconds": 1.971362241999941
+        },
+        {
+          "seed": 1,
+          "views": 32,
+          "long_edge": 224,
+          "chamfer": 0.8572594657187671,
+          "seconds": 1.9776564190001409
+        },
+        {
+          "seed": 2,
+          "views": 32,
+          "long_edge": 224,
+          "chamfer": 0.8181916357806313,
+          "seconds": 1.9730930340001578
+        }
+      ]
+    },
+    {
+      "budget_seconds": 2,
+      "policy": "more_pixels",
+      "scene": "office",
+      "mean_chamfer": 0.0752061958047402,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 4,
+          "long_edge": 518,
+          "chamfer": 0.08148239808607836,
+          "seconds": 1.1342921969999793
+        },
+        {
+          "seed": 1,
+          "views": 4,
+          "long_edge": 518,
+          "chamfer": 0.08148239808607836,
+          "seconds": 1.1342921969999793
+        },
+        {
+          "seed": 2,
+          "views": 4,
+          "long_edge": 518,
+          "chamfer": 0.06265379124206386,
+          "seconds": 1.1395681810000156
+        }
+      ]
+    },
+    {
+      "budget_seconds": 2,
+      "policy": "more_pixels",
+      "scene": "terrace",
+      "mean_chamfer": 0.37920206036196885,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 4,
+          "long_edge": 518,
+          "chamfer": 0.36540476205666395,
+          "seconds": 1.115680397999995
+        },
+        {
+          "seed": 1,
+          "views": 4,
+          "long_edge": 518,
+          "chamfer": 0.4067333126197973,
+          "seconds": 1.1201143369999613
+        },
+        {
+          "seed": 2,
+          "views": 4,
+          "long_edge": 518,
+          "chamfer": 0.36546810640944527,
+          "seconds": 1.116067449999946
+        }
+      ]
+    },
+    {
+      "budget_seconds": 2,
+      "policy": "more_pixels",
+      "scene": "relief",
+      "mean_chamfer": 0.948306206068395,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 4,
+          "long_edge": 518,
+          "chamfer": 0.9402325482727917,
+          "seconds": 1.1539344459999938
+        },
+        {
+          "seed": 1,
+          "views": 4,
+          "long_edge": 518,
+          "chamfer": 0.9644535216596015,
+          "seconds": 1.136781830000018
+        },
+        {
+          "seed": 2,
+          "views": 4,
+          "long_edge": 518,
+          "chamfer": 0.9402325482727917,
+          "seconds": 1.1539344459999938
+        }
+      ]
+    },
+    {
+      "budget_seconds": 2,
+      "policy": "more_pixels",
+      "scene": "playground",
+      "mean_chamfer": 0.37213623847082766,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 4,
+          "long_edge": 518,
+          "chamfer": 0.31200918621127244,
+          "seconds": 1.1279767629998787
+        },
+        {
+          "seed": 1,
+          "views": 4,
+          "long_edge": 518,
+          "chamfer": 0.3634522303145763,
+          "seconds": 1.157879555999898
+        },
+        {
+          "seed": 2,
+          "views": 4,
+          "long_edge": 518,
+          "chamfer": 0.44094729888663425,
+          "seconds": 1.196635133999962
+        }
+      ]
+    },
+    {
+      "budget_seconds": 2,
+      "policy": "more_pixels",
+      "scene": "delivery_area",
+      "mean_chamfer": 1.929687496574182,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 4,
+          "long_edge": 518,
+          "chamfer": 1.778028450923682,
+          "seconds": 1.1488922779999484
+        },
+        {
+          "seed": 1,
+          "views": 4,
+          "long_edge": 518,
+          "chamfer": 1.5990005732788342,
+          "seconds": 1.1993041850000736
+        },
+        {
+          "seed": 2,
+          "views": 4,
+          "long_edge": 518,
+          "chamfer": 2.4120334655200297,
+          "seconds": 1.1524894789999962
+        }
+      ]
+    },
+    {
+      "budget_seconds": 2,
+      "policy": "more_pixels",
+      "scene": "electro",
+      "mean_chamfer": 0.06122000779944925,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 4,
+          "long_edge": 518,
+          "chamfer": 0.06049241858138554,
+          "seconds": 1.166838577999897
+        },
+        {
+          "seed": 1,
+          "views": 4,
+          "long_edge": 518,
+          "chamfer": 0.055009906115854997,
+          "seconds": 1.1583424790001118
+        },
+        {
+          "seed": 2,
+          "views": 4,
+          "long_edge": 518,
+          "chamfer": 0.0681576987011072,
+          "seconds": 1.1256419790001928
+        }
+      ]
+    },
+    {
+      "budget_seconds": 4,
+      "policy": "more_views",
+      "scene": "office",
+      "mean_chamfer": 0.16011476299248995,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 26,
+          "long_edge": 336,
+          "chamfer": 0.16011476299248995,
+          "seconds": 3.535867373999963
+        },
+        {
+          "seed": 1,
+          "views": 26,
+          "long_edge": 336,
+          "chamfer": 0.16011476299248995,
+          "seconds": 3.535867373999963
+        },
+        {
+          "seed": 2,
+          "views": 26,
+          "long_edge": 336,
+          "chamfer": 0.16011476299248995,
+          "seconds": 3.535867373999963
+        }
+      ]
+    },
+    {
+      "budget_seconds": 4,
+      "policy": "more_views",
+      "scene": "terrace",
+      "mean_chamfer": 0.7429508439180132,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 23,
+          "long_edge": 336,
+          "chamfer": 0.7429508439180132,
+          "seconds": 3.076838209000016
+        },
+        {
+          "seed": 1,
+          "views": 23,
+          "long_edge": 336,
+          "chamfer": 0.7429508439180132,
+          "seconds": 3.076838209000016
+        },
+        {
+          "seed": 2,
+          "views": 23,
+          "long_edge": 336,
+          "chamfer": 0.7429508439180132,
+          "seconds": 3.076838209000016
+        }
+      ]
+    },
+    {
+      "budget_seconds": 4,
+      "policy": "more_views",
+      "scene": "relief",
+      "mean_chamfer": 0.7482011021914412,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 31,
+          "long_edge": 224,
+          "chamfer": 0.7482011021914412,
+          "seconds": 1.8019395750000058
+        },
+        {
+          "seed": 1,
+          "views": 31,
+          "long_edge": 224,
+          "chamfer": 0.7482011021914412,
+          "seconds": 1.8019395750000058
+        },
+        {
+          "seed": 2,
+          "views": 31,
+          "long_edge": 224,
+          "chamfer": 0.7482011021914412,
+          "seconds": 1.8019395750000058
+        }
+      ]
+    },
+    {
+      "budget_seconds": 4,
+      "policy": "more_views",
+      "scene": "playground",
+      "mean_chamfer": 0.45114604333646996,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 38,
+          "long_edge": 224,
+          "chamfer": 0.45114604333646996,
+          "seconds": 2.290199356999892
+        },
+        {
+          "seed": 1,
+          "views": 38,
+          "long_edge": 224,
+          "chamfer": 0.45114604333646996,
+          "seconds": 2.290199356999892
+        },
+        {
+          "seed": 2,
+          "views": 38,
+          "long_edge": 224,
+          "chamfer": 0.45114604333646996,
+          "seconds": 2.290199356999892
+        }
+      ]
+    },
+    {
+      "budget_seconds": 4,
+      "policy": "more_views",
+      "scene": "delivery_area",
+      "mean_chamfer": 2.2202610853552875,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 44,
+          "long_edge": 224,
+          "chamfer": 2.2202610853552875,
+          "seconds": 2.6485948270001245
+        },
+        {
+          "seed": 1,
+          "views": 44,
+          "long_edge": 224,
+          "chamfer": 2.2202610853552875,
+          "seconds": 2.6485948270001245
+        },
+        {
+          "seed": 2,
+          "views": 44,
+          "long_edge": 224,
+          "chamfer": 2.2202610853552875,
+          "seconds": 2.6485948270001245
+        }
+      ]
+    },
+    {
+      "budget_seconds": 4,
+      "policy": "more_views",
+      "scene": "electro",
+      "mean_chamfer": 0.8921920103922162,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 45,
+          "long_edge": 224,
+          "chamfer": 0.8921920103922162,
+          "seconds": 2.724144970999987
+        },
+        {
+          "seed": 1,
+          "views": 45,
+          "long_edge": 224,
+          "chamfer": 0.8921920103922162,
+          "seconds": 2.724144970999987
+        },
+        {
+          "seed": 2,
+          "views": 45,
+          "long_edge": 224,
+          "chamfer": 0.8921920103922162,
+          "seconds": 2.724144970999987
+        }
+      ]
+    },
+    {
+      "budget_seconds": 4,
+      "policy": "more_pixels",
+      "scene": "office",
+      "mean_chamfer": 0.05679254502952891,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 8,
+          "long_edge": 518,
+          "chamfer": 0.05827735747854354,
+          "seconds": 2.6035260620000145
+        },
+        {
+          "seed": 1,
+          "views": 8,
+          "long_edge": 518,
+          "chamfer": 0.040887163773594824,
+          "seconds": 2.6096053400000017
+        },
+        {
+          "seed": 2,
+          "views": 8,
+          "long_edge": 518,
+          "chamfer": 0.07121311383644835,
+          "seconds": 2.4910570509999843
+        }
+      ]
+    },
+    {
+      "budget_seconds": 4,
+      "policy": "more_pixels",
+      "scene": "terrace",
+      "mean_chamfer": 0.3455300198285695,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 8,
+          "long_edge": 518,
+          "chamfer": 0.3825032995017661,
+          "seconds": 2.4896833689999767
+        },
+        {
+          "seed": 1,
+          "views": 8,
+          "long_edge": 518,
+          "chamfer": 0.36153325530476654,
+          "seconds": 2.530483401999959
+        },
+        {
+          "seed": 2,
+          "views": 12,
+          "long_edge": 518,
+          "chamfer": 0.29255350467917585,
+          "seconds": 3.98674183899999
+        }
+      ]
+    },
+    {
+      "budget_seconds": 4,
+      "policy": "more_pixels",
+      "scene": "relief",
+      "mean_chamfer": 0.3801862120408302,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 8,
+          "long_edge": 518,
+          "chamfer": 0.10212998087671589,
+          "seconds": 2.6227931290000015
+        },
+        {
+          "seed": 1,
+          "views": 8,
+          "long_edge": 518,
+          "chamfer": 0.9387690907525178,
+          "seconds": 2.4953575979999414
+        },
+        {
+          "seed": 2,
+          "views": 8,
+          "long_edge": 518,
+          "chamfer": 0.0996595644932569,
+          "seconds": 2.676395677000073
+        }
+      ]
+    },
+    {
+      "budget_seconds": 4,
+      "policy": "more_pixels",
+      "scene": "playground",
+      "mean_chamfer": 0.33806703655422093,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 8,
+          "long_edge": 518,
+          "chamfer": 0.28726838818941813,
+          "seconds": 2.492697294999971
+        },
+        {
+          "seed": 1,
+          "views": 8,
+          "long_edge": 518,
+          "chamfer": 0.3074654129660508,
+          "seconds": 2.5470632359999854
+        },
+        {
+          "seed": 2,
+          "views": 8,
+          "long_edge": 518,
+          "chamfer": 0.4194673085071938,
+          "seconds": 2.717825131000154
+        }
+      ]
+    },
+    {
+      "budget_seconds": 4,
+      "policy": "more_pixels",
+      "scene": "delivery_area",
+      "mean_chamfer": 1.2046641613998743,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 8,
+          "long_edge": 518,
+          "chamfer": 2.9945931204251943,
+          "seconds": 2.6228283410000586
+        },
+        {
+          "seed": 1,
+          "views": 8,
+          "long_edge": 518,
+          "chamfer": 0.39152410517441005,
+          "seconds": 2.5198079889999008
+        },
+        {
+          "seed": 2,
+          "views": 8,
+          "long_edge": 518,
+          "chamfer": 0.2278752586000185,
+          "seconds": 2.8374994630000856
+        }
+      ]
+    },
+    {
+      "budget_seconds": 4,
+      "policy": "more_pixels",
+      "scene": "electro",
+      "mean_chamfer": 0.05950086492198428,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 8,
+          "long_edge": 518,
+          "chamfer": 0.06199331108902192,
+          "seconds": 2.732789227000012
+        },
+        {
+          "seed": 1,
+          "views": 8,
+          "long_edge": 518,
+          "chamfer": 0.052414921447634974,
+          "seconds": 2.589408693000223
+        },
+        {
+          "seed": 2,
+          "views": 8,
+          "long_edge": 518,
+          "chamfer": 0.06409436222929595,
+          "seconds": 2.512389802999678
+        }
+      ]
+    },
+    {
+      "budget_seconds": 8,
+      "policy": "more_views",
+      "scene": "office",
+      "mean_chamfer": 0.16011476299248995,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 26,
+          "long_edge": 336,
+          "chamfer": 0.16011476299248995,
+          "seconds": 3.535867373999963
+        },
+        {
+          "seed": 1,
+          "views": 26,
+          "long_edge": 336,
+          "chamfer": 0.16011476299248995,
+          "seconds": 3.535867373999963
+        },
+        {
+          "seed": 2,
+          "views": 26,
+          "long_edge": 336,
+          "chamfer": 0.16011476299248995,
+          "seconds": 3.535867373999963
+        }
+      ]
+    },
+    {
+      "budget_seconds": 8,
+      "policy": "more_views",
+      "scene": "terrace",
+      "mean_chamfer": 0.7429508439180132,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 23,
+          "long_edge": 336,
+          "chamfer": 0.7429508439180132,
+          "seconds": 3.076838209000016
+        },
+        {
+          "seed": 1,
+          "views": 23,
+          "long_edge": 336,
+          "chamfer": 0.7429508439180132,
+          "seconds": 3.076838209000016
+        },
+        {
+          "seed": 2,
+          "views": 23,
+          "long_edge": 336,
+          "chamfer": 0.7429508439180132,
+          "seconds": 3.076838209000016
+        }
+      ]
+    },
+    {
+      "budget_seconds": 8,
+      "policy": "more_views",
+      "scene": "relief",
+      "mean_chamfer": 0.3521978497759187,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 31,
+          "long_edge": 336,
+          "chamfer": 0.3521978497759187,
+          "seconds": 4.340676852999991
+        },
+        {
+          "seed": 1,
+          "views": 31,
+          "long_edge": 336,
+          "chamfer": 0.3521978497759187,
+          "seconds": 4.340676852999991
+        },
+        {
+          "seed": 2,
+          "views": 31,
+          "long_edge": 336,
+          "chamfer": 0.3521978497759187,
+          "seconds": 4.340676852999991
+        }
+      ]
+    },
+    {
+      "budget_seconds": 8,
+      "policy": "more_views",
+      "scene": "playground",
+      "mean_chamfer": 0.39537548215027457,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 38,
+          "long_edge": 336,
+          "chamfer": 0.39537548215027457,
+          "seconds": 5.694759726000029
+        },
+        {
+          "seed": 1,
+          "views": 38,
+          "long_edge": 336,
+          "chamfer": 0.39537548215027457,
+          "seconds": 5.694759726000029
+        },
+        {
+          "seed": 2,
+          "views": 38,
+          "long_edge": 336,
+          "chamfer": 0.39537548215027457,
+          "seconds": 5.694759726000029
+        }
+      ]
+    },
+    {
+      "budget_seconds": 8,
+      "policy": "more_views",
+      "scene": "delivery_area",
+      "mean_chamfer": 0.671149281578002,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 44,
+          "long_edge": 336,
+          "chamfer": 0.671149281578002,
+          "seconds": 7.99738618299989
+        },
+        {
+          "seed": 1,
+          "views": 44,
+          "long_edge": 336,
+          "chamfer": 0.671149281578002,
+          "seconds": 7.99738618299989
+        },
+        {
+          "seed": 2,
+          "views": 44,
+          "long_edge": 336,
+          "chamfer": 0.671149281578002,
+          "seconds": 7.99738618299989
+        }
+      ]
+    },
+    {
+      "budget_seconds": 8,
+      "policy": "more_views",
+      "scene": "electro",
+      "mean_chamfer": 0.8921920103922162,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 45,
+          "long_edge": 224,
+          "chamfer": 0.8921920103922162,
+          "seconds": 2.724144970999987
+        },
+        {
+          "seed": 1,
+          "views": 45,
+          "long_edge": 224,
+          "chamfer": 0.8921920103922162,
+          "seconds": 2.724144970999987
+        },
+        {
+          "seed": 2,
+          "views": 45,
+          "long_edge": 224,
+          "chamfer": 0.8921920103922162,
+          "seconds": 2.724144970999987
+        }
+      ]
+    },
+    {
+      "budget_seconds": 8,
+      "policy": "more_pixels",
+      "scene": "office",
+      "mean_chamfer": 0.04123881437496006,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 16,
+          "long_edge": 518,
+          "chamfer": 0.036253251391538885,
+          "seconds": 6.321906829999989
+        },
+        {
+          "seed": 1,
+          "views": 16,
+          "long_edge": 518,
+          "chamfer": 0.03805852861196814,
+          "seconds": 6.308977142000003
+        },
+        {
+          "seed": 2,
+          "views": 16,
+          "long_edge": 518,
+          "chamfer": 0.04940466312137317,
+          "seconds": 6.305656671000065
+        }
+      ]
+    },
+    {
+      "budget_seconds": 8,
+      "policy": "more_pixels",
+      "scene": "terrace",
+      "mean_chamfer": 0.3209963770923563,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 16,
+          "long_edge": 518,
+          "chamfer": 0.3237952076621138,
+          "seconds": 6.313699597000095
+        },
+        {
+          "seed": 1,
+          "views": 16,
+          "long_edge": 518,
+          "chamfer": 0.35850505984295344,
+          "seconds": 6.317095214000119
+        },
+        {
+          "seed": 2,
+          "views": 16,
+          "long_edge": 518,
+          "chamfer": 0.28068886377200164,
+          "seconds": 6.318385959999887
+        }
+      ]
+    },
+    {
+      "budget_seconds": 8,
+      "policy": "more_pixels",
+      "scene": "relief",
+      "mean_chamfer": 0.08347920730219657,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 16,
+          "long_edge": 518,
+          "chamfer": 0.08820321171182677,
+          "seconds": 6.305858667000166
+        },
+        {
+          "seed": 1,
+          "views": 16,
+          "long_edge": 518,
+          "chamfer": 0.0944870163242025,
+          "seconds": 6.338660441999991
+        },
+        {
+          "seed": 2,
+          "views": 16,
+          "long_edge": 518,
+          "chamfer": 0.06774739387056046,
+          "seconds": 6.43245062799997
+        }
+      ]
+    },
+    {
+      "budget_seconds": 8,
+      "policy": "more_pixels",
+      "scene": "playground",
+      "mean_chamfer": 0.2771431087065224,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 16,
+          "long_edge": 518,
+          "chamfer": 0.2854730128076677,
+          "seconds": 6.434903752000082
+        },
+        {
+          "seed": 1,
+          "views": 16,
+          "long_edge": 518,
+          "chamfer": 0.2762068187168115,
+          "seconds": 6.321496354999908
+        },
+        {
+          "seed": 2,
+          "views": 16,
+          "long_edge": 518,
+          "chamfer": 0.269749494595088,
+          "seconds": 6.296589519000008
+        }
+      ]
+    },
+    {
+      "budget_seconds": 8,
+      "policy": "more_pixels",
+      "scene": "delivery_area",
+      "mean_chamfer": 0.21448151268193358,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 16,
+          "long_edge": 518,
+          "chamfer": 0.23565682257210568,
+          "seconds": 6.308203780999975
+        },
+        {
+          "seed": 1,
+          "views": 16,
+          "long_edge": 518,
+          "chamfer": 0.22280893788054956,
+          "seconds": 6.301534519000143
+        },
+        {
+          "seed": 2,
+          "views": 16,
+          "long_edge": 518,
+          "chamfer": 0.18497877759314546,
+          "seconds": 6.315294905999963
+        }
+      ]
+    },
+    {
+      "budget_seconds": 8,
+      "policy": "more_pixels",
+      "scene": "electro",
+      "mean_chamfer": 0.04914810725716603,
+      "seed_choices": [
+        {
+          "seed": 0,
+          "views": 16,
+          "long_edge": 518,
+          "chamfer": 0.05612320550437123,
+          "seconds": 6.310337719000017
+        },
+        {
+          "seed": 1,
+          "views": 16,
+          "long_edge": 518,
+          "chamfer": 0.04082062307040986,
+          "seconds": 6.313075744999878
+        },
+        {
+          "seed": 2,
+          "views": 16,
+          "long_edge": 518,
+          "chamfer": 0.050500493196717004,
+          "seconds": 6.2978548999999475
+        }
+      ]
+    }
+  ],
+  "fixed_configuration_candidates": [
+    {
+      "views": 4,
+      "long_edge": 224,
+      "mean_chamfer_unique_records": 1.326852439048809,
+      "max_record_median_seconds": 0.3165500059999431,
+      "feasible_caps": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "unique_records": 16,
+      "scene_means": {
+        "office": 0.580678417494074,
+        "terrace": 1.5594478560370082,
+        "relief": 1.2722593051663602,
+        "playground": 0.4676598550966949,
+        "delivery_area": 3.345227237645166,
+        "electro": 0.735841962853551
+      },
+      "caution": "Exploratory unique-record means; final plotting must preserve the original three seed-slot weighting."
+    },
+    {
+      "views": 4,
+      "long_edge": 336,
+      "mean_chamfer_unique_records": 0.8639405332619888,
+      "max_record_median_seconds": 0.4624144609999803,
+      "feasible_caps": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "unique_records": 16,
+      "scene_means": {
+        "office": 0.20738537965959736,
+        "terrace": 1.1666501221353003,
+        "relief": 0.9580846320809179,
+        "playground": 0.43414951878953983,
+        "delivery_area": 2.0138932857263896,
+        "electro": 0.40348026118018776
+      },
+      "caution": "Exploratory unique-record means; final plotting must preserve the original three seed-slot weighting."
+    },
+    {
+      "views": 4,
+      "long_edge": 518,
+      "mean_chamfer_unique_records": 0.6277761554727825,
+      "max_record_median_seconds": 1.1993041850000736,
+      "feasible_caps": [
+        2,
+        4,
+        8
+      ],
+      "unique_records": 16,
+      "scene_means": {
+        "office": 0.0720680946640711,
+        "terrace": 0.37920206036196885,
+        "relief": 0.9523430349661965,
+        "playground": 0.37213623847082766,
+        "delivery_area": 1.929687496574182,
+        "electro": 0.06122000779944925
+      },
+      "caution": "Exploratory unique-record means; final plotting must preserve the original three seed-slot weighting."
+    },
+    {
+      "views": 8,
+      "long_edge": 224,
+      "mean_chamfer_unique_records": 1.1570980543669496,
+      "max_record_median_seconds": 0.49185303299987027,
+      "feasible_caps": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "unique_records": 18,
+      "scene_means": {
+        "office": 0.5669462826137686,
+        "terrace": 1.39054343571519,
+        "relief": 0.8512318298211157,
+        "playground": 0.4032924969302116,
+        "delivery_area": 3.0265401144126334,
+        "electro": 0.7040341667087784
+      },
+      "caution": "Exploratory unique-record means; final plotting must preserve the original three seed-slot weighting."
+    },
+    {
+      "views": 8,
+      "long_edge": 336,
+      "mean_chamfer_unique_records": 0.7105213919785263,
+      "max_record_median_seconds": 0.9633990019999601,
+      "feasible_caps": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "unique_records": 18,
+      "scene_means": {
+        "office": 0.1828747009528289,
+        "terrace": 0.6705670911187874,
+        "relief": 0.5080593273351987,
+        "playground": 0.41702064736948974,
+        "delivery_area": 2.1174171271627418,
+        "electro": 0.3671894579321108
+      },
+      "caution": "Exploratory unique-record means; final plotting must preserve the original three seed-slot weighting."
+    },
+    {
+      "views": 8,
+      "long_edge": 518,
+      "mean_chamfer_unique_records": 0.3980864689179577,
+      "max_record_median_seconds": 2.8374994630000856,
+      "feasible_caps": [
+        4,
+        8
+      ],
+      "unique_records": 18,
+      "scene_means": {
+        "office": 0.05679254502952891,
+        "terrace": 0.3493079935613073,
+        "relief": 0.3801862120408302,
+        "playground": 0.33806703655422093,
+        "delivery_area": 1.2046641613998743,
+        "electro": 0.05950086492198428
+      },
+      "caution": "Exploratory unique-record means; final plotting must preserve the original three seed-slot weighting."
+    },
+    {
+      "views": 12,
+      "long_edge": 224,
+      "mean_chamfer_unique_records": 1.0446392926340733,
+      "max_record_median_seconds": 0.6290205679999872,
+      "feasible_caps": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "unique_records": 18,
+      "scene_means": {
+        "office": 0.4475193973135611,
+        "terrace": 1.2690542940232767,
+        "relief": 0.9125193596338349,
+        "playground": 0.4159012739298627,
+        "delivery_area": 2.4580179411006706,
+        "electro": 0.7648234898032334
+      },
+      "caution": "Exploratory unique-record means; final plotting must preserve the original three seed-slot weighting."
+    },
+    {
+      "views": 12,
+      "long_edge": 336,
+      "mean_chamfer_unique_records": 0.606830610716719,
+      "max_record_median_seconds": 1.6057004329998108,
+      "feasible_caps": [
+        2,
+        4,
+        8
+      ],
+      "unique_records": 18,
+      "scene_means": {
+        "office": 0.1690576075004072,
+        "terrace": 0.7233479403543791,
+        "relief": 0.500519387871712,
+        "playground": 0.40216947889244614,
+        "delivery_area": 1.480510011524195,
+        "electro": 0.3653792381571746
+      },
+      "caution": "Exploratory unique-record means; final plotting must preserve the original three seed-slot weighting."
+    },
+    {
+      "views": 12,
+      "long_edge": 518,
+      "mean_chamfer_unique_records": 0.25192850454582877,
+      "max_record_median_seconds": 4.126564450999922,
+      "feasible_caps": [
+        8
+      ],
+      "unique_records": 18,
+      "scene_means": {
+        "office": 0.048646267827342674,
+        "terrace": 0.366375305901847,
+        "relief": 0.35658116377565247,
+        "playground": 0.2862251880468652,
+        "delivery_area": 0.40272493423247685,
+        "electro": 0.051018167490788364
+      },
+      "caution": "Exploratory unique-record means; final plotting must preserve the original three seed-slot weighting."
+    },
+    {
+      "views": 16,
+      "long_edge": 224,
+      "mean_chamfer_unique_records": 1.0026356719371148,
+      "max_record_median_seconds": 1.0057284069999923,
+      "feasible_caps": [
+        2,
+        4,
+        8
+      ],
+      "unique_records": 18,
+      "scene_means": {
+        "office": 0.44714610433583174,
+        "terrace": 1.2090381695253722,
+        "relief": 0.7612097341013714,
+        "playground": 0.4480811660899249,
+        "delivery_area": 2.4004567723977672,
+        "electro": 0.7498820851724208
+      },
+      "caution": "Exploratory unique-record means; final plotting must preserve the original three seed-slot weighting."
+    },
+    {
+      "views": 16,
+      "long_edge": 336,
+      "mean_chamfer_unique_records": 0.46041556776835474,
+      "max_record_median_seconds": 2.2334123369998906,
+      "feasible_caps": [
+        4,
+        8
+      ],
+      "unique_records": 18,
+      "scene_means": {
+        "office": 0.1700025427348172,
+        "terrace": 0.7320242035277823,
+        "relief": 0.35802887358006896,
+        "playground": 0.3903977114703244,
+        "delivery_area": 0.7535883686641208,
+        "electro": 0.3584517066330146
+      },
+      "caution": "Exploratory unique-record means; final plotting must preserve the original three seed-slot weighting."
+    },
+    {
+      "views": 16,
+      "long_edge": 518,
+      "mean_chamfer_unique_records": 0.16441452123585582,
+      "max_record_median_seconds": 6.434903752000082,
+      "feasible_caps": [
+        8
+      ],
+      "unique_records": 18,
+      "scene_means": {
+        "office": 0.04123881437496006,
+        "terrace": 0.3209963770923563,
+        "relief": 0.08347920730219657,
+        "playground": 0.2771431087065224,
+        "delivery_area": 0.21448151268193358,
+        "electro": 0.04914810725716603
+      },
+      "caution": "Exploratory unique-record means; final plotting must preserve the original three seed-slot weighting."
+    }
+  ],
+  "sources": {
+    "results/chamfer_v1/policy_choices.json": "1dc9ab80868f613cbfc15c0bdc126b6b431919c6541510d293ab4ebc55311944",
+    "results/chamfer_v1/measurements.json": "b712fd1b0786c913a421f422f7d8b67935ec0448aed1b02e59f0c19aa96dc527",
+    "results/chamfer_v1/inputs.json": "93bbf99316a7d7fb8744fe6e0405609bdb61d6653de054c2013d150072a4a3dd"
+  }
+}

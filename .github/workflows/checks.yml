@@ -20,3 +20,4 @@ jobs:
       - run: python -m unittest discover -s tests -p 'test_chamfer_analysis.py' -v
       - run: python scripts/check_chamfer_results.py
       - run: python scripts/check_mechanism_results.py
+      - run: python scripts/check_common_start_results.py

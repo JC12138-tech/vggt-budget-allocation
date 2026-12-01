@@ -1,0 +1,14 @@
+{
+  "pages": 1,
+  "size_inches": [
+    36,
+    27
+  ],
+  "overlapping_text_boxes": 0,
+  "error_images_bitwise_unchanged": true,
+  "same_camera_scale_alignment_and_bounds": true,
+  "RGB_GT_subset_geometry_matches": true,
+  "verified_source_hashes": 11,
+  "new_inference_runs": 0,
+  "pdf_sha256": "db5096deb1dd92ca1037ee79846ca8b5f50e7e054103d27f47fee153783c40e1"
+}

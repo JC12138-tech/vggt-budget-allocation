@@ -1,0 +1,832 @@
+[
+  {
+    "text": "More Images or Higher Resolution?",
+    "bbox": [
+      60,
+      46,
+      1385.0712890625,
+      82
+    ],
+    "size": 82
+  },
+  {
+    "text": "Image Count vs. Resolution in VGGT 3D Reconstruction",
+    "bbox": [
+      60,
+      157,
+      1073.08935546875,
+      43
+    ],
+    "size": 43
+  },
+  {
+    "text": "Junchi Fan \u00b7 Chenzhe Zhang     |     Carnegie Mellon University \u00b7 16-825",
+    "bbox": [
+      60,
+      229,
+      924.70068359375,
+      29
+    ],
+    "size": 29
+  },
+  {
+    "text": "Higher resolution gives larger mean 3D gains",
+    "bbox": [
+      90,
+      322,
+      1161.3427734375,
+      54
+    ],
+    "size": 54
+  },
+  {
+    "text": "Measured on six ETH3D scenes, from 4-image and 8-image starting configurations.",
+    "bbox": [
+      90,
+      391,
+      1071.88134765625,
+      29
+    ],
+    "size": 29
+  },
+  {
+    "text": "01",
+    "bbox": [
+      60,
+      492,
+      31.14453125,
+      28
+    ],
+    "size": 28
+  },
+  {
+    "text": "Question & experiment",
+    "bbox": [
+      120,
+      490,
+      394.08398437500006,
+      36
+    ],
+    "size": 36
+  },
+  {
+    "text": "\u2022",
+    "bbox": [
+      60,
+      585,
+      11.55322265625,
+      33
+    ],
+    "size": 33
+  },
+  {
+    "text": "Where should the same extra image tokens go?",
+    "bbox": [
+      88,
+      585,
+      700.71826171875,
+      33
+    ],
+    "size": 33
+  },
+  {
+    "text": "\u2022",
+    "bbox": [
+      60,
+      681,
+      9.802734375,
+      28
+    ],
+    "size": 28
+  },
+  {
+    "text": "Start from identical images; change one factor.",
+    "bbox": [
+      88,
+      681,
+      578.962890625,
+      28
+    ],
+    "size": 28
+  },
+  {
+    "text": "Common start",
+    "bbox": [
+      60,
+      796,
+      176.23632812500003,
+      26
+    ],
+    "size": 26
+  },
+  {
+    "text": "Add images",
+    "bbox": [
+      347,
+      796,
+      147.3671875,
+      26
+    ],
+    "size": 26
+  },
+  {
+    "text": "Raise resolution",
+    "bbox": [
+      610,
+      796,
+      202.27441406250003,
+      26
+    ],
+    "size": 26
+  },
+  {
+    "text": "4 \u00d7 336",
+    "bbox": [
+      78,
+      867,
+      117.74902343750001,
+      35
+    ],
+    "size": 35
+  },
+  {
+    "text": "9 \u00d7 336",
+    "bbox": [
+      365,
+      867,
+      117.74902343750001,
+      35
+    ],
+    "size": 35
+  },
+  {
+    "text": "4 \u00d7 504",
+    "bbox": [
+      628,
+      867,
+      117.74902343750001,
+      35
+    ],
+    "size": 35
+  },
+  {
+    "text": "Both paths add 2,880 patch tokens.",
+    "bbox": [
+      60,
+      950,
+      424.81494140625,
+      27
+    ],
+    "size": 27
+  },
+  {
+    "text": "8 \u00d7 336",
+    "bbox": [
+      78,
+      1026,
+      117.74902343750001,
+      35
+    ],
+    "size": 35
+  },
+  {
+    "text": "18 \u00d7 336",
+    "bbox": [
+      365,
+      1026,
+      137.21435546875,
+      35
+    ],
+    "size": 35
+  },
+  {
+    "text": "8 \u00d7 504",
+    "bbox": [
+      628,
+      1026,
+      117.74902343750001,
+      35
+    ],
+    "size": 35
+  },
+  {
+    "text": "Both paths add 5,760 patch tokens.",
+    "bbox": [
+      60,
+      1109,
+      424.81494140625,
+      27
+    ],
+    "size": 27
+  },
+  {
+    "text": "Labels: number of images \u00d7 input edge (px).",
+    "bbox": [
+      60,
+      1184,
+      489.8681640625,
+      25
+    ],
+    "size": 25
+  },
+  {
+    "text": "Patch tokens = N \u00d7 (R / 14)\u00b2",
+    "bbox": [
+      60,
+      1240,
+      399.669921875,
+      31
+    ],
+    "size": 31
+  },
+  {
+    "text": "\u2022",
+    "bbox": [
+      60,
+      1320,
+      9.45263671875,
+      27
+    ],
+    "size": 27
+  },
+  {
+    "text": "Frozen VGGT; same 3 query regions for evaluation.",
+    "bbox": [
+      88,
+      1320,
+      619.787109375,
+      27
+    ],
+    "size": 27
+  },
+  {
+    "text": "6 scenes \u00b7 3 paired trials per scene",
+    "bbox": [
+      60,
+      1430,
+      447.240234375,
+      27
+    ],
+    "size": 27
+  },
+  {
+    "text": "Equal patch tokens; measured runtime may differ.",
+    "bbox": [
+      60,
+      1474,
+      529.59375,
+      24
+    ],
+    "size": 24
+  },
+  {
+    "text": "02",
+    "bbox": [
+      900,
+      492,
+      31.14453125,
+      28
+    ],
+    "size": 28
+  },
+  {
+    "text": "Results: gains from the same baseline",
+    "bbox": [
+      960,
+      490,
+      656.2089843750001,
+      36
+    ],
+    "size": 36
+  },
+  {
+    "text": "Chamfer error reduction (%) \u2191",
+    "bbox": [
+      900,
+      585,
+      451.625,
+      32
+    ],
+    "size": 32
+  },
+  {
+    "text": "More reduction = better reconstruction",
+    "bbox": [
+      900,
+      632,
+      423.13232421875,
+      25
+    ],
+    "size": 25
+  },
+  {
+    "text": "Add images",
+    "bbox": [
+      932,
+      683,
+      153.03515625,
+      27
+    ],
+    "size": 27
+  },
+  {
+    "text": "Raise resolution",
+    "bbox": [
+      1312,
+      683,
+      210.05419921875,
+      27
+    ],
+    "size": 27
+  },
+  {
+    "text": "0",
+    "bbox": [
+      954.65234375,
+      1186.0,
+      13.34765625,
+      24
+    ],
+    "size": 24
+  },
+  {
+    "text": "10",
+    "bbox": [
+      941.3046875,
+      1126.857142857143,
+      26.6953125,
+      24
+    ],
+    "size": 24
+  },
+  {
+    "text": "20",
+    "bbox": [
+      941.3046875,
+      1067.7142857142858,
+      26.6953125,
+      24
+    ],
+    "size": 24
+  },
+  {
+    "text": "30",
+    "bbox": [
+      941.3046875,
+      1008.5714285714286,
+      26.6953125,
+      24
+    ],
+    "size": 24
+  },
+  {
+    "text": "40",
+    "bbox": [
+      941.3046875,
+      949.4285714285714,
+      26.6953125,
+      24
+    ],
+    "size": 24
+  },
+  {
+    "text": "50",
+    "bbox": [
+      941.3046875,
+      890.2857142857142,
+      26.6953125,
+      24
+    ],
+    "size": 24
+  },
+  {
+    "text": "60",
+    "bbox": [
+      941.3046875,
+      831.1428571428571,
+      26.6953125,
+      24
+    ],
+    "size": 24
+  },
+  {
+    "text": "70",
+    "bbox": [
+      941.3046875,
+      772.0,
+      26.6953125,
+      24
+    ],
+    "size": 24
+  },
+  {
+    "text": "13.1%",
+    "bbox": [
+      1044.550537109375,
+      1078.4913494906004,
+      87.89892578125,
+      31
+    ],
+    "size": 31
+  },
+  {
+    "text": "9 \u00d7 336",
+    "bbox": [
+      1048.12890625,
+      1225,
+      80.7421875,
+      24
+    ],
+    "size": 24
+  },
+  {
+    "text": "36.9%",
+    "bbox": [
+      1184.550537109375,
+      937.5802310171177,
+      87.89892578125,
+      31
+    ],
+    "size": 31
+  },
+  {
+    "text": "4 \u00d7 504",
+    "bbox": [
+      1188.12890625,
+      1225,
+      80.7421875,
+      24
+    ],
+    "size": 24
+  },
+  {
+    "text": "Start: 4 \u00d7 336",
+    "bbox": [
+      1070.9521484375,
+      1270,
+      175.095703125,
+      28
+    ],
+    "size": 28
+  },
+  {
+    "text": "Baseline CD: 0.867",
+    "bbox": [
+      1059.41357421875,
+      1315,
+      198.1728515625,
+      23
+    ],
+    "size": 23
+  },
+  {
+    "text": "34.4%",
+    "bbox": [
+      1385.550537109375,
+      952.3128724238159,
+      87.89892578125,
+      31
+    ],
+    "size": 31
+  },
+  {
+    "text": "18 \u00d7 336",
+    "bbox": [
+      1382.455078125,
+      1225,
+      94.08984375,
+      24
+    ],
+    "size": 24
+  },
+  {
+    "text": "58.0%",
+    "bbox": [
+      1525.550537109375,
+      813.2567259286043,
+      87.89892578125,
+      31
+    ],
+    "size": 31
+  },
+  {
+    "text": "8 \u00d7 504",
+    "bbox": [
+      1529.12890625,
+      1225,
+      80.7421875,
+      24
+    ],
+    "size": 24
+  },
+  {
+    "text": "Start: 8 \u00d7 336",
+    "bbox": [
+      1411.9521484375,
+      1270,
+      175.095703125,
+      28
+    ],
+    "size": 28
+  },
+  {
+    "text": "Baseline CD: 0.711",
+    "bbox": [
+      1400.41357421875,
+      1315,
+      198.1728515625,
+      23
+    ],
+    "size": 23
+  },
+  {
+    "text": "Six-scene mean error; same baseline within each pair.",
+    "bbox": [
+      900,
+      1364,
+      553.53857421875,
+      23
+    ],
+    "size": 23
+  },
+  {
+    "text": "Resolution lower in 5/6 scenes (4-start), 6/6 (8-start).",
+    "bbox": [
+      900,
+      1398,
+      536.87255859375,
+      23
+    ],
+    "size": 23
+  },
+  {
+    "text": "Measured forward time (images / resolution):",
+    "bbox": [
+      900,
+      1435,
+      490.76025390625,
+      23
+    ],
+    "size": 23
+  },
+  {
+    "text": "4-image start: 1.09 s / 1.10 s",
+    "bbox": [
+      900,
+      1468,
+      304.1484375,
+      24
+    ],
+    "size": 24
+  },
+  {
+    "text": "8-image start: 2.35 s / 2.41 s",
+    "bbox": [
+      900,
+      1501,
+      304.1484375,
+      24
+    ],
+    "size": 24
+  },
+  {
+    "text": "Real reconstructed geometry",
+    "bbox": [
+      1740,
+      585,
+      428.974609375,
+      31
+    ],
+    "size": 31
+  },
+  {
+    "text": "Office, seed 0; same camera & colour scale",
+    "bbox": [
+      1740,
+      632,
+      464.203125,
+      24
+    ],
+    "size": 24
+  },
+  {
+    "text": "3D error",
+    "bbox": [
+      1883.3671875,
+      680,
+      97.265625,
+      25
+    ],
+    "size": 25
+  },
+  {
+    "text": "RGB point cloud",
+    "bbox": [
+      2241.40380859375,
+      680,
+      197.1923828125,
+      25
+    ],
+    "size": 25
+  },
+  {
+    "text": "Start: 8 \u00d7 336",
+    "bbox": [
+      1740,
+      724,
+      168.84228515625,
+      27
+    ],
+    "size": 27
+  },
+  {
+    "text": "Chamfer = 0.2096",
+    "bbox": [
+      2363.31298828125,
+      728,
+      168.68701171875,
+      21
+    ],
+    "size": 21
+  },
+  {
+    "text": "Add images: 18 \u00d7 336",
+    "bbox": [
+      1740,
+      960,
+      275.37890625,
+      27
+    ],
+    "size": 27
+  },
+  {
+    "text": "Chamfer = 0.1631",
+    "bbox": [
+      2363.31298828125,
+      964,
+      168.68701171875,
+      21
+    ],
+    "size": 21
+  },
+  {
+    "text": "Raise resolution: 8 \u00d7 504",
+    "bbox": [
+      1740,
+      1196,
+      317.3818359375,
+      27
+    ],
+    "size": 27
+  },
+  {
+    "text": "Chamfer = 0.0575",
+    "bbox": [
+      2363.31298828125,
+      1200,
+      168.68701171875,
+      21
+    ],
+    "size": 21
+  },
+  {
+    "text": "0",
+    "bbox": [
+      1834.4384765625,
+      1471,
+      11.123046875,
+      20
+    ],
+    "size": 20
+  },
+  {
+    "text": "0.1",
+    "bbox": [
+      1944.4986328125,
+      1471,
+      27.802734375,
+      20
+    ],
+    "size": 20
+  },
+  {
+    "text": "0.25",
+    "bbox": [
+      2116.537109375,
+      1471,
+      38.92578125,
+      20
+    ],
+    "size": 20
+  },
+  {
+    "text": "\u22650.5",
+    "bbox": [
+      2412.6103515625,
+      1471,
+      38.779296875,
+      20
+    ],
+    "size": 20
+  },
+  {
+    "text": "Chamfer: 3 queries. Colours: query 1 pred-to-GT (GT units).",
+    "bbox": [
+      1740,
+      1502,
+      557.86376953125,
+      21
+    ],
+    "size": 21
+  },
+  {
+    "text": "Error: GT-supported pixels. RGB: full query grid.",
+    "bbox": [
+      1740,
+      1528,
+      405.4755859375,
+      19
+    ],
+    "size": 19
+  },
+  {
+    "text": "03",
+    "bbox": [
+      60,
+      1555,
+      31.14453125,
+      28
+    ],
+    "size": 28
+  },
+  {
+    "text": "Why? Three hypotheses remain open",
+    "bbox": [
+      120,
+      1553,
+      640.1250000000001,
+      36
+    ],
+    "size": 36
+  },
+  {
+    "text": "Mechanism experiments have not yet established the cause.",
+    "bbox": [
+      60,
+      1640,
+      888.99462890625,
+      31
+    ],
+    "size": 31
+  },
+  {
+    "text": "VGGT encoding / fusion",
+    "bbox": [
+      82,
+      1726,
+      341.66015625,
+      30
+    ],
+    "size": 30
+  },
+  {
+    "text": "Geometric precision limits [3]",
+    "bbox": [
+      922,
+      1726,
+      421.787109375,
+      30
+    ],
+    "size": 30
+  },
+  {
+    "text": "Correlated added observations",
+    "bbox": [
+      1762,
+      1726,
+      441.7822265625,
+      30
+    ],
+    "size": 30
+  },
+  {
+    "text": "[1] VGGT, CVPR 2025.  [2] ETH3D, CVPR 2017.  [3] Gallup et al., Variable Baseline/Resolution Stereo, CVPR 2008.",
+    "bbox": [
+      60,
+      1895,
+      929.4609375000001,
+      18
+    ],
+    "size": 18
+  },
+  {
+    "text": "Scope: shared visible geometry, pooled Sim(3), unsquared Chamfer. Tokens include canvas padding; exclude special tokens. Images: ETH3D, CC BY-NC-SA 4.0.",
+    "bbox": [
+      60,
+      1920,
+      1151.671875,
+      16
+    ],
+    "size": 16
+  }
+]

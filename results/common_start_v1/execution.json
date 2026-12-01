@@ -1,0 +1,405 @@
+{
+  "completed_at_utc": "2026-12-01T14:22:45.003403+00:00",
+  "status": "completed",
+  "fresh_settings": 114,
+  "scene_validation": {
+    "courtyard": {
+      "completed": 6,
+      "all_ok": true,
+      "anchors": [
+        {
+          "id": "133bc22e4237",
+          "prior_id": "ca974922d82b",
+          "arrays_bitwise_equal": {
+            "depth": true,
+            "extrinsics_w2c": true,
+            "intrinsics": true
+          }
+        },
+        {
+          "id": "dcf3f7966b5c",
+          "prior_id": "780a3f3783df",
+          "arrays_bitwise_equal": {
+            "depth": true,
+            "extrinsics_w2c": true,
+            "intrinsics": true
+          }
+        }
+      ],
+      "raw_sha256": "168705011ff3b0fbbacbb57b595f10aa2219dfe028767821d6b76a1db1e55acd",
+      "scored_sha256": "00bf2f4df01c4ec465343a7ff4f2f8ef3daf2226842868d0c1ed13461bb35763"
+    },
+    "office": {
+      "completed": 18,
+      "all_ok": true,
+      "anchors": [
+        {
+          "id": "fd38dc6d6a42",
+          "prior_id": "912ccd327871",
+          "arrays_bitwise_equal": {
+            "depth": true,
+            "extrinsics_w2c": true,
+            "intrinsics": true
+          }
+        },
+        {
+          "id": "a3e19a9842e7",
+          "prior_id": "d2bb3fe38ecc",
+          "arrays_bitwise_equal": {
+            "depth": true,
+            "extrinsics_w2c": true,
+            "intrinsics": true
+          }
+        },
+        {
+          "id": "c1567451339a",
+          "prior_id": "912ccd327871",
+          "arrays_bitwise_equal": {
+            "depth": true,
+            "extrinsics_w2c": true,
+            "intrinsics": true
+          }
+        },
+        {
+          "id": "efefea76b5aa",
+          "prior_id": "95cada82fff4",
+          "arrays_bitwise_equal": {
+            "depth": true,
+            "extrinsics_w2c": true,
+            "intrinsics": true
+          }
+        },
+        {
+          "id": "06c4d14e51d5",
+          "prior_id": "721109061e65",
+          "arrays_bitwise_equal": {
+            "depth": true,
+            "extrinsics_w2c": true,
+            "intrinsics": true
+          }
+        },
+        {
+          "id": "6217c5bfd5d8",
+          "prior_id": "4d587bfc881c",
+          "arrays_bitwise_equal": {
+            "depth": true,
+            "extrinsics_w2c": true,
+            "intrinsics": true
+          }
+        }
+      ],
+      "raw_sha256": "474af1ef2954bf019ac5acef7c02a4e205683bbedf416362360d2e78b4c9eb59",
+      "scored_sha256": "1359f8c1d31bf8233a1ca6f0fabfe8ef9d31811cd939659b07f58ed8eda64fd1"
+    },
+    "terrace": {
+      "completed": 18,
+      "all_ok": true,
+      "anchors": [
+        {
+          "id": "10054178dfea",
+          "prior_id": "da4d8b614fc6",
+          "arrays_bitwise_equal": {
+            "depth": true,
+            "extrinsics_w2c": true,
+            "intrinsics": true
+          }
+        },
+        {
+          "id": "fedf0e6bddbb",
+          "prior_id": "01673ab82dbf",
+          "arrays_bitwise_equal": {
+            "depth": true,
+            "extrinsics_w2c": true,
+            "intrinsics": true
+          }
+        },
+        {
+          "id": "2be82d017f53",
+          "prior_id": "2ce90c5cb2dc",
+          "arrays_bitwise_equal": {
+            "depth": true,
+            "extrinsics_w2c": true,
+            "intrinsics": true
+          }
+        },
+        {
+          "id": "d99ac4f4885b",
+          "prior_id": "012a227fcd38",
+          "arrays_bitwise_equal": {
+            "depth": true,
+            "extrinsics_w2c": true,
+            "intrinsics": true
+          }
+        },
+        {
+          "id": "b3360def2eb2",
+          "prior_id": "baf8f3127d3b",
+          "arrays_bitwise_equal": {
+            "depth": true,
+            "extrinsics_w2c": true,
+            "intrinsics": true
+          }
+        },
+        {
+          "id": "9b2c63ef567f",
+          "prior_id": "a8433b1a843e",
+          "arrays_bitwise_equal": {
+            "depth": true,
+            "extrinsics_w2c": true,
+            "intrinsics": true
+          }
+        }
+      ],
+      "raw_sha256": "2609650ef4f01d54e11ef06faeb6e80f5fbd93373e19770834cbe85594c11bd8",
+      "scored_sha256": "9d39cd176bd870836e98afe4d9dea0b4a1c5d735a2e1086a19c2a45baca3e83e"
+    },
+    "relief": {
+      "completed": 18,
+      "all_ok": true,
+      "anchors": [
+        {
+          "id": "4f59018cd32e",
+          "prior_id": "5e90c2add2c5",
+          "arrays_bitwise_equal": {
+            "depth": true,
+            "extrinsics_w2c": true,
+            "intrinsics": true
+          }
+        },
+        {
+          "id": "7c6006dad968",
+          "prior_id": "43dcd867705a",
+          "arrays_bitwise_equal": {
+            "depth": true,
+            "extrinsics_w2c": true,
+            "intrinsics": true
+          }
+        },
+        {
+          "id": "88785628e866",
+          "prior_id": "e0bc79fc210c",
+          "arrays_bitwise_equal": {
+            "depth": true,
+            "extrinsics_w2c": true,
+            "intrinsics": true
+          }
+        },
+        {
+          "id": "84b91714d892",
+          "prior_id": "ee9ae502a870",
+          "arrays_bitwise_equal": {
+            "depth": true,
+            "extrinsics_w2c": true,
+            "intrinsics": true
+          }
+        },
+        {
+          "id": "927105e951f5",
+          "prior_id": "0403efcc8fc8",
+          "arrays_bitwise_equal": {
+            "depth": true,
+            "extrinsics_w2c": true,
+            "intrinsics": true
+          }
+        },
+        {
+          "id": "ff1bc87dc3a9",
+          "prior_id": "e0bc79fc210c",
+          "arrays_bitwise_equal": {
+            "depth": true,
+            "extrinsics_w2c": true,
+            "intrinsics": true
+          }
+        }
+      ],
+      "raw_sha256": "5fddeaba2652f9466c412ee95dfc149bb95079a717043666569ef109e123b1ed",
+      "scored_sha256": "02ac63b4c5b6ce4e758d82cabc42a0eeb290e4f6edaaac06697ece764d815fa8"
+    },
+    "playground": {
+      "completed": 18,
+      "all_ok": true,
+      "anchors": [
+        {
+          "id": "c7c3e6e7ea6c",
+          "prior_id": "3b5a9ffc7d39",
+          "arrays_bitwise_equal": {
+            "depth": true,
+            "extrinsics_w2c": true,
+            "intrinsics": true
+          }
+        },
+        {
+          "id": "2b64b4697373",
+          "prior_id": "aded0f8c7436",
+          "arrays_bitwise_equal": {
+            "depth": true,
+            "extrinsics_w2c": true,
+            "intrinsics": true
+          }
+        },
+        {
+          "id": "020dec636251",
+          "prior_id": "222ea19f4eb9",
+          "arrays_bitwise_equal": {
+            "depth": true,
+            "extrinsics_w2c": true,
+            "intrinsics": true
+          }
+        },
+        {
+          "id": "7bc5cf575150",
+          "prior_id": "9aceabef3824",
+          "arrays_bitwise_equal": {
+            "depth": true,
+            "extrinsics_w2c": true,
+            "intrinsics": true
+          }
+        },
+        {
+          "id": "133bc22e4237",
+          "prior_id": "ca974922d82b",
+          "arrays_bitwise_equal": {
+            "depth": true,
+            "extrinsics_w2c": true,
+            "intrinsics": true
+          }
+        },
+        {
+          "id": "dcf3f7966b5c",
+          "prior_id": "780a3f3783df",
+          "arrays_bitwise_equal": {
+            "depth": true,
+            "extrinsics_w2c": true,
+            "intrinsics": true
+          }
+        }
+      ],
+      "raw_sha256": "d41a4e2134e3b620c2152d072df10506a87b2b3875cf67bba85722d00204f225",
+      "scored_sha256": "8a8538ab8255632e5b2fc28b1f66e6426cee7e53e5c0b0a7b484bfb75a120a82"
+    },
+    "delivery_area": {
+      "completed": 18,
+      "all_ok": true,
+      "anchors": [
+        {
+          "id": "d1ac9e135f21",
+          "prior_id": "b4757dffea18",
+          "arrays_bitwise_equal": {
+            "depth": true,
+            "extrinsics_w2c": true,
+            "intrinsics": true
+          }
+        },
+        {
+          "id": "089bdd73e72f",
+          "prior_id": "37981813ca01",
+          "arrays_bitwise_equal": {
+            "depth": true,
+            "extrinsics_w2c": true,
+            "intrinsics": true
+          }
+        },
+        {
+          "id": "8db02d580c8a",
+          "prior_id": "c8fc9f20fd01",
+          "arrays_bitwise_equal": {
+            "depth": true,
+            "extrinsics_w2c": true,
+            "intrinsics": true
+          }
+        },
+        {
+          "id": "433d6da612b2",
+          "prior_id": "36ef386268fd",
+          "arrays_bitwise_equal": {
+            "depth": true,
+            "extrinsics_w2c": true,
+            "intrinsics": true
+          }
+        },
+        {
+          "id": "02b893c5c901",
+          "prior_id": "501968d154ba",
+          "arrays_bitwise_equal": {
+            "depth": true,
+            "extrinsics_w2c": true,
+            "intrinsics": true
+          }
+        },
+        {
+          "id": "b17ffe150eed",
+          "prior_id": "08489ab854bc",
+          "arrays_bitwise_equal": {
+            "depth": true,
+            "extrinsics_w2c": true,
+            "intrinsics": true
+          }
+        }
+      ],
+      "raw_sha256": "ee72a692aeb0ce6d22c56c22549ec13cf6136429c94db66e83f670ff99ee30d3",
+      "scored_sha256": "fe2a20ee5f38d4cfcac36ae7a6a130a145494895d3f0c3fd0df39ab1ea31848b"
+    },
+    "electro": {
+      "completed": 18,
+      "all_ok": true,
+      "anchors": [
+        {
+          "id": "29ecb8e643bc",
+          "prior_id": "7e7c6545252c",
+          "arrays_bitwise_equal": {
+            "depth": true,
+            "extrinsics_w2c": true,
+            "intrinsics": true
+          }
+        },
+        {
+          "id": "0a98188247a5",
+          "prior_id": "18b7150b0aed",
+          "arrays_bitwise_equal": {
+            "depth": true,
+            "extrinsics_w2c": true,
+            "intrinsics": true
+          }
+        },
+        {
+          "id": "1c24daa08d20",
+          "prior_id": "8d1220314473",
+          "arrays_bitwise_equal": {
+            "depth": true,
+            "extrinsics_w2c": true,
+            "intrinsics": true
+          }
+        },
+        {
+          "id": "cca2ec09bbdf",
+          "prior_id": "83f2f98f5d21",
+          "arrays_bitwise_equal": {
+            "depth": true,
+            "extrinsics_w2c": true,
+            "intrinsics": true
+          }
+        },
+        {
+          "id": "eba545a65cf0",
+          "prior_id": "4ed1dff7c40c",
+          "arrays_bitwise_equal": {
+            "depth": true,
+            "extrinsics_w2c": true,
+            "intrinsics": true
+          }
+        },
+        {
+          "id": "a4ab1dd214cc",
+          "prior_id": "36afd6ab6873",
+          "arrays_bitwise_equal": {
+            "depth": true,
+            "extrinsics_w2c": true,
+            "intrinsics": true
+          }
+        }
+      ],
+      "raw_sha256": "d260f11965df74b9ccf542e0824e2856c2a194c6a2322d31942531e23adf9566",
+      "scored_sha256": "d8ce3068ad3977cc87fe0ee7035663b2b2804764c5f551bc57f675fe99e48b57"
+    }
+  }
+}

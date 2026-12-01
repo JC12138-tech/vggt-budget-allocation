@@ -1,0 +1,50 @@
+{
+  "size_inches": [
+    36,
+    27
+  ],
+  "headline": "Higher resolution gives larger mean 3D gains",
+  "fresh_evaluation_runs": 108,
+  "sources": {
+    "results/common_start_v1/summary.json": "54ae9cdde97b2170bbb4733b102036240cb98631038f89bf9276c5bb09fe467f",
+    "results/common_start_v1/validation.json": "a480f591c8fce4b6b5544544a71c682ca9aadcd53a1a0c6f352aaf4a05ec063f",
+    "results/poster_v5/assets/provenance.json": "013851b2748819fcefb217f5cf1f9fb664b61865990b3c4c7f9c1a3ee3d6b41e",
+    "scripts/analyze_common_start.py": "556fab86cec89ac6dff484fc0da907f82582da7836c61a6e40d51d1713c7ef8e",
+    "scripts/build_common_start_visuals.py": "cdf0079b8edf0963eb5d232fbf836a5f301263b0e9149ec6bb479cd1056af9e4",
+    "scripts/build_research_poster_v5.py": "17ae198db2bc0e8264073fbaea7e6addce57c05b3f1fd8d25eeedc3019c7f3e3",
+    "results/poster_v5/assets/base8_error.png": "d72fcaa5140519c480334e55eb76dee68240c48b05621b71bcab231c90389df2",
+    "results/poster_v5/assets/base8_error_map.png": "69a4a374f15da404b597b3f2a810a6b57ad0dab61fa031eb06ec38c0c4fda47c",
+    "results/poster_v5/assets/base8_rgb.png": "b75047666271a8400666f4cb801d46c44e96153def7e72a14d8c742edce7f8db",
+    "results/poster_v5/assets/common_start_geometry.png": "4a6987e1b79bb85e2ad67dbcbcf2fd16bada0d58daf7f0f0e8a1ff8405e0905d",
+    "results/poster_v5/assets/error_colourbar.png": "d375ae196590b380694087189e4ff960322827bcc05749f9b4225695af01f67a",
+    "results/poster_v5/assets/images8_error.png": "d6aebd02baeae304f3395f631ab39d5b61080b7753c59e09a2721f559cb86251",
+    "results/poster_v5/assets/images8_error_map.png": "05f391fa47de2de5e2ebe67ffc73a1b2417716c91abce0e9c48418491f5bd3dc",
+    "results/poster_v5/assets/images8_rgb.png": "54728d08ff4de932cddb27524cf856c0c6d50dfdd7adefe8a2bc7a777a770694",
+    "results/poster_v5/assets/resolution8_error.png": "d527916205f528c8292742677135e90a3507c10cdc2821c6aef41b2ecfa7c64f",
+    "results/poster_v5/assets/resolution8_error_map.png": "640e0c8a077404fc7a8df2cb7d8b42436b113a65c868dc39ee27a430dcf78a95",
+    "results/poster_v5/assets/resolution8_rgb.png": "6c848c0c871df58e1feb489d32a602113b38a4ee880b424f6c35583238ccf367"
+  },
+  "pdf_sha256": "70f0266d3bcdd03bd10ac10fa2ee10ccfed40e8aa7d19989e97ce95d874a938e",
+  "svg_sha256": "1409b944322d7e48872145a5354204b3998c3ba18e28f974518825b0fa45ac8a",
+  "primary_figure": "Percentage reduction from each shared baseline; matched added patch tokens",
+  "old_budget_curves_excluded": true,
+  "timing_supplement_only": true,
+  "hardware_excluded": true,
+  "qualitative_selection": "Predeclared office / seed 0 / baseline 8",
+  "all_three_conditions_same_display": true,
+  "qualitative_chamfer_labels": {
+    "base8": {
+      "value": 0.209578643674387,
+      "formatted": "0.2096"
+    },
+    "images8": {
+      "value": 0.1631453701707008,
+      "formatted": "0.1631"
+    },
+    "resolution8": {
+      "value": 0.05750233057354261,
+      "formatted": "0.0575"
+    }
+  },
+  "qualitative_chamfer_scope": "Office seed 0, pooled three-query unsquared bidirectional Chamfer after Sim(3), GT units; images show the first query"
+}

@@ -1,5 +1,7 @@
 # More Views or More Pixels? — Project setup v1
 
+**历史 setup，非当前实验协议。** 当前主线是共同起点、等新增图像 patch token 的图片数量/分辨率对照；114 组新配置均已完成。请先看 [当前协议](COMMON_START_PROTOCOL.md)、[当前结果](COMMON_START_RESULTS_ZH.md) 和 [v5 海报](../results/poster_v5/README.md)。以下保留原时间预算项目的设计与阶段记录。
+
 确认方向：2026-11-28。成员：Junchi Fan / Chenzhe Zhang。主干：冻结 VGGT。运行：Linux + 8GB GPU。2026-11-29 用户授权启动后，正式六场景评价已完成：206 配置、200 成功、6 OOM。科学问题的答案见 [正式结果](FORMAL_RESULTS_ZH.md)。以下保留设计脉络，协议以 [FORMAL_PROTOCOL.md](FORMAL_PROTOCOL.md) 和冻结记录为准。
 
 ## 科学问题

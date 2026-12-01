@@ -1,33 +1,40 @@
 # More Images or Higher Resolution?
 
-**Scene-dependent compute allocation for frozen VGGT**
+**Image-token allocation from a shared starting point, with frozen VGGT**
 
 CMU 16-825 Learning for 3D Vision · Fall 2026
 
 Junchi Fan and Chenzhe Zhang
 
-We study whether a fixed inference budget should be spent on more images or higher input resolution, and whether this choice depends on the scene. Eight images are not a prescribed target; higher resolution is not assumed to be better.
+From the same initial images, should an equal increase in image patch tokens be spent on additional images or higher input resolution? We compare two starting configurations using the same three query regions and aligned Chamfer evaluation. Actual forward time is a supplement, not the main controlled variable.
 
-**Status: formal evaluation completed.** Six held-out ETH3D scenes, **206 configurations: 200 valid + 6 OOM**, elapsed **38.87 minutes** on Linux / RTX 4060 Laptop 8GB. All six OOMs are all-view inputs at 518. The [publication audit](results/formal_v1/execution_provenance.json) confirms matching frozen source/plan fingerprints, complete measurements, fixed GT masks and saved prediction files.
+**Current result: fresh common-start rerun completed.** All **108 evaluation settings + 6 development checks** succeeded. The 38 repeated baseline settings reproduce the original prediction arrays bitwise. These are previously examined ETH3D scenes, not a new held-out benchmark.
 
-The latest work is on `experiment/eth3d-pilot` in [PR #1](https://github.com/JC12138-tech/vggt-budget-allocation/pull/1), pending teammate review before merge to `main`.
+| Shared start | Add images: mean Chamfer reduction | Raise resolution: mean Chamfer reduction |
+|---|---:|---:|
+| 4 images × 336 px | 9 × 336: **13.1%** | 4 × 504: **36.9%** |
+| 8 images × 336 px | 18 × 336: **34.4%** | 8 × 504: **58.0%** |
 
-**Mechanism study completed (2026-12-01):** 192 new inference comparisons, all successful, with 24 bitwise-identical original anchors. At fixed 504 input, native detail lowers mean Chamfer by **37.1%** versus upsampled 336-detail images, improving all six scene averages. Upsampling alone gives no mean improvement; feature-grid and decoder-only interventions do not reliably reproduce the native-detail benefit. Under equal image-patch-token counts, 4×504 improves mean error by **27.4%** over 9×336 (5/6 scenes; **3.3% longer measured time**). [Chinese findings and limits](docs/MECHANISM_RESULTS_ZH.md) · [all comparisons and poster figures](results/mechanism_v1/README.md) · [papers and frozen protocol](docs/MECHANISM_PROTOCOL.md). This is a post-hoc study of previously examined scenes, with no model retraining or unique training-cause claim.
+Each pair adds the same image patch tokens (2,880 or 5,760). Reductions use the shared six-scene baseline mean. Higher resolution has lower endpoint error in 5/6 scene means for the 4-image start (relief is the exception), and 6/6 for the 8-image start. Its measured forward time is 1.1% and 2.2% longer on average; no speedup or strict runtime-equivalence claim is made. [Chinese findings](docs/COMMON_START_RESULTS_ZH.md) · [all records and figures](results/common_start_v1/README.md).
 
-**New 3D evaluation (2026-12-01):** saved predictions rescored with aligned common-query Chamfer: **394 predictions + 37 preserved OOM records**. Size-priority retains lower mean Chamfer under the median-cost rule, with low-budget exceptions. At 518, 16 views improve all six scenes over 12 views. Reducing source detail can improve depth while worsening 3D geometry. [Chinese findings](docs/CHAMFER_RESULTS_ZH.md) · [complete 3D results](results/chamfer_v1/README.md). This is post-hoc common-query geometry, not full-scene completeness; the following original findings concern depth.
+**Latest complete project:** [`main`](https://github.com/JC12138-tech/vggt-budget-allocation). [PR #1](https://github.com/JC12138-tech/vggt-budget-allocation/pull/1) records the experiment and poster integration.
 
-**Findings:** larger-input allocation has lower mean depth error than maximal-view allocation at all four budgets. With four matched views, enlarging the same 224/336-detail image to 518 improves depth in all six scenes. Removing detail at fixed 518 helps 5/6 scenes at detail 336, but only 1/6 at detail 224. Camera scores do not improve uniformly. See the [Chinese interpretation and limits](docs/FORMAL_RESULTS_ZH.md).
+**Poster:** [print PDF](results/poster_v5/vggt_research_poster_v5.pdf) · [editable SVG](results/poster_v5/vggt_research_poster_v5.svg) · [full preview](results/poster_v5/vggt_research_poster_v5.png).
 
-![Formal results overview](results/formal_v1/overview.png)
+![Current common-start reconstruction results](results/common_start_v1/common_start_comparison.png)
+
+**Mechanism status (2026-12-01):** [candidate explanations and evidence limits](docs/BUDGET_MECHANISM_HYPOTHESES_ZH.md). Model-specific behavior, geometric measurement precision and correlated observations remain unconfirmed hypotheses. The [additional-image recovery diagnostic](results/view_information_v1/README.md) is archived: its real-photo baseline failed, and it does not identify the cause of the equal-budget VGGT result. It and the earlier [detail/resize/grid experiment](results/mechanism_v1/README.md) are excluded from the poster. The proposed query/context-quality experiment remains cancelled.
+
+**Archived budget studies:** the original [depth/pose evaluation](results/formal_v1/README.md), [count/time extension](results/extension_v1/README.md) and [394-prediction Chamfer rescore](results/chamfer_v1/README.md) remain unchanged. Their time-cap policy curves answer a different allocation question and no longer appear in the main poster.
 
 ## Start here
 
-- **Research poster v2:** [36 x 27 inch print PDF, editable SVG and preview](results/poster_v2/README.md), reorganized around the research question, experiment design, budget results and detail/size controls. [Issue log and layout references](docs/POSTER_V2_REVIEW_ZH.md). The [v1 poster](results/poster_v1/README.md) is archived. [Next research step](docs/NEXT_MECHANISM_STEP_ZH.md) is separate and has not been run.
-- **Results:** [Chinese explanation](docs/FORMAL_RESULTS_ZH.md) · [complete results index](results/formal_v1/README.md) · [budget CSV](results/formal_v1/policy_summary.csv) · [generated report](results/formal_v1/report.md)
+- **Research poster:** [v5 common-start poster](results/poster_v5/README.md): one main gains chart, matched real 3D reconstructions, a small timing supplement and three unconfirmed hypotheses. v4 is archived; v2/v3 remain withdrawn. [Final-report mechanism plan](docs/FINAL_REPORT_PLAN_ZH.md). The [query/context proposal](docs/NEXT_MECHANISM_STEP_ZH.md) remains cancelled.
+- **Current results:** [Chinese explanation](docs/COMMON_START_RESULTS_ZH.md) · [raw records and analysis](results/common_start_v1/README.md) · [paired scene results](results/common_start_v1/paired_scene_results.csv)
 - **Poster visuals and real 3D outputs:** [six-scene point clouds, matched depth/error panels and offline viewer instructions](results/poster_visuals/README.md)
-- **Reproducibility:** [frozen protocol](docs/FORMAL_PROTOCOL.md) · [execution provenance](results/formal_v1/execution_provenance.json) · [decision record](docs/DECISIONS_PENDING.md)
+- **Current reproducibility:** [frozen common-start protocol](docs/COMMON_START_PROTOCOL.md) · [validation](results/common_start_v1/validation.json). `python scripts/check_common_start_results.py` audits the shared records on a fresh checkout without GPU access. The shell run/analysis wrappers target the author's existing Linux environment and require local data, saved predictions and manifests; they are not a fresh-clone setup command.
 - **This computer:** [status/start/resume instructions](docs/RUN_FORMAL_ZH.md). The run is complete; no rerun is needed to read results.
-- [Research setup, hypotheses, milestones and team tasks](docs/EXPERIMENT_SETUP.md)
+- [Original setup and milestone history](docs/EXPERIMENT_SETUP.md); use the [common-start protocol](docs/COMMON_START_PROTOCOL.md) for the current experiment.
 - **Completed extension (2026-12-01):** [16/24/32 views and 8/10-second results](docs/EXTENSION_RESULTS_ZH.md) · [plots and all 169 records](results/extension_v1/README.md) · [protocol](docs/EXTENSION_PROTOCOL.md). 153 new settings: 123 valid + 30 OOM; 16 repeated anchors match original predictions bitwise. [100+ views and other future work](docs/FUTURE_WORK.md) remain unstarted.
 - [Literature and measured feasibility](proposal/VIEW_RESOLUTION_FEASIBILITY.md)
 - [Dataset preparation and ETH3D depth alignment](docs/DATA.md)
@@ -64,7 +71,7 @@ python -m vggt_budget summarize outputs/demo-smoke/results.jsonl --output output
 
 Use a new output directory or explicitly pass `--resume` for the identical plan and code. The runner preserves completed settings and rejects changed provenance. A successful demo proves software operation, not reconstruction accuracy.
 
-## Experiment contract
+## Original budget experiment contract (archived design)
 
 1. Freeze checkpoint, precision, implementation and output heads.
 2. Retain the same three query images in every configuration.

@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "pages": 1,
+  "size_inches": [
+    36,
+    27
+  ],
+  "text_overlap_count": 0,
+  "sources_verified": 17,
+  "data_labels_verified": true,
+  "old_budget_chart_excluded": true,
+  "same_camera_scale_bounds_verified": true,
+  "qualitative_chamfer_labels_verified": 3,
+  "pdf_sha256": "70f0266d3bcdd03bd10ac10fa2ee10ccfed40e8aa7d19989e97ce95d874a938e",
+  "visual_inspection": "See final rendered PNG; manual inspection required separately."
+}

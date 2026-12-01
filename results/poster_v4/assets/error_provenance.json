@@ -1,0 +1,155 @@
+{
+  "scene": "office",
+  "seed": 0,
+  "budget_seconds": 4,
+  "query_id": "1",
+  "new_inference_runs": 0,
+  "new_training_runs": 0,
+  "colour_quantity": "unsquared predicted-to-GT nearest-neighbour distance",
+  "colour_limits_gt_units": [
+    0,
+    0.5
+  ],
+  "colour_saturation": "values >= 0.5 use the maximum colour; no metric clipping",
+  "cmap_stops": [
+    "#2457A7",
+    "#36A9C6",
+    "#F2E68A",
+    "#EA8735",
+    "#B52528"
+  ],
+  "scope": "first query, same frozen GT-valid input pixels; distance to the full pooled three-query GT",
+  "not_full_chamfer": "Colours visualize the predicted-to-GT term, not the bidirectional aggregate.",
+  "display": {
+    "bounds": [
+      0.07007244502502569,
+      -0.04692101103268492,
+      1.5436416512087168,
+      0.9944486388026739
+    ],
+    "bounds_source": "GT-only projected 1st-99th percentiles plus 12% margin",
+    "yaw": 12,
+    "pitch": -5,
+    "distance": 1.25,
+    "geometry": "predicted points after the recorded pooled Sim(3)",
+    "clipping": "same display window for both; no score filtering; no smoothing or inpainting"
+  },
+  "sources": {
+    "outputs/chamfer_v1/ground_truth/office.npz": "f77e499666ad418a9cbc93ab747fd3f38b4fc5dcabc866e02bc4389c66b21bd8",
+    "outputs/formal_v1/office/plan.json": "b31bd7c252e54fbfab7ed0c5619e8fb3c0b0dc7e8b7c813bff23188db181582f",
+    "data/eth3d/office/dslr_undistorted/office/images/dslr_images_undistorted/DSC_0219.JPG": "7a409e5321a9c2ab2ba68be759871069d5aaf213d4b5c8769096036953ec5978"
+  },
+  "rgb_display": {
+    "source": "native query photograph colours on saved predicted points",
+    "sampling": "full first-query 518-long-edge grid, including pixels without GT",
+    "same_camera_scale_bounds_alignment_as_error": true,
+    "note": "error display uses GT-supported points; RGB uses the full grid only for reconstruction illustration"
+  },
+  "policies": {
+    "more_views": {
+      "id": "c19b6a42540a",
+      "views": 26,
+      "long_edge": 336,
+      "inference_seconds": 3.535867373999963,
+      "overall": 0.16011476299248995,
+      "accuracy": 0.1710361734280968,
+      "completeness": 0.14919335255688307,
+      "displayed_points": 32221,
+      "query_mean_accuracy": 0.24442432303740033,
+      "query_fraction_at_colour_max": 0.07997889575121815,
+      "rgb_points": 178710,
+      "rgb_GT_subset_matches_error_geometry": true,
+      "prediction_sha256": "ddb7e2fcf9ff918ea42b182cfd09f266470192e876149c5f22dbb1f435bbaa08",
+      "transforms_sha256": "161761ee10e9f37c47753c96efa8d38447de2884b8066ddf76840895662f7fdf",
+      "alignment": {
+        "scale": 2.734440844595839,
+        "rotation": [
+          [
+            -0.8980291251249424,
+            0.08003995959022747,
+            0.4325936838375301
+          ],
+          [
+            -0.4341343010113162,
+            -0.0020620073905355807,
+            -0.9008458007955285
+          ],
+          [
+            -0.07121165011952799,
+            -0.9967895229156032,
+            0.03659983460260119
+          ]
+        ],
+        "translation": [
+          -1.8466972255633343,
+          -0.05902114424982674,
+          -0.18147820263128267
+        ],
+        "singular_values": [
+          0.9578638420553298,
+          0.4386810772976318,
+          0.2102724820547109
+        ],
+        "det_rotation": 0.9999999999999996
+      }
+    },
+    "more_pixels": {
+      "id": "8f000f9d8a96",
+      "views": 8,
+      "long_edge": 518,
+      "inference_seconds": 2.6035260620000145,
+      "overall": 0.05827735747854354,
+      "accuracy": 0.05518901325075454,
+      "completeness": 0.061365701706332536,
+      "displayed_points": 32221,
+      "query_mean_accuracy": 0.035400455850268485,
+      "query_fraction_at_colour_max": 3.103565997330933e-05,
+      "rgb_points": 178710,
+      "rgb_GT_subset_matches_error_geometry": true,
+      "prediction_sha256": "70b732957909ef12715ad80e83f5521873f6778a049479407ae4e6f1d81f9fb1",
+      "transforms_sha256": "c574d3ba8388cc8c2e045da15ab4c7a68fe5a459d5c1853e9e6de42235a124b8",
+      "alignment": {
+        "scale": 2.6964768310711826,
+        "rotation": [
+          [
+            -0.9357882415222457,
+            -0.008305805916005937,
+            0.35246472251388294
+          ],
+          [
+            -0.3524578882614564,
+            0.046399453454000095,
+            -0.9346766968965495
+          ],
+          [
+            -0.008590927247823621,
+            -0.9988884343645467,
+            -0.04634750976877794
+          ]
+        ],
+        "translation": [
+          -1.534601019638012,
+          -0.03243785340335292,
+          -0.10681609460843289
+        ],
+        "singular_values": [
+          1.0812987934807272,
+          0.35343792752156084,
+          0.2398476661525794
+        ],
+        "det_rotation": 0.9999999999999994
+      }
+    }
+  },
+  "assets": {
+    "error_colourbar.png": "d375ae196590b380694087189e4ff960322827bcc05749f9b4225695af01f67a",
+    "error_comparison.png": "c4c7085c1330f1fd01e28481e479173bb594a07acdb72d623cf72e0923393bc4",
+    "error_rgb_comparison.png": "df331797ba2375ce4decd70587651296f4a1c95861c52f5e05512b7469eafc69",
+    "more_pixels_error_cloud.png": "478f4598d3337543b11f6e26c805975489fb421069ed64a1ca822778c5e30349",
+    "more_pixels_error_map.png": "0f4fd3fde9216475a2df576395ea6a24650c5152eda885ccab92bb00926ba05c",
+    "more_pixels_rgb_dense.png": "1e65ea9ff4598c21550ef569e4f2c26cef7ddb330bc82f17af6a063edff63002",
+    "more_views_error_cloud.png": "dd22b17fdd73a6aec7d4ae6cf3d56f4b8d2a3805ac1262604a443ada8564bbb6",
+    "more_views_error_map.png": "3a6f176e6f5aa0dd61c392edc8d1a594b4e7898836b1ba4aad4c3a28a7ccb2e4",
+    "more_views_rgb_dense.png": "76bb0d72d59563118aa79eec370b2468f009d2ddf4ddbc5b92fc6b72ffe0c86a"
+  }
+}
