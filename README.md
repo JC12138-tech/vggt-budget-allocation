@@ -1,4 +1,4 @@
-# More Views or More Pixels?
+# More Images or Higher Resolution?
 
 **Scene-dependent compute allocation for frozen VGGT**
 
@@ -6,7 +6,7 @@ CMU 16-825 Learning for 3D Vision · Fall 2026
 
 Junchi Fan and Chenzhe Zhang
 
-We study whether a fixed inference budget should be spent on more viewpoints or higher input resolution, and whether this choice depends on the scene. Eight views are not a prescribed target; higher resolution is not assumed to be better.
+We study whether a fixed inference budget should be spent on more images or higher input resolution, and whether this choice depends on the scene. Eight images are not a prescribed target; higher resolution is not assumed to be better.
 
 **Status: formal evaluation completed.** Six held-out ETH3D scenes, **206 configurations: 200 valid + 6 OOM**, elapsed **38.87 minutes** on Linux / RTX 4060 Laptop 8GB. All six OOMs are all-view inputs at 518. The [publication audit](results/formal_v1/execution_provenance.json) confirms matching frozen source/plan fingerprints, complete measurements, fixed GT masks and saved prediction files.
 
@@ -22,7 +22,7 @@ The latest work is on `experiment/eth3d-pilot` in [PR #1](https://github.com/JC1
 
 ## Start here
 
-- **Research poster v1:** [print-ready 48 x 36 inch PDF, editable SVG and preview](results/poster_v1/README.md), centered on the native-detail control and stage interventions. [Next research step](docs/NEXT_MECHANISM_STEP_ZH.md) is separate and has not been run.
+- **Research poster v2:** [36 x 27 inch print PDF, editable SVG and preview](results/poster_v2/README.md), reorganized around the research question, experiment design, budget results and detail/size controls. [Issue log and layout references](docs/POSTER_V2_REVIEW_ZH.md). The [v1 poster](results/poster_v1/README.md) is archived. [Next research step](docs/NEXT_MECHANISM_STEP_ZH.md) is separate and has not been run.
 - **Results:** [Chinese explanation](docs/FORMAL_RESULTS_ZH.md) · [complete results index](results/formal_v1/README.md) · [budget CSV](results/formal_v1/policy_summary.csv) · [generated report](results/formal_v1/report.md)
 - **Poster visuals and real 3D outputs:** [six-scene point clouds, matched depth/error panels and offline viewer instructions](results/poster_visuals/README.md)
 - **Reproducibility:** [frozen protocol](docs/FORMAL_PROTOCOL.md) · [execution provenance](results/formal_v1/execution_provenance.json) · [decision record](docs/DECISIONS_PENDING.md)

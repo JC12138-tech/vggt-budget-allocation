@@ -1,0 +1,90 @@
+{
+  "poster_size_inches": [
+    36,
+    27
+  ],
+  "language": "English",
+  "title": "More Images or Higher Resolution?",
+  "inputs_sha256_normalized_utf8": {
+    "results/chamfer_v1/policy_summary.csv": "c46fbf9bcf917c2aa6aa57b18c1f39bcfe98042e5b9e2a4a47c3552e4e8d8ac9",
+    "results/mechanism_v1/condition_summary.csv": "82ec3d9d98c45fe070b2503bfafd3dc1b4955c039e2bc64debc2300b4e8516aa",
+    "results/mechanism_v1/scene_means.csv": "fc3c28358feb9bb8fdc73cb7c3c5a440192d1729025a94b557b940fdf0f4eff8"
+  },
+  "raster_assets_sha256": {
+    "results/poster_v1/office_input.jpg": "e1927628b13edf14d1b35732b78dc96063e901f79164b6c02c32e8c860c6d3b2",
+    "results/poster_v1/office_native504_cloud.png": "553cc18f7f6892cda5db8f2f0b7d7864c2911f3788724fde44e6d383d444afac"
+  },
+  "outputs_sha256": {
+    "vggt_research_poster_v2.pdf": "a8b0a7184e6a334fc737163e4ee740dae7bae34f4cb6127f43476df2a0ff6138",
+    "vggt_research_poster_v2.svg": "53ce97193cf244b65d610c7c6f23fe87d7a4bf5bffc579fe676c145029932b11"
+  },
+  "claims": {
+    "detail_gain_percent": 37.108671998269706,
+    "detail_scene_wins": 6,
+    "token_match_gain_percent": 27.418886238434993,
+    "token_match_scene_wins": 5,
+    "token_match_time_change_percent": 3.283688806110363,
+    "scene_count": 6
+  },
+  "no_new_inference": true,
+  "no_hardware_in_poster": true,
+  "future_work_in_poster": false,
+  "layout_sources": "docs/POSTER_V2_REVIEW_ZH.md",
+  "image_provenance": "results/poster_v1/provenance.json",
+  "minimum_body_font_points": 24,
+  "minimum_reference_font_points": 18,
+  "budget_plot": {
+    "more_views": [
+      [
+        0.5,
+        1.1570980543669496
+      ],
+      [
+        1.0,
+        1.0014809372257716
+      ],
+      [
+        2.0,
+        1.0216122513607533
+      ],
+      [
+        4.0,
+        0.8691443080309863
+      ],
+      [
+        8.0,
+        0.5356633718011524
+      ],
+      [
+        10.0,
+        0.4487203148575394
+      ]
+    ],
+    "more_pixels": [
+      [
+        0.5,
+        0.8668973056073083
+      ],
+      [
+        1.0,
+        0.7105213919785263
+      ],
+      [
+        2.0,
+        0.6276263675132605
+      ],
+      [
+        4.0,
+        0.39745680662916805
+      ],
+      [
+        8.0,
+        0.16441452123585582
+      ],
+      [
+        10.0,
+        0.16441452123585582
+      ]
+    ]
+  }
+}
