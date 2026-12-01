@@ -12,6 +12,8 @@ These are visualizations of **saved formal VGGT predictions**, not generated ill
 
 配套数值结论仍以 [六场景正式结果](../formal_v1/README.md) 为准。三维展示本身不能证明表面重建精度。
 
+**2026-12-01 补充：** 海报预算范围和图数曲线可使用 [扩展预算图](../extension_v1/budget_extension.png) 与 [逐场景图数曲线](../extension_v1/view_count_curves.png)，均提供同名 PDF。上面的 2 秒示例保留原网格结果，不包含新增 16/24/32；不得将其标作扩展网格的配置选择。解释见 [补充结果](../../docs/EXTENSION_RESULTS_ZH.md)。
+
 ## 本机可旋转文件
 
 在项目的 `outputs/poster_visuals/` 中：

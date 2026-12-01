@@ -15,3 +15,4 @@ jobs:
       - run: python -m unittest discover -s tests -p 'test_protocol_v2.py' -v
       - run: python -m unittest discover -s tests -p 'test_formal_analysis.py' -v
       - run: python scripts/check_shared_results.py
+      - run: python scripts/check_extension_results.py

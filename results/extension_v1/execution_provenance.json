@@ -1,0 +1,1074 @@
+{
+  "sources": {
+    "pipes": {
+      "original": {
+        "folder": "outputs/development_v2/pipes",
+        "plan_sha256": "966c2d31c68397c523d17f7fe470e0425cc4cd6881e61d277c9eab1dcfd7072b",
+        "results_sha256": "8a3b5b49c82f5c2e53e4816fcebf95588e93d4464873db5cb515dc49c837e02a",
+        "available_views": 14,
+        "new_configurations": 0,
+        "timing_anchors": 2,
+        "skipped": [
+          {
+            "seed": 0,
+            "requested": 16,
+            "reason": "not_enough_images"
+          },
+          {
+            "seed": 0,
+            "requested": 24,
+            "reason": "not_enough_images"
+          },
+          {
+            "seed": 0,
+            "requested": 32,
+            "reason": "not_enough_images"
+          },
+          {
+            "seed": 1,
+            "requested": 16,
+            "reason": "not_enough_images"
+          },
+          {
+            "seed": 1,
+            "requested": 24,
+            "reason": "not_enough_images"
+          },
+          {
+            "seed": 1,
+            "requested": 32,
+            "reason": "not_enough_images"
+          },
+          {
+            "seed": 2,
+            "requested": 16,
+            "reason": "not_enough_images"
+          },
+          {
+            "seed": 2,
+            "requested": 24,
+            "reason": "not_enough_images"
+          },
+          {
+            "seed": 2,
+            "requested": 32,
+            "reason": "not_enough_images"
+          }
+        ]
+      },
+      "extension_status": {},
+      "anchor_status": {
+        "ok": 2
+      },
+      "extension_results_sha256": "c198668c1624752dbffd7784c35e6026af3d50aa7adc6a16b4e5b3fdce83c0b1",
+      "metadata": {
+        "results_schema_version": 2,
+        "status": "completed",
+        "plan_sha256": "2948f38a182da211601b5527deb11721315c145be1511069db44cee0ba8fb032",
+        "upstream_commit": "a1dd6310c9447ca6d25cf4efbd5c46fb625d8a58",
+        "upstream_patch": {
+          "upstream_commit": "a1dd6310c9447ca6d25cf4efbd5c46fb625d8a58",
+          "aggregator_original_sha256": "5c9c2f0f79bc541fe0a6d7e208d4351b896f699054c0640b607581ee8bb8a90f",
+          "aggregator_actual_sha256": "05ae54a945864b6351fff36910c9eec11f1e8cb8293905292c34c1eb25d4142e",
+          "patch_id": "head_taps_v1"
+        },
+        "weight_revision": "860abec7937da0a4c03c41d3c269c366e82abdf9",
+        "weight_bytes": 5026367224,
+        "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "torch": "2.4.1+cu121",
+        "cuda": "12.1",
+        "allocator_cap_gib": 6.25,
+        "config": {
+          "schema_version": 1,
+          "protocol_version": 2,
+          "name": "view-count-and-budget-extension-v1",
+          "long_edges": [
+            224,
+            336,
+            518
+          ],
+          "view_counts": [
+            16,
+            24,
+            32
+          ],
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "query_count": 3,
+          "eval_long_edge": 518,
+          "time_budgets_seconds": [
+            0.5,
+            1.0,
+            2.0,
+            4.0,
+            8.0,
+            10.0
+          ],
+          "allocator_cap_gib": 6.25,
+          "strict_memory_cap": true,
+          "memory_implementation": "head_taps_v1",
+          "warmups": 1,
+          "repeats": 3,
+          "execution_order_seed": 20261130,
+          "fail_fast_invalid": true,
+          "precision": "fp32_weights_bf16_aggregator_fp32_heads",
+          "depth_alignment": "one_median_ratio_scale_for_all_queries",
+          "timing_anchors": [
+            {
+              "views": 4,
+              "long_edge": 336,
+              "seed": 0
+            },
+            {
+              "views": 8,
+              "long_edge": 518,
+              "seed": 0
+            }
+          ]
+        },
+        "source_hashes": {
+          "inference.py": "a6da6419ec3202ec2f9d7ad78fb1f52c7f9f63571fe7a9593df8854d42a66877",
+          "data.py": "edf24bd8ac470eeeeeaef4f539057574dee68111847ef5bc5fcfdc20658e4b3a",
+          "metrics.py": "9e42fc3e4eda2c5f167bcd2473cf4fd15ca2279444b70d122bdf9054c9a11810",
+          "planning.py": "6e4e5605a061668d0afa9930be406cb02b57a731d3377b429ea43c635288e9a5",
+          "upstream_patch.py": "a3bd413163c83e116fa16df64c680d9b312b6b696aa99876668f379cf057fe9a"
+        },
+        "source_sha256": "a6da6419ec3202ec2f9d7ad78fb1f52c7f9f63571fe7a9593df8854d42a66877",
+        "memory_implementation": "head_taps_v1",
+        "timing_scope": "inference_seconds: GPU-resident input through backbone+camera+depth/confidence heads to GPU outputs; transfer and CPU return separate; pipeline_seconds: preprocessing + median(input transfer + forward + CPU return); excludes model loading, metrics and export",
+        "sessions": [
+          {
+            "started_at_utc": "2026-12-01T04:40:26.240863+00:00",
+            "new_configurations": 2,
+            "model_load_seconds": 19.151230924999993,
+            "wall_seconds": 40.26288375099999,
+            "finished_at_utc": "2026-12-01T04:41:06.503747+00:00"
+          }
+        ],
+        "retained_head_taps": [
+          4,
+          11,
+          17,
+          23
+        ],
+        "attempted_configurations": 2
+      },
+      "fixed_query_valid_pixels": [
+        16838,
+        23488,
+        40157
+      ]
+    },
+    "courtyard": {
+      "original": {
+        "folder": "outputs/development_v2/courtyard",
+        "plan_sha256": "c56de3ec1c78eeef01caa531f1439d8a156b91af8d8479cd96b1766b165b7e9b",
+        "results_sha256": "7a37e65769b8fab57307527feeff320478b28df6ec0e918460d610fd88ec86d4",
+        "available_views": 38,
+        "new_configurations": 27,
+        "timing_anchors": 2,
+        "skipped": []
+      },
+      "extension_status": {
+        "oom_under_declared_cap": 6,
+        "ok": 21
+      },
+      "anchor_status": {
+        "ok": 2
+      },
+      "extension_results_sha256": "f4d85d18436615302efb3c4e8754c555ffeb1887aa755cb73e65a6f913c15302",
+      "metadata": {
+        "results_schema_version": 2,
+        "status": "completed",
+        "plan_sha256": "426dbe6f2efe38db0c3c2285e8fe9ea9b63bb4923cb056546bba31e5aefcb5e6",
+        "upstream_commit": "a1dd6310c9447ca6d25cf4efbd5c46fb625d8a58",
+        "upstream_patch": {
+          "upstream_commit": "a1dd6310c9447ca6d25cf4efbd5c46fb625d8a58",
+          "aggregator_original_sha256": "5c9c2f0f79bc541fe0a6d7e208d4351b896f699054c0640b607581ee8bb8a90f",
+          "aggregator_actual_sha256": "05ae54a945864b6351fff36910c9eec11f1e8cb8293905292c34c1eb25d4142e",
+          "patch_id": "head_taps_v1"
+        },
+        "weight_revision": "860abec7937da0a4c03c41d3c269c366e82abdf9",
+        "weight_bytes": 5026367224,
+        "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "torch": "2.4.1+cu121",
+        "cuda": "12.1",
+        "allocator_cap_gib": 6.25,
+        "config": {
+          "schema_version": 1,
+          "protocol_version": 2,
+          "name": "view-count-and-budget-extension-v1",
+          "long_edges": [
+            224,
+            336,
+            518
+          ],
+          "view_counts": [
+            16,
+            24,
+            32
+          ],
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "query_count": 3,
+          "eval_long_edge": 518,
+          "time_budgets_seconds": [
+            0.5,
+            1.0,
+            2.0,
+            4.0,
+            8.0,
+            10.0
+          ],
+          "allocator_cap_gib": 6.25,
+          "strict_memory_cap": true,
+          "memory_implementation": "head_taps_v1",
+          "warmups": 1,
+          "repeats": 3,
+          "execution_order_seed": 20261130,
+          "fail_fast_invalid": true,
+          "precision": "fp32_weights_bf16_aggregator_fp32_heads",
+          "depth_alignment": "one_median_ratio_scale_for_all_queries",
+          "timing_anchors": [
+            {
+              "views": 4,
+              "long_edge": 336,
+              "seed": 0
+            },
+            {
+              "views": 8,
+              "long_edge": 518,
+              "seed": 0
+            }
+          ]
+        },
+        "source_hashes": {
+          "inference.py": "a6da6419ec3202ec2f9d7ad78fb1f52c7f9f63571fe7a9593df8854d42a66877",
+          "data.py": "edf24bd8ac470eeeeeaef4f539057574dee68111847ef5bc5fcfdc20658e4b3a",
+          "metrics.py": "9e42fc3e4eda2c5f167bcd2473cf4fd15ca2279444b70d122bdf9054c9a11810",
+          "planning.py": "6e4e5605a061668d0afa9930be406cb02b57a731d3377b429ea43c635288e9a5",
+          "upstream_patch.py": "a3bd413163c83e116fa16df64c680d9b312b6b696aa99876668f379cf057fe9a"
+        },
+        "source_sha256": "a6da6419ec3202ec2f9d7ad78fb1f52c7f9f63571fe7a9593df8854d42a66877",
+        "memory_implementation": "head_taps_v1",
+        "timing_scope": "inference_seconds: GPU-resident input through backbone+camera+depth/confidence heads to GPU outputs; transfer and CPU return separate; pipeline_seconds: preprocessing + median(input transfer + forward + CPU return); excludes model loading, metrics and export",
+        "sessions": [
+          {
+            "started_at_utc": "2026-12-01T04:41:17.237377+00:00",
+            "new_configurations": 29,
+            "model_load_seconds": 20.123299297000017,
+            "wall_seconds": 615.840915649,
+            "finished_at_utc": "2026-12-01T04:50:47.664714+00:00"
+          }
+        ],
+        "retained_head_taps": [
+          4,
+          11,
+          17,
+          23
+        ],
+        "attempted_configurations": 29
+      },
+      "fixed_query_valid_pixels": [
+        20803,
+        16934,
+        69856
+      ]
+    },
+    "office": {
+      "original": {
+        "folder": "outputs/formal_v1/office",
+        "plan_sha256": "526aca4e5c692db1d174f1b0ef1f5436bd9b04c6d622fa6952f0937b34a1f0ed",
+        "results_sha256": "44f7ba78abc166b3aad5ffb02ba594e30a3073d7435f3f1e643d274029addbf1",
+        "available_views": 26,
+        "new_configurations": 18,
+        "timing_anchors": 2,
+        "skipped": [
+          {
+            "seed": 0,
+            "requested": 32,
+            "reason": "not_enough_images"
+          },
+          {
+            "seed": 1,
+            "requested": 32,
+            "reason": "not_enough_images"
+          },
+          {
+            "seed": 2,
+            "requested": 32,
+            "reason": "not_enough_images"
+          }
+        ]
+      },
+      "extension_status": {
+        "ok": 15,
+        "oom_under_declared_cap": 3
+      },
+      "anchor_status": {
+        "ok": 2
+      },
+      "extension_results_sha256": "1028c2b4b838d6a5f838b3d882d91e5d15abe350555538d66b3199056fd35a34",
+      "metadata": {
+        "results_schema_version": 2,
+        "status": "completed",
+        "plan_sha256": "5ece4f4d1f9ea52007d531f9b65cbfce6ca85e203d95aaa1c83ada34b40215d4",
+        "upstream_commit": "a1dd6310c9447ca6d25cf4efbd5c46fb625d8a58",
+        "upstream_patch": {
+          "upstream_commit": "a1dd6310c9447ca6d25cf4efbd5c46fb625d8a58",
+          "aggregator_original_sha256": "5c9c2f0f79bc541fe0a6d7e208d4351b896f699054c0640b607581ee8bb8a90f",
+          "aggregator_actual_sha256": "05ae54a945864b6351fff36910c9eec11f1e8cb8293905292c34c1eb25d4142e",
+          "patch_id": "head_taps_v1"
+        },
+        "weight_revision": "860abec7937da0a4c03c41d3c269c366e82abdf9",
+        "weight_bytes": 5026367224,
+        "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "torch": "2.4.1+cu121",
+        "cuda": "12.1",
+        "allocator_cap_gib": 6.25,
+        "config": {
+          "schema_version": 1,
+          "protocol_version": 2,
+          "name": "view-count-and-budget-extension-v1",
+          "long_edges": [
+            224,
+            336,
+            518
+          ],
+          "view_counts": [
+            16,
+            24,
+            32
+          ],
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "query_count": 3,
+          "eval_long_edge": 518,
+          "time_budgets_seconds": [
+            0.5,
+            1.0,
+            2.0,
+            4.0,
+            8.0,
+            10.0
+          ],
+          "allocator_cap_gib": 6.25,
+          "strict_memory_cap": true,
+          "memory_implementation": "head_taps_v1",
+          "warmups": 1,
+          "repeats": 3,
+          "execution_order_seed": 20261130,
+          "fail_fast_invalid": true,
+          "precision": "fp32_weights_bf16_aggregator_fp32_heads",
+          "depth_alignment": "one_median_ratio_scale_for_all_queries",
+          "timing_anchors": [
+            {
+              "views": 4,
+              "long_edge": 336,
+              "seed": 0
+            },
+            {
+              "views": 8,
+              "long_edge": 518,
+              "seed": 0
+            }
+          ]
+        },
+        "source_hashes": {
+          "inference.py": "a6da6419ec3202ec2f9d7ad78fb1f52c7f9f63571fe7a9593df8854d42a66877",
+          "data.py": "edf24bd8ac470eeeeeaef4f539057574dee68111847ef5bc5fcfdc20658e4b3a",
+          "metrics.py": "9e42fc3e4eda2c5f167bcd2473cf4fd15ca2279444b70d122bdf9054c9a11810",
+          "planning.py": "6e4e5605a061668d0afa9930be406cb02b57a731d3377b429ea43c635288e9a5",
+          "upstream_patch.py": "a3bd413163c83e116fa16df64c680d9b312b6b696aa99876668f379cf057fe9a"
+        },
+        "source_sha256": "a6da6419ec3202ec2f9d7ad78fb1f52c7f9f63571fe7a9593df8854d42a66877",
+        "memory_implementation": "head_taps_v1",
+        "timing_scope": "inference_seconds: GPU-resident input through backbone+camera+depth/confidence heads to GPU outputs; transfer and CPU return separate; pipeline_seconds: preprocessing + median(input transfer + forward + CPU return); excludes model loading, metrics and export",
+        "sessions": [
+          {
+            "started_at_utc": "2026-12-01T04:50:58.350166+00:00",
+            "new_configurations": 20,
+            "model_load_seconds": 22.896513216000017,
+            "wall_seconds": 392.4378809320001,
+            "finished_at_utc": "2026-12-01T04:56:59.793522+00:00"
+          }
+        ],
+        "retained_head_taps": [
+          4,
+          11,
+          17,
+          23
+        ],
+        "attempted_configurations": 20
+      },
+      "fixed_query_valid_pixels": [
+        32221,
+        53469,
+        13166
+      ]
+    },
+    "terrace": {
+      "original": {
+        "folder": "outputs/formal_v1/terrace",
+        "plan_sha256": "eb5afc0a492447a1b2be460a1bed2b4c3aabd06941341f4798d90e24c1b455ba",
+        "results_sha256": "8c7c12b5367a240e844ec58b149670de5d6a80f5b5f6c9d7296383b9acba1907",
+        "available_views": 23,
+        "new_configurations": 9,
+        "timing_anchors": 2,
+        "skipped": [
+          {
+            "seed": 0,
+            "requested": 24,
+            "reason": "not_enough_images"
+          },
+          {
+            "seed": 0,
+            "requested": 32,
+            "reason": "not_enough_images"
+          },
+          {
+            "seed": 1,
+            "requested": 24,
+            "reason": "not_enough_images"
+          },
+          {
+            "seed": 1,
+            "requested": 32,
+            "reason": "not_enough_images"
+          },
+          {
+            "seed": 2,
+            "requested": 24,
+            "reason": "not_enough_images"
+          },
+          {
+            "seed": 2,
+            "requested": 32,
+            "reason": "not_enough_images"
+          }
+        ]
+      },
+      "extension_status": {
+        "ok": 9
+      },
+      "anchor_status": {
+        "ok": 2
+      },
+      "extension_results_sha256": "e2bc6dbebd60533cd5d43b5e8c9725a8bbf081db3eea4d7d6c309592155e6e84",
+      "metadata": {
+        "results_schema_version": 2,
+        "status": "completed",
+        "plan_sha256": "737c0e4d9149f34e1339a9b604e16f9f60e243775ec831c0c19d422df13319da",
+        "upstream_commit": "a1dd6310c9447ca6d25cf4efbd5c46fb625d8a58",
+        "upstream_patch": {
+          "upstream_commit": "a1dd6310c9447ca6d25cf4efbd5c46fb625d8a58",
+          "aggregator_original_sha256": "5c9c2f0f79bc541fe0a6d7e208d4351b896f699054c0640b607581ee8bb8a90f",
+          "aggregator_actual_sha256": "05ae54a945864b6351fff36910c9eec11f1e8cb8293905292c34c1eb25d4142e",
+          "patch_id": "head_taps_v1"
+        },
+        "weight_revision": "860abec7937da0a4c03c41d3c269c366e82abdf9",
+        "weight_bytes": 5026367224,
+        "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "torch": "2.4.1+cu121",
+        "cuda": "12.1",
+        "allocator_cap_gib": 6.25,
+        "config": {
+          "schema_version": 1,
+          "protocol_version": 2,
+          "name": "view-count-and-budget-extension-v1",
+          "long_edges": [
+            224,
+            336,
+            518
+          ],
+          "view_counts": [
+            16,
+            24,
+            32
+          ],
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "query_count": 3,
+          "eval_long_edge": 518,
+          "time_budgets_seconds": [
+            0.5,
+            1.0,
+            2.0,
+            4.0,
+            8.0,
+            10.0
+          ],
+          "allocator_cap_gib": 6.25,
+          "strict_memory_cap": true,
+          "memory_implementation": "head_taps_v1",
+          "warmups": 1,
+          "repeats": 3,
+          "execution_order_seed": 20261130,
+          "fail_fast_invalid": true,
+          "precision": "fp32_weights_bf16_aggregator_fp32_heads",
+          "depth_alignment": "one_median_ratio_scale_for_all_queries",
+          "timing_anchors": [
+            {
+              "views": 4,
+              "long_edge": 336,
+              "seed": 0
+            },
+            {
+              "views": 8,
+              "long_edge": 518,
+              "seed": 0
+            }
+          ]
+        },
+        "source_hashes": {
+          "inference.py": "a6da6419ec3202ec2f9d7ad78fb1f52c7f9f63571fe7a9593df8854d42a66877",
+          "data.py": "edf24bd8ac470eeeeeaef4f539057574dee68111847ef5bc5fcfdc20658e4b3a",
+          "metrics.py": "9e42fc3e4eda2c5f167bcd2473cf4fd15ca2279444b70d122bdf9054c9a11810",
+          "planning.py": "6e4e5605a061668d0afa9930be406cb02b57a731d3377b429ea43c635288e9a5",
+          "upstream_patch.py": "a3bd413163c83e116fa16df64c680d9b312b6b696aa99876668f379cf057fe9a"
+        },
+        "source_sha256": "a6da6419ec3202ec2f9d7ad78fb1f52c7f9f63571fe7a9593df8854d42a66877",
+        "memory_implementation": "head_taps_v1",
+        "timing_scope": "inference_seconds: GPU-resident input through backbone+camera+depth/confidence heads to GPU outputs; transfer and CPU return separate; pipeline_seconds: preprocessing + median(input transfer + forward + CPU return); excludes model loading, metrics and export",
+        "sessions": [
+          {
+            "started_at_utc": "2026-12-01T04:57:10.355129+00:00",
+            "new_configurations": 11,
+            "model_load_seconds": 21.976481005999858,
+            "wall_seconds": 224.93581901099992,
+            "finished_at_utc": "2026-12-01T05:00:36.764671+00:00"
+          }
+        ],
+        "retained_head_taps": [
+          4,
+          11,
+          17,
+          23
+        ],
+        "attempted_configurations": 11
+      },
+      "fixed_query_valid_pixels": [
+        39230,
+        68292,
+        6996
+      ]
+    },
+    "relief": {
+      "original": {
+        "folder": "outputs/formal_v1/relief",
+        "plan_sha256": "db7c76c0ca75d68ca0015db6ed490f597567717e00346d68b055dd2a7ca49f46",
+        "results_sha256": "d2e4a6754643b545f89c7e33edc8346cbd78b32d320e33ecee0adbb1229090d2",
+        "available_views": 31,
+        "new_configurations": 18,
+        "timing_anchors": 2,
+        "skipped": [
+          {
+            "seed": 0,
+            "requested": 32,
+            "reason": "not_enough_images"
+          },
+          {
+            "seed": 1,
+            "requested": 32,
+            "reason": "not_enough_images"
+          },
+          {
+            "seed": 2,
+            "requested": 32,
+            "reason": "not_enough_images"
+          }
+        ]
+      },
+      "extension_status": {
+        "ok": 15,
+        "oom_under_declared_cap": 3
+      },
+      "anchor_status": {
+        "ok": 2
+      },
+      "extension_results_sha256": "c5fe5c2ef63796b36911e92207b84232834ed1dd4800017c70a8786c2bdef0ac",
+      "metadata": {
+        "results_schema_version": 2,
+        "status": "completed",
+        "plan_sha256": "e7858c752f7cad2a97bc242ad6abcb36729b852f1d64b8999785b4ed8c19a636",
+        "upstream_commit": "a1dd6310c9447ca6d25cf4efbd5c46fb625d8a58",
+        "upstream_patch": {
+          "upstream_commit": "a1dd6310c9447ca6d25cf4efbd5c46fb625d8a58",
+          "aggregator_original_sha256": "5c9c2f0f79bc541fe0a6d7e208d4351b896f699054c0640b607581ee8bb8a90f",
+          "aggregator_actual_sha256": "05ae54a945864b6351fff36910c9eec11f1e8cb8293905292c34c1eb25d4142e",
+          "patch_id": "head_taps_v1"
+        },
+        "weight_revision": "860abec7937da0a4c03c41d3c269c366e82abdf9",
+        "weight_bytes": 5026367224,
+        "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "torch": "2.4.1+cu121",
+        "cuda": "12.1",
+        "allocator_cap_gib": 6.25,
+        "config": {
+          "schema_version": 1,
+          "protocol_version": 2,
+          "name": "view-count-and-budget-extension-v1",
+          "long_edges": [
+            224,
+            336,
+            518
+          ],
+          "view_counts": [
+            16,
+            24,
+            32
+          ],
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "query_count": 3,
+          "eval_long_edge": 518,
+          "time_budgets_seconds": [
+            0.5,
+            1.0,
+            2.0,
+            4.0,
+            8.0,
+            10.0
+          ],
+          "allocator_cap_gib": 6.25,
+          "strict_memory_cap": true,
+          "memory_implementation": "head_taps_v1",
+          "warmups": 1,
+          "repeats": 3,
+          "execution_order_seed": 20261130,
+          "fail_fast_invalid": true,
+          "precision": "fp32_weights_bf16_aggregator_fp32_heads",
+          "depth_alignment": "one_median_ratio_scale_for_all_queries",
+          "timing_anchors": [
+            {
+              "views": 4,
+              "long_edge": 336,
+              "seed": 0
+            },
+            {
+              "views": 8,
+              "long_edge": 518,
+              "seed": 0
+            }
+          ]
+        },
+        "source_hashes": {
+          "inference.py": "a6da6419ec3202ec2f9d7ad78fb1f52c7f9f63571fe7a9593df8854d42a66877",
+          "data.py": "edf24bd8ac470eeeeeaef4f539057574dee68111847ef5bc5fcfdc20658e4b3a",
+          "metrics.py": "9e42fc3e4eda2c5f167bcd2473cf4fd15ca2279444b70d122bdf9054c9a11810",
+          "planning.py": "6e4e5605a061668d0afa9930be406cb02b57a731d3377b429ea43c635288e9a5",
+          "upstream_patch.py": "a3bd413163c83e116fa16df64c680d9b312b6b696aa99876668f379cf057fe9a"
+        },
+        "source_sha256": "a6da6419ec3202ec2f9d7ad78fb1f52c7f9f63571fe7a9593df8854d42a66877",
+        "memory_implementation": "head_taps_v1",
+        "timing_scope": "inference_seconds: GPU-resident input through backbone+camera+depth/confidence heads to GPU outputs; transfer and CPU return separate; pipeline_seconds: preprocessing + median(input transfer + forward + CPU return); excludes model loading, metrics and export",
+        "sessions": [
+          {
+            "started_at_utc": "2026-12-01T05:00:49.351433+00:00",
+            "new_configurations": 20,
+            "model_load_seconds": 21.90289977999987,
+            "wall_seconds": 393.26583495499995,
+            "finished_at_utc": "2026-12-01T05:06:51.685970+00:00"
+          }
+        ],
+        "retained_head_taps": [
+          4,
+          11,
+          17,
+          23
+        ],
+        "attempted_configurations": 20
+      },
+      "fixed_query_valid_pixels": [
+        71492,
+        77930,
+        33559
+      ]
+    },
+    "playground": {
+      "original": {
+        "folder": "outputs/formal_v1/playground",
+        "plan_sha256": "c90589c0f32bd0c2e7b8bb057d97ede1cf8d36a29c612937d21efc76889664a2",
+        "results_sha256": "70b5aa9fe6716702633b02277a31c89d75a52a31e8c49d07ee96e575b4743111",
+        "available_views": 38,
+        "new_configurations": 27,
+        "timing_anchors": 2,
+        "skipped": []
+      },
+      "extension_status": {
+        "ok": 21,
+        "oom_under_declared_cap": 6
+      },
+      "anchor_status": {
+        "ok": 2
+      },
+      "extension_results_sha256": "941c744328a1e26634b5aa257373a71e19dd4b611029f0cb4dbe3cb7df25972c",
+      "metadata": {
+        "results_schema_version": 2,
+        "status": "completed",
+        "plan_sha256": "c6e216d29f8824ab83b4592d5fcf335016c33488614fa95546748c1fbe3c3b78",
+        "upstream_commit": "a1dd6310c9447ca6d25cf4efbd5c46fb625d8a58",
+        "upstream_patch": {
+          "upstream_commit": "a1dd6310c9447ca6d25cf4efbd5c46fb625d8a58",
+          "aggregator_original_sha256": "5c9c2f0f79bc541fe0a6d7e208d4351b896f699054c0640b607581ee8bb8a90f",
+          "aggregator_actual_sha256": "05ae54a945864b6351fff36910c9eec11f1e8cb8293905292c34c1eb25d4142e",
+          "patch_id": "head_taps_v1"
+        },
+        "weight_revision": "860abec7937da0a4c03c41d3c269c366e82abdf9",
+        "weight_bytes": 5026367224,
+        "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "torch": "2.4.1+cu121",
+        "cuda": "12.1",
+        "allocator_cap_gib": 6.25,
+        "config": {
+          "schema_version": 1,
+          "protocol_version": 2,
+          "name": "view-count-and-budget-extension-v1",
+          "long_edges": [
+            224,
+            336,
+            518
+          ],
+          "view_counts": [
+            16,
+            24,
+            32
+          ],
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "query_count": 3,
+          "eval_long_edge": 518,
+          "time_budgets_seconds": [
+            0.5,
+            1.0,
+            2.0,
+            4.0,
+            8.0,
+            10.0
+          ],
+          "allocator_cap_gib": 6.25,
+          "strict_memory_cap": true,
+          "memory_implementation": "head_taps_v1",
+          "warmups": 1,
+          "repeats": 3,
+          "execution_order_seed": 20261130,
+          "fail_fast_invalid": true,
+          "precision": "fp32_weights_bf16_aggregator_fp32_heads",
+          "depth_alignment": "one_median_ratio_scale_for_all_queries",
+          "timing_anchors": [
+            {
+              "views": 4,
+              "long_edge": 336,
+              "seed": 0
+            },
+            {
+              "views": 8,
+              "long_edge": 518,
+              "seed": 0
+            }
+          ]
+        },
+        "source_hashes": {
+          "inference.py": "a6da6419ec3202ec2f9d7ad78fb1f52c7f9f63571fe7a9593df8854d42a66877",
+          "data.py": "edf24bd8ac470eeeeeaef4f539057574dee68111847ef5bc5fcfdc20658e4b3a",
+          "metrics.py": "9e42fc3e4eda2c5f167bcd2473cf4fd15ca2279444b70d122bdf9054c9a11810",
+          "planning.py": "6e4e5605a061668d0afa9930be406cb02b57a731d3377b429ea43c635288e9a5",
+          "upstream_patch.py": "a3bd413163c83e116fa16df64c680d9b312b6b696aa99876668f379cf057fe9a"
+        },
+        "source_sha256": "a6da6419ec3202ec2f9d7ad78fb1f52c7f9f63571fe7a9593df8854d42a66877",
+        "memory_implementation": "head_taps_v1",
+        "timing_scope": "inference_seconds: GPU-resident input through backbone+camera+depth/confidence heads to GPU outputs; transfer and CPU return separate; pipeline_seconds: preprocessing + median(input transfer + forward + CPU return); excludes model loading, metrics and export",
+        "sessions": [
+          {
+            "started_at_utc": "2026-12-01T05:07:05.597424+00:00",
+            "new_configurations": 29,
+            "model_load_seconds": 23.476159644999825,
+            "wall_seconds": 647.3942579330001,
+            "finished_at_utc": "2026-12-01T05:17:02.178692+00:00"
+          }
+        ],
+        "retained_head_taps": [
+          4,
+          11,
+          17,
+          23
+        ],
+        "attempted_configurations": 29
+      },
+      "fixed_query_valid_pixels": [
+        14551,
+        16144,
+        17956
+      ]
+    },
+    "delivery_area": {
+      "original": {
+        "folder": "outputs/formal_v1/delivery_area",
+        "plan_sha256": "093ea5d25c8b8bb941f12bd3539a768f74a25d65f6b3d0df3cc0eda6c55f9bfa",
+        "results_sha256": "c8cb248e22937503feb59436d9035d8e834e430e38474d78532ff91e8347bbfe",
+        "available_views": 44,
+        "new_configurations": 27,
+        "timing_anchors": 2,
+        "skipped": []
+      },
+      "extension_status": {
+        "oom_under_declared_cap": 6,
+        "ok": 21
+      },
+      "anchor_status": {
+        "ok": 2
+      },
+      "extension_results_sha256": "1d7dd73b9b606fd77573a4ede917f517835e580c0b9f49c55efeb0424466bf9a",
+      "metadata": {
+        "results_schema_version": 2,
+        "status": "completed",
+        "plan_sha256": "e5c4c24f67f4f81d179aaeb954a1b626d6b8aa587e50205071db997ff37a5253",
+        "upstream_commit": "a1dd6310c9447ca6d25cf4efbd5c46fb625d8a58",
+        "upstream_patch": {
+          "upstream_commit": "a1dd6310c9447ca6d25cf4efbd5c46fb625d8a58",
+          "aggregator_original_sha256": "5c9c2f0f79bc541fe0a6d7e208d4351b896f699054c0640b607581ee8bb8a90f",
+          "aggregator_actual_sha256": "05ae54a945864b6351fff36910c9eec11f1e8cb8293905292c34c1eb25d4142e",
+          "patch_id": "head_taps_v1"
+        },
+        "weight_revision": "860abec7937da0a4c03c41d3c269c366e82abdf9",
+        "weight_bytes": 5026367224,
+        "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "torch": "2.4.1+cu121",
+        "cuda": "12.1",
+        "allocator_cap_gib": 6.25,
+        "config": {
+          "schema_version": 1,
+          "protocol_version": 2,
+          "name": "view-count-and-budget-extension-v1",
+          "long_edges": [
+            224,
+            336,
+            518
+          ],
+          "view_counts": [
+            16,
+            24,
+            32
+          ],
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "query_count": 3,
+          "eval_long_edge": 518,
+          "time_budgets_seconds": [
+            0.5,
+            1.0,
+            2.0,
+            4.0,
+            8.0,
+            10.0
+          ],
+          "allocator_cap_gib": 6.25,
+          "strict_memory_cap": true,
+          "memory_implementation": "head_taps_v1",
+          "warmups": 1,
+          "repeats": 3,
+          "execution_order_seed": 20261130,
+          "fail_fast_invalid": true,
+          "precision": "fp32_weights_bf16_aggregator_fp32_heads",
+          "depth_alignment": "one_median_ratio_scale_for_all_queries",
+          "timing_anchors": [
+            {
+              "views": 4,
+              "long_edge": 336,
+              "seed": 0
+            },
+            {
+              "views": 8,
+              "long_edge": 518,
+              "seed": 0
+            }
+          ]
+        },
+        "source_hashes": {
+          "inference.py": "a6da6419ec3202ec2f9d7ad78fb1f52c7f9f63571fe7a9593df8854d42a66877",
+          "data.py": "edf24bd8ac470eeeeeaef4f539057574dee68111847ef5bc5fcfdc20658e4b3a",
+          "metrics.py": "9e42fc3e4eda2c5f167bcd2473cf4fd15ca2279444b70d122bdf9054c9a11810",
+          "planning.py": "6e4e5605a061668d0afa9930be406cb02b57a731d3377b429ea43c635288e9a5",
+          "upstream_patch.py": "a3bd413163c83e116fa16df64c680d9b312b6b696aa99876668f379cf057fe9a"
+        },
+        "source_sha256": "a6da6419ec3202ec2f9d7ad78fb1f52c7f9f63571fe7a9593df8854d42a66877",
+        "memory_implementation": "head_taps_v1",
+        "timing_scope": "inference_seconds: GPU-resident input through backbone+camera+depth/confidence heads to GPU outputs; transfer and CPU return separate; pipeline_seconds: preprocessing + median(input transfer + forward + CPU return); excludes model loading, metrics and export",
+        "sessions": [
+          {
+            "started_at_utc": "2026-12-01T05:17:12.419032+00:00",
+            "new_configurations": 29,
+            "model_load_seconds": 21.46440241299979,
+            "wall_seconds": 577.784622312,
+            "finished_at_utc": "2026-12-01T05:26:05.549233+00:00"
+          }
+        ],
+        "retained_head_taps": [
+          4,
+          11,
+          17,
+          23
+        ],
+        "attempted_configurations": 29
+      },
+      "fixed_query_valid_pixels": [
+        15406,
+        15333,
+        26845
+      ]
+    },
+    "electro": {
+      "original": {
+        "folder": "outputs/formal_v1/electro",
+        "plan_sha256": "73f2467d55d0898c4e2ccf3e6633a6607853a6d75544143239bb10a2e2a9727a",
+        "results_sha256": "89ef6e589ed2830fe5c3f3c64f1a48cd1c164160d193388377874b970b779e55",
+        "available_views": 45,
+        "new_configurations": 27,
+        "timing_anchors": 2,
+        "skipped": []
+      },
+      "extension_status": {
+        "ok": 21,
+        "oom_under_declared_cap": 6
+      },
+      "anchor_status": {
+        "ok": 2
+      },
+      "extension_results_sha256": "94e1a212627b96f858ec52be10de5f95e9d4e1d5edd9e45de87a39defa1633cc",
+      "metadata": {
+        "results_schema_version": 2,
+        "status": "completed",
+        "plan_sha256": "f1c2e96b76b5a932da611395066a198480fb7bf611815400315f8d5a9b3105ff",
+        "upstream_commit": "a1dd6310c9447ca6d25cf4efbd5c46fb625d8a58",
+        "upstream_patch": {
+          "upstream_commit": "a1dd6310c9447ca6d25cf4efbd5c46fb625d8a58",
+          "aggregator_original_sha256": "5c9c2f0f79bc541fe0a6d7e208d4351b896f699054c0640b607581ee8bb8a90f",
+          "aggregator_actual_sha256": "05ae54a945864b6351fff36910c9eec11f1e8cb8293905292c34c1eb25d4142e",
+          "patch_id": "head_taps_v1"
+        },
+        "weight_revision": "860abec7937da0a4c03c41d3c269c366e82abdf9",
+        "weight_bytes": 5026367224,
+        "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "torch": "2.4.1+cu121",
+        "cuda": "12.1",
+        "allocator_cap_gib": 6.25,
+        "config": {
+          "schema_version": 1,
+          "protocol_version": 2,
+          "name": "view-count-and-budget-extension-v1",
+          "long_edges": [
+            224,
+            336,
+            518
+          ],
+          "view_counts": [
+            16,
+            24,
+            32
+          ],
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "query_count": 3,
+          "eval_long_edge": 518,
+          "time_budgets_seconds": [
+            0.5,
+            1.0,
+            2.0,
+            4.0,
+            8.0,
+            10.0
+          ],
+          "allocator_cap_gib": 6.25,
+          "strict_memory_cap": true,
+          "memory_implementation": "head_taps_v1",
+          "warmups": 1,
+          "repeats": 3,
+          "execution_order_seed": 20261130,
+          "fail_fast_invalid": true,
+          "precision": "fp32_weights_bf16_aggregator_fp32_heads",
+          "depth_alignment": "one_median_ratio_scale_for_all_queries",
+          "timing_anchors": [
+            {
+              "views": 4,
+              "long_edge": 336,
+              "seed": 0
+            },
+            {
+              "views": 8,
+              "long_edge": 518,
+              "seed": 0
+            }
+          ]
+        },
+        "source_hashes": {
+          "inference.py": "a6da6419ec3202ec2f9d7ad78fb1f52c7f9f63571fe7a9593df8854d42a66877",
+          "data.py": "edf24bd8ac470eeeeeaef4f539057574dee68111847ef5bc5fcfdc20658e4b3a",
+          "metrics.py": "9e42fc3e4eda2c5f167bcd2473cf4fd15ca2279444b70d122bdf9054c9a11810",
+          "planning.py": "6e4e5605a061668d0afa9930be406cb02b57a731d3377b429ea43c635288e9a5",
+          "upstream_patch.py": "a3bd413163c83e116fa16df64c680d9b312b6b696aa99876668f379cf057fe9a"
+        },
+        "source_sha256": "a6da6419ec3202ec2f9d7ad78fb1f52c7f9f63571fe7a9593df8854d42a66877",
+        "memory_implementation": "head_taps_v1",
+        "timing_scope": "inference_seconds: GPU-resident input through backbone+camera+depth/confidence heads to GPU outputs; transfer and CPU return separate; pipeline_seconds: preprocessing + median(input transfer + forward + CPU return); excludes model loading, metrics and export",
+        "sessions": [
+          {
+            "started_at_utc": "2026-12-01T05:26:13.748407+00:00",
+            "new_configurations": 29,
+            "model_load_seconds": 21.54251186900001,
+            "wall_seconds": 586.4616875809998,
+            "finished_at_utc": "2026-12-01T05:35:15.506530+00:00"
+          }
+        ],
+        "retained_head_taps": [
+          4,
+          11,
+          17,
+          23
+        ],
+        "attempted_configurations": 29
+      },
+      "fixed_query_valid_pixels": [
+        58246,
+        42970,
+        16360
+      ]
+    }
+  },
+  "status": "complete",
+  "new_configurations": 153,
+  "new_status": {
+    "oom_under_declared_cap": 30,
+    "ok": 123
+  },
+  "timing_anchors": 16,
+  "started_at_utc": "2026-12-01T04:40:26.240863+00:00",
+  "finished_at_utc": "2026-12-01T05:35:15.506530+00:00",
+  "elapsed_minutes": 54.821094450000004,
+  "timing_anchor_review_required": false,
+  "scope": "post-hoc extension of previously examined scenes; not a new untouched test set",
+  "frozen_original_sources_unchanged": true
+}

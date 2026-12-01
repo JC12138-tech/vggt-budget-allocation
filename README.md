@@ -23,7 +23,7 @@ The latest work is on `experiment/eth3d-pilot` in [PR #1](https://github.com/JC1
 - **Reproducibility:** [frozen protocol](docs/FORMAL_PROTOCOL.md) · [execution provenance](results/formal_v1/execution_provenance.json) · [decision record](docs/DECISIONS_PENDING.md)
 - **This computer:** [status/start/resume instructions](docs/RUN_FORMAL_ZH.md). The run is complete; no rerun is needed to read results.
 - [Research setup, hypotheses, milestones and team tasks](docs/EXPERIMENT_SETUP.md)
-- [Future work: denser view-count grids, 100+ views and 8/10-second budgets](docs/FUTURE_WORK.md) — recorded, not started
+- **Completed extension (2026-12-01):** [16/24/32 views and 8/10-second results](docs/EXTENSION_RESULTS_ZH.md) · [plots and all 169 records](results/extension_v1/README.md) · [protocol](docs/EXTENSION_PROTOCOL.md). 153 new settings: 123 valid + 30 OOM; 16 repeated anchors match original predictions bitwise. [100+ views and other future work](docs/FUTURE_WORK.md) remain unstarted.
 - [Literature and measured feasibility](proposal/VIEW_RESOLUTION_FEASIBILITY.md)
 - [Dataset preparation and ETH3D depth alignment](docs/DATA.md)
 - [Measured development results](docs/PILOT_RESULTS.md) and [fixed-canvas detail control](docs/DETAIL_CONTROL.md)

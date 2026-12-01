@@ -1,0 +1,78 @@
+{
+  "original": {
+    "0.5": {
+      "requested_views": 4,
+      "long_edge": 336,
+      "development_abs_rel": 0.113222900155632,
+      "maximum_development_forward_seconds": 0.49082987799988587
+    },
+    "1.0": {
+      "requested_views": 4,
+      "long_edge": 336,
+      "development_abs_rel": 0.113222900155632,
+      "maximum_development_forward_seconds": 0.49082987799988587
+    },
+    "2.0": {
+      "requested_views": 4,
+      "long_edge": 518,
+      "development_abs_rel": 0.06039433771824543,
+      "maximum_development_forward_seconds": 1.214351446999899
+    },
+    "4.0": {
+      "requested_views": 8,
+      "long_edge": 518,
+      "development_abs_rel": 0.04646982182609711,
+      "maximum_development_forward_seconds": 2.584721274000003
+    },
+    "8.0": {
+      "requested_views": 12,
+      "long_edge": 518,
+      "development_abs_rel": 0.03616701914898691,
+      "maximum_development_forward_seconds": 5.246020233000081
+    },
+    "10.0": {
+      "requested_views": 12,
+      "long_edge": 518,
+      "development_abs_rel": 0.03616701914898691,
+      "maximum_development_forward_seconds": 5.246020233000081
+    }
+  },
+  "expanded": {
+    "0.5": {
+      "requested_views": 4,
+      "long_edge": 336,
+      "development_abs_rel": 0.113222900155632,
+      "maximum_development_forward_seconds": 0.49082987799988587
+    },
+    "1.0": {
+      "requested_views": 4,
+      "long_edge": 336,
+      "development_abs_rel": 0.113222900155632,
+      "maximum_development_forward_seconds": 0.49082987799988587
+    },
+    "2.0": {
+      "requested_views": 4,
+      "long_edge": 518,
+      "development_abs_rel": 0.06039433771824543,
+      "maximum_development_forward_seconds": 1.214351446999899
+    },
+    "4.0": {
+      "requested_views": 8,
+      "long_edge": 518,
+      "development_abs_rel": 0.04646982182609711,
+      "maximum_development_forward_seconds": 2.584721274000003
+    },
+    "8.0": {
+      "requested_views": 12,
+      "long_edge": 518,
+      "development_abs_rel": 0.03616701914898691,
+      "maximum_development_forward_seconds": 5.246020233000081
+    },
+    "10.0": {
+      "requested_views": 12,
+      "long_edge": 518,
+      "development_abs_rel": 0.03616701914898691,
+      "maximum_development_forward_seconds": 5.246020233000081
+    }
+  }
+}

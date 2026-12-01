@@ -1,5 +1,9 @@
 # Curated measurements
 
+## Completed view-count and budget extension
+
+[extension_v1/README.md](extension_v1/README.md): 16/24/32 views and 8/10-second budgets, completed 2026-12-01. Contains 153 new settings (123 valid, 30 OOM), 16 bitwise-identical repeated anchors, original-versus-expanded comparisons, count curves and timing sensitivity. This reuses the existing scenes as a post-hoc extension; original formal results below remain unchanged. [Chinese interpretation](../docs/EXTENSION_RESULTS_ZH.md).
+
 ## Current formal results
 
 **Start here: [formal_v1/README.md](formal_v1/README.md).** The six-scene evaluation completed 206 configurations (200 valid, 6 OOM) in 38.87 minutes. It includes all per-setting numerical results, budget and scene tables, paired controls, figures, timing-boundary diagnostics and execution provenance.
