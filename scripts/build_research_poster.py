@@ -138,7 +138,7 @@ class Poster:
     def save(self,path):
         self.c.showPage();self.c.save()
         self.svg.append('</svg>')
-        Path(path).write_text('\n'.join(self.svg),encoding='utf-8')
+        Path(path).write_text('\n'.join(self.svg),encoding='utf-8',newline='\n')
 
 
 def csv_rows(name):
@@ -277,10 +277,10 @@ def main():
     for path in [pdf,svg]:shutil.copy2(path,DEST/path.name)
     provenance.update({'poster_size_inches':[48,36],'language':'English','text_boxes':len(p.texts),
                        'minimum_body_font_points':25,'bibliography_font_points':21,
-                       'inputs_sha256':{name:sha(ROOT/name) for name in ['results/mechanism_v1/condition_summary.csv','results/mechanism_v1/scene_means.csv','results/mechanism_v1/contrast_summary.csv']},
+                       'inputs_sha256_normalized_utf8':{name:hashlib.sha256((ROOT/name).read_text(encoding='utf-8').encode()).hexdigest() for name in ['results/mechanism_v1/condition_summary.csv','results/mechanism_v1/scene_means.csv','results/mechanism_v1/contrast_summary.csv']},
                        'outputs_sha256':{path.name:sha(path) for path in [pdf,svg]},
                        'future_work_in_poster':False})
-    (DEST/'provenance.json').write_text(json.dumps(provenance,indent=2)+'\n',encoding='utf-8')
+    (DEST/'provenance.json').write_text(json.dumps(provenance,indent=2)+'\n',encoding='utf-8',newline='\n')
     (ROOT/'tmp/pdfs').mkdir(parents=True,exist_ok=True)
     (ROOT/'tmp/pdfs/poster_text_boxes.json').write_text(json.dumps(p.texts,indent=2)+'\n',encoding='utf-8')
     print(json.dumps({'pdf':str(pdf),'svg':str(svg),'text_boxes':len(p.texts),'points':provenance['points']},ensure_ascii=False))
