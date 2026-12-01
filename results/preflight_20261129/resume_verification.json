@@ -1,0 +1,10 @@
+{
+  "scene": "pipes",
+  "settings": 3,
+  "first_session_settings": 1,
+  "second_session_settings": 2,
+  "completed_rows_preserved": true,
+  "already_complete_does_not_reload": true,
+  "duplicate_process_rejected": true,
+  "changed_plan_rejected": true
+}

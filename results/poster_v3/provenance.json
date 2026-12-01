@@ -1,0 +1,67 @@
+{
+  "size_inches": [
+    36,
+    27
+  ],
+  "retired_mechanism_excluded": true,
+  "hardware_excluded": true,
+  "sources": {
+    "results/chamfer_v1/policy_summary.csv": "293c5db25e867e739ec9b3d816c950418e69fab24902e6ef244ed6b0b93e6321",
+    "results/view_information_v1/summary.csv": "81b2f587827ff2af6f3da87fc81d3518601e01f9bf739b4b7029ca4b9ace5cf7",
+    "results/view_information_v1/contrasts.csv": "3d20959d37280f8a4af229b7260d1cec170763d795786d8529910b6404fba017"
+  },
+  "pdf_sha256": "dbd60ccd0bba798d4a111f22829c6b229ff0cd8ba91d89877941eb96b115c13c",
+  "svg_sha256": "453bb5d4ab532a5eed48d2ba80cfa7ab582a9f6e6d08efc1b3e835952437e90a",
+  "budget_gains": [
+    [
+      0.5,
+      25.080048113848974
+    ],
+    [
+      1,
+      29.052928960708925
+    ],
+    [
+      2,
+      38.56510954353932
+    ],
+    [
+      4,
+      54.270331985537425
+    ],
+    [
+      8,
+      69.30637226827423
+    ],
+    [
+      10,
+      63.359242763935384
+    ]
+  ],
+  "new_diagnostic_contrasts": {
+    "real_robust": {
+      "kind": "real_robust",
+      "from_views": "4",
+      "to_views": "16",
+      "scenes": "6",
+      "from_mse": "0.0017011896305008042",
+      "to_mse": "0.003172301322704704",
+      "mse_change_percent": "86.47546786249967",
+      "improved_scenes": "0",
+      "psnr_delta": "-2.1900380740723566",
+      "leave_one_scene_out_all_same_direction": "True"
+    },
+    "matched_forward_control": {
+      "kind": "matched_forward_control",
+      "from_views": "4",
+      "to_views": "16",
+      "scenes": "6",
+      "from_mse": "0.0010756573146157389",
+      "to_mse": "0.0008387316025586099",
+      "mse_change_percent": "-22.02613312231013",
+      "improved_scenes": "6",
+      "psnr_delta": "0.8222562916259045",
+      "leave_one_scene_out_all_same_direction": "True"
+    }
+  }
+}

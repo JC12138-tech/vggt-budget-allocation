@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "protocol_version": 2,
+  "name": "view-count-and-budget-extension-v1",
+  "long_edges": [224, 336, 518],
+  "view_counts": [16, 24, 32],
+  "seeds": [0, 1, 2],
+  "query_count": 3,
+  "eval_long_edge": 518,
+  "time_budgets_seconds": [0.5, 1.0, 2.0, 4.0, 8.0, 10.0],
+  "allocator_cap_gib": 6.25,
+  "strict_memory_cap": true,
+  "memory_implementation": "head_taps_v1",
+  "warmups": 1,
+  "repeats": 3,
+  "execution_order_seed": 20261130,
+  "fail_fast_invalid": true,
+  "precision": "fp32_weights_bf16_aggregator_fp32_heads",
+  "depth_alignment": "one_median_ratio_scale_for_all_queries",
+  "timing_anchors": [
+    {"views": 4, "long_edge": 336, "seed": 0},
+    {"views": 8, "long_edge": 518, "seed": 0}
+  ]
+}

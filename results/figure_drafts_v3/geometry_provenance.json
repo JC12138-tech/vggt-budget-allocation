@@ -1,0 +1,240 @@
+{
+  "LL": {
+    "scene": "office",
+    "seed": 0,
+    "prediction_sha256": "82fb29d4fc4865066e8d07cf83ec9fe29e4937812f600f2f07b8767ffa6ac958",
+    "id": "82ce414021a1",
+    "views": 4,
+    "long_edge": 336,
+    "overall": 0.2323643394873826,
+    "alignment": {
+      "scale": 2.606426942070538,
+      "rotation": [
+        [
+          -0.9385124855898574,
+          -0.01570489214967863,
+          0.3448879104209295
+        ],
+        [
+          -0.3448798394768682,
+          0.08859885825064084,
+          -0.9344560656548243
+        ],
+        [
+          -0.0158811433580216,
+          -0.9959435720357102,
+          -0.0885674353608153
+        ]
+      ],
+      "translation": [
+        -1.5386874524517307,
+        -0.12681084976038348,
+        0.09399350046601496
+      ],
+      "singular_values": [
+        1.0591163630706497,
+        0.42294551703994376,
+        0.20111050804484296
+      ],
+      "det_rotation": 1.0000000000000009
+    },
+    "points": 98856,
+    "color_source": "same native RGB for all conditions"
+  },
+  "HH": {
+    "scene": "office",
+    "seed": 0,
+    "prediction_sha256": "23cc4b94d69644189fdfeb1a4f1346e1e4dfa885ee5769e109befb96d5c72f57",
+    "id": "e1ec50c56b7e",
+    "views": 4,
+    "long_edge": 504,
+    "overall": 0.5675645774422233,
+    "alignment": {
+      "scale": 2.158766288581581,
+      "rotation": [
+        [
+          -0.7685818832117707,
+          0.24647553095368108,
+          0.5903657353198513
+        ],
+        [
+          -0.6370653966669926,
+          -0.21039341211735238,
+          -0.7415404860876748
+        ],
+        [
+          -0.05856252358099728,
+          -0.9460361646251795,
+          0.3187255967962189
+        ]
+      ],
+      "translation": [
+        -2.187764762399806,
+        -0.36912978748754977,
+        -0.3902185751299525
+      ],
+      "singular_values": [
+        0.7124651757570176,
+        0.10160656847496918,
+        0.02694869725204258
+      ],
+      "det_rotation": 0.9999999999999998
+    },
+    "points": 98856,
+    "color_source": "same native RGB for all conditions"
+  },
+  "native_HH": {
+    "scene": "office",
+    "seed": 0,
+    "prediction_sha256": "9a74dfd5565f3526f4f526e44842e7509026cc8f6426418d6132a8edeb794970",
+    "id": "9c3f258895e2",
+    "views": 4,
+    "long_edge": 504,
+    "overall": 0.08047874730295201,
+    "alignment": {
+      "scale": 2.645206090960562,
+      "rotation": [
+        [
+          -0.93657193726259,
+          -0.03020509478256872,
+          0.34917138854919805
+        ],
+        [
+          -0.35047147840559933,
+          0.0760025914319003,
+          -0.9334845199144057
+        ],
+        [
+          0.0016580580184608618,
+          -0.9966500179826477,
+          -0.08176791851817916
+        ]
+      ],
+      "translation": [
+        -1.479505807275837,
+        -0.11642732537221534,
+        -0.015483616363010433
+      ],
+      "singular_values": [
+        1.1177425236337315,
+        0.35403142687051237,
+        0.23020567747203663
+      ],
+      "det_rotation": 0.9999999999999998
+    },
+    "points": 98856,
+    "color_source": "same native RGB for all conditions"
+  },
+  "more_views": {
+    "scene": "office",
+    "seed": 0,
+    "prediction_sha256": "ddb7e2fcf9ff918ea42b182cfd09f266470192e876149c5f22dbb1f435bbaa08",
+    "id": "c19b6a42540a",
+    "views": 26,
+    "long_edge": 336,
+    "overall": 0.1601147629924899,
+    "alignment": {
+      "scale": 2.7344408445958397,
+      "rotation": [
+        [
+          -0.8980291251249425,
+          0.08003995959022725,
+          0.43259368383752983
+        ],
+        [
+          -0.4341343010113161,
+          -0.0020620073905357472,
+          -0.9008458007955287
+        ],
+        [
+          -0.0712116501195279,
+          -0.9967895229156032,
+          0.036599834602601244
+        ]
+      ],
+      "translation": [
+        -1.8466972255633345,
+        -0.059021144249826296,
+        -0.18147820263128311
+      ],
+      "singular_values": [
+        0.9578638420553299,
+        0.4386810772976319,
+        0.2102724820547109
+      ],
+      "det_rotation": 0.9999999999999997
+    },
+    "points": 98856,
+    "color_source": "same native RGB for all conditions"
+  },
+  "more_pixels": {
+    "scene": "office",
+    "seed": 0,
+    "prediction_sha256": "70b732957909ef12715ad80e83f5521873f6778a049479407ae4e6f1d81f9fb1",
+    "id": "8f000f9d8a96",
+    "views": 8,
+    "long_edge": 518,
+    "overall": 0.058277357478543346,
+    "alignment": {
+      "scale": 2.696476831071182,
+      "rotation": [
+        [
+          -0.9357882415222458,
+          -0.008305805916006215,
+          0.3524647225138824
+        ],
+        [
+          -0.35245788826145624,
+          0.04639945345400054,
+          -0.9346766968965495
+        ],
+        [
+          -0.008590927247823787,
+          -0.9988884343645466,
+          -0.046347509768777606
+        ]
+      ],
+      "translation": [
+        -1.5346010196380118,
+        -0.03243785340335248,
+        -0.10681609460843289
+      ],
+      "singular_values": [
+        1.081298793480727,
+        0.35343792752156084,
+        0.23984766615257938
+      ],
+      "det_rotation": 0.9999999999999992
+    },
+    "points": 98856,
+    "color_source": "same native RGB for all conditions"
+  },
+  "display": {
+    "bounds": [
+      -6.74900333436552,
+      -12.05741263309489,
+      27.05804620753217,
+      26.971958765184315
+    ],
+    "yaw": 12,
+    "pitch": -5,
+    "camera": "first GT camera",
+    "depth_scale": 2.33925724029541,
+    "mask": "three fixed common queries, all valid GT pixels",
+    "colors": "same native RGB",
+    "error_map": "first query predicted-to-GT nearest-neighbor distance, fixed [0, 0.5] GT-unit scale; not the full bidirectional metric",
+    "example_selection": "office seed 0, continuing the previously used illustration; not a representative average",
+    "dense": {
+      "bounds": [
+        0.20367607762197382,
+        -0.13813425828076734,
+        1.9376379248515516,
+        1.1286002732856377
+      ],
+      "points": 178710,
+      "grid": "same first complete 518-long-edge query; metrics still use all three queries",
+      "framing": "common 1st-99th percentile projected bounds over all five conditions; display-only clipping, no metric filtering",
+      "scope": "dense qualitative predictions include points without GT; exact evaluation uses frozen GT-valid masks"
+    }
+  }
+}

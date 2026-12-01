@@ -34,6 +34,7 @@ def main():
     run.add_argument("--limit", type=int)
     run.add_argument("--weights", type=Path)
     run.add_argument("--upstream", type=Path)
+    run.add_argument("--resume", action="store_true", help="Continue the identical plan without repeating completed settings")
     summary = commands.add_parser("summarize", help="Export transparent result rows to CSV")
     summary.add_argument("results", type=Path)
     summary.add_argument("--output", type=Path, required=True)
@@ -75,7 +76,7 @@ def main():
         if args.limit is not None and args.limit < 1:
             parser.error("--limit must be positive")
         from .inference import run_plan
-        run_plan(read_json(args.plan), args.output, args.limit, args.weights, args.upstream)
+        run_plan(read_json(args.plan), args.output, args.limit, args.weights, args.upstream, args.resume)
     elif args.command == "summarize":
         rows = [json.loads(line) for line in args.results.read_text().splitlines() if line.strip()]
         fields = ["scene", "id", "views", "long_edge", "seed", "status", "pipeline_seconds", "inference_seconds",

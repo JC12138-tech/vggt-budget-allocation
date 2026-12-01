@@ -1,0 +1,27 @@
+{
+  "old_frozen_sources_unchanged": [
+    "configs/mechanism_v1.json",
+    "scripts/run_mechanism.py",
+    "scripts/mechanism_hooks.py",
+    "docs/MECHANISM_PROTOCOL.md",
+    "configs/chamfer_v1.json",
+    "scripts/chamfer_geometry.py",
+    "scripts/evaluate_chamfer.py"
+  ],
+  "new_freeze_verified": true,
+  "unique_records": 3078,
+  "all_solvers_converged": true,
+  "no_new_vggt_inference": true,
+  "positive_and_negative_controls_passed": true,
+  "poster": {
+    "pages": 1,
+    "size_inches": [
+      36,
+      27
+    ],
+    "old_mechanism_absent": true,
+    "hardware_absent": true,
+    "text_box_collisions": 0,
+    "pdf_sha256": "dbd60ccd0bba798d4a111f22829c6b229ff0cd8ba91d89877941eb96b115c13c"
+  }
+}

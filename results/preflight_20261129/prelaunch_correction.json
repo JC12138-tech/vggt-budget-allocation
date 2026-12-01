@@ -1,0 +1,5 @@
+{
+  "reason": "Before any held-out inference, detected coincident random subsets in office/relief. Added explicit seed-slot aliases in analysis; physical plans remain unchanged (206 distinct settings).",
+  "superseded_receipt_sha256": "24232928dc81492204be80ceeb5bcaf67ba4c8c3c7af02c72be2c807cd52ea2f",
+  "formal_result_files_at_correction": 0
+}

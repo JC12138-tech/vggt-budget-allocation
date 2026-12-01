@@ -6,6 +6,7 @@ import numpy as np
 from PIL import Image
 
 from vggt_budget.data import depth_on_common_grid, import_eth3d, letterbox
+from vggt_budget.eth3d import nearest_depth, original_coordinates
 from vggt_budget.metrics import depth_errors, pose_errors, quaternion_rotation
 from vggt_budget.planning import make_plan, validate_manifest
 
@@ -37,6 +38,18 @@ class PlanningTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             validate_manifest(self.manifest, check_files=False)
 
+    def test_detail_control_has_distinct_ids_and_identical_subsets(self):
+        self.config["long_edges"] = [518]
+        native = make_plan(self.manifest, self.config, check_files=False)
+        self.config["detail_long_edge"] = 224
+        control = make_plan(self.manifest, self.config, check_files=False)
+        for a, b in zip(native["configurations"], control["configurations"]):
+            self.assertNotEqual(a["id"], b["id"])
+            self.assertEqual(a["view_ids"], b["view_ids"])
+        self.config["detail_long_edge"] = 518
+        with self.assertRaises(ValueError):
+            make_plan(self.manifest, self.config, check_files=False)
+
     def test_missing_depth_alignment_rejected(self):
         with tempfile.TemporaryDirectory() as directory:
             image = Path(directory)/"image.png"
@@ -49,6 +62,38 @@ class PlanningTests(unittest.TestCase):
 
 
 class GeometryTests(unittest.TestCase):
+    def test_detail_control_keeps_geometry_but_removes_fine_detail(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory)/"detail.png"
+            checker = ((np.indices((260, 518)).sum(axis=0) % 2)*255).astype(np.uint8)
+            Image.fromarray(checker).convert("RGB").save(path)
+            original, transform = letterbox(path, 518)
+            degraded, control = letterbox(path, 518, detail_long_edge=224)
+            self.assertEqual(transform, {k: v for k, v in control.items() if k != "detail_long_edge"})
+            y = transform["top"]
+            self.assertGreater(original[:, y+8:y+252, 8:-8].std(), 0.4)
+            self.assertLess(degraded[:, y+8:y+252, 8:-8].std(), 0.02)
+            np.testing.assert_array_equal(original[:, :y], degraded[:, :y])
+
+    def test_depth_remap_preserves_holes_and_rejects_outside(self):
+        depth = np.array([[2, np.inf], [4, 5]], dtype=np.float32)
+        points = np.array([[0, 0], [1, 0], [-1, 0], [2, 0], [np.nan, 1], [0.49, 1]])
+        actual = nearest_depth(depth, points)
+        np.testing.assert_array_equal(actual, [2, np.inf, np.inf, np.inf, np.inf, 4])
+
+    def test_camera_mapping_respects_half_pixel_centers(self):
+        class Camera:
+            def __init__(self, focal, center):
+                self.focal, self.center = focal, np.array(center)
+            def cam_from_img(self, xy):
+                return (xy-self.center)/self.focal
+            def img_from_cam(self, rays):
+                return rays[:, :2]/rays[:, 2:]*self.focal+self.center
+        # Source focal length is twice target: array coordinate x maps to 2x+0.5.
+        target, source = Camera(10, [0, 0]), Camera(20, [0, 0])
+        actual = original_coordinates(target, source, np.array([0, 2]), np.array([0, 3]))
+        np.testing.assert_allclose(actual, [[0.5, 0.5], [4.5, 6.5]])
+
     def test_pose_metrics_invariant_to_world_gauge_and_positive_scale(self):
         truth = np.repeat(np.eye(4)[None, :3], 3, axis=0)
         truth[1, 0, 3] = -1

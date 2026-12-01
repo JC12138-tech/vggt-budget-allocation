@@ -1,0 +1,5378 @@
+[
+  {
+    "scene": "office",
+    "id": "8f000f9d8a96",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "d2bb3fe38ecc",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "50042081de59",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "0ad20fb1ef4f",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "7426fa65268a",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "721109061e65",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "69719d0d73f2",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "796e221dd5d0",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "a272961db39f",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "3fb707f4ccd4",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "933536ca9704",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "be21bdcfac07",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "7d419e64df58",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "4e637d01fa69",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "772e819a0cf7",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "e35b46c91a83",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "912ccd327871",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "ef1261d13712",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "939fbe66c219",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "b1adcd1a0654",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "f213adb9a557",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "ba2694d0470d",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "95cada82fff4",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "d1b3d12bfe26",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "c19b6a42540a",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "4d587bfc881c",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "0159fb76aeca",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "5d3a2df47de5",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "64e7e1336efd",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "da4d8b614fc6",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "8278a6cd5ec8",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "2ce90c5cb2dc",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "99ec83d943e3",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "4dcac542e999",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "1d9f2738b2e0",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "b46d3ae994d2",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "6266b6469edb",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "3d5dad3e7667",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "288ae8233256",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "0630712a8478",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "a8433b1a843e",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "89702d61567e",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "baf8f3127d3b",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "8296f55c456c",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "012a227fcd38",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "e87b204ec64c",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "636eb2fb56ae",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "77ad49b9d5a8",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "cdb75036c466",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "7da7f17b46e4",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "ff3eb6cd69ab",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "3a4bb398c6f1",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "7b26fd7e221e",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "dac920c7f93f",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "01673ab82dbf",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "fc4e90e8c1ca",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "fd486524668f",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "b874a80d3c83",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "5513f139b268",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "d41d98351bc3",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "db3cc7194a78",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "43dcd867705a",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "3b338371ffa6",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "0c70f3bd426c",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "ee9ae502a870",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "3f5710848ba9",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "45729d70ceb3",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "17d60e6cee8b",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "a85534cb7d58",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "5e90c2add2c5",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "0403efcc8fc8",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "bc51457a64e5",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "3b58cc2a7101",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "3377d43f6c94",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "97d8575dc0b3",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "29214d1296a3",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "00301882b5ea",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "0bee9c59a591",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "0604470bf6fd",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "f05ba0afe5a4",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "e0bc79fc210c",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "aded0f8c7436",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "dd6f193e96ed",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "046b3530ae5a",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "3b5a9ffc7d39",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "96d2187ff0ec",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "e3bcbfd055b8",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "bb6b6e33bd4c",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "dedbb0852a2a",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "d90a0e502e50",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "780a3f3783df",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "e93c2f648211",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "e6cc6b2be8ca",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "6579e1c0f8d2",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "b7584feb59d1",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "ca974922d82b",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "9aceabef3824",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "4a20f63eb111",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "151d05a01fb1",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "5650d23df26a",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "9649f748d845",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "bb9ca21958d5",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "859c13932be5",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "222ea19f4eb9",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "b6a4c91139af",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "78579b7b6bfd",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "799313aa0fa0",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "a465e62a8f6d",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "aa194ce49eca",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "2abbc9271762",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "3344617f0d00",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "1faf97d87916",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "d67e7e361c4e",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "c8fc9f20fd01",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "6cc797f50342",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "d205c253f5d6",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "136efb01d20e",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "1e5d6296d7fa",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "a89c3094114b",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "1913ced4871b",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "08489ab854bc",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "80e8417e89a8",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "0ee7af396b49",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "2957599da9df",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "9f97b4569bff",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "39eed72b6faa",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "03560777a338",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "063254bd9132",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "ee56999ace4f",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "732694002541",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "501968d154ba",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "b4757dffea18",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "6f4545ae605d",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "aa826b211319",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "b1c4e1852487",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "4a9a268b84da",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "1b114b4f00fd",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "37981813ca01",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "36ef386268fd",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "0bee96252c3a",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "5e048c9ee249",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "7e7c6545252c",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "f6906427c6a8",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "0b9a0725d843",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "18b7150b0aed",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "ed96b76fb4ad",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "9eb5bf7d4c44",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "b2e360de52e2",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "1829c113e802",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "904e0acb0e3e",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "36afd6ab6873",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "bd4b052c92b1",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "b43b83f5ad05",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "7df1e5639c3f",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "705f99ca4898",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "0801df94c798",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "b8eaf52b334d",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "bdd139277751",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "83f2f98f5d21",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "441f6230b348",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "184dce719c43",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "8a02d9c06f18",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "8d1220314473",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "3c97e1f91112",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "100d975da772",
+    "budget_seconds": 0.5,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "7a82d393a31e",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "4ed1dff7c40c",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "9ddf0d04f95b",
+    "budget_seconds": 0.5,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "8f000f9d8a96",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "d2bb3fe38ecc",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "50042081de59",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "0ad20fb1ef4f",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "7426fa65268a",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "721109061e65",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "69719d0d73f2",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "796e221dd5d0",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "a272961db39f",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "3fb707f4ccd4",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "933536ca9704",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "be21bdcfac07",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "7d419e64df58",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "4e637d01fa69",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "772e819a0cf7",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "e35b46c91a83",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "912ccd327871",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "ef1261d13712",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "939fbe66c219",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "b1adcd1a0654",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "f213adb9a557",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "ba2694d0470d",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "95cada82fff4",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "d1b3d12bfe26",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "c19b6a42540a",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "4d587bfc881c",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "0159fb76aeca",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "5d3a2df47de5",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "64e7e1336efd",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "da4d8b614fc6",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "8278a6cd5ec8",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "2ce90c5cb2dc",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "99ec83d943e3",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "4dcac542e999",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "1d9f2738b2e0",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "b46d3ae994d2",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "6266b6469edb",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "3d5dad3e7667",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "288ae8233256",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "0630712a8478",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "a8433b1a843e",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "89702d61567e",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "baf8f3127d3b",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "8296f55c456c",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "012a227fcd38",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "e87b204ec64c",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "636eb2fb56ae",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "77ad49b9d5a8",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "cdb75036c466",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "7da7f17b46e4",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "ff3eb6cd69ab",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "3a4bb398c6f1",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "7b26fd7e221e",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "dac920c7f93f",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "01673ab82dbf",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "fc4e90e8c1ca",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "fd486524668f",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "b874a80d3c83",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "5513f139b268",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "d41d98351bc3",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "db3cc7194a78",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "43dcd867705a",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "3b338371ffa6",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "0c70f3bd426c",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "ee9ae502a870",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "3f5710848ba9",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "45729d70ceb3",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "17d60e6cee8b",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "a85534cb7d58",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "5e90c2add2c5",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "0403efcc8fc8",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "bc51457a64e5",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "3b58cc2a7101",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "3377d43f6c94",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "97d8575dc0b3",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "29214d1296a3",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "00301882b5ea",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "0bee9c59a591",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "0604470bf6fd",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "f05ba0afe5a4",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "e0bc79fc210c",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "aded0f8c7436",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "dd6f193e96ed",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "046b3530ae5a",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "3b5a9ffc7d39",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "96d2187ff0ec",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "e3bcbfd055b8",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "bb6b6e33bd4c",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "dedbb0852a2a",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "d90a0e502e50",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "780a3f3783df",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "e93c2f648211",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "e6cc6b2be8ca",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "6579e1c0f8d2",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "b7584feb59d1",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "ca974922d82b",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "9aceabef3824",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "4a20f63eb111",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "151d05a01fb1",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "5650d23df26a",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "9649f748d845",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "bb9ca21958d5",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "859c13932be5",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "222ea19f4eb9",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "b6a4c91139af",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "78579b7b6bfd",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "799313aa0fa0",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "a465e62a8f6d",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "aa194ce49eca",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "2abbc9271762",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "3344617f0d00",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "1faf97d87916",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "d67e7e361c4e",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "c8fc9f20fd01",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "6cc797f50342",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "d205c253f5d6",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "136efb01d20e",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "1e5d6296d7fa",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "a89c3094114b",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "1913ced4871b",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "08489ab854bc",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "80e8417e89a8",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "0ee7af396b49",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "2957599da9df",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "9f97b4569bff",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "39eed72b6faa",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "03560777a338",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "063254bd9132",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "ee56999ace4f",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "732694002541",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "501968d154ba",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "b4757dffea18",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "6f4545ae605d",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "aa826b211319",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "b1c4e1852487",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "4a9a268b84da",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "1b114b4f00fd",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "37981813ca01",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "36ef386268fd",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "0bee96252c3a",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "5e048c9ee249",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "7e7c6545252c",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "f6906427c6a8",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "0b9a0725d843",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "18b7150b0aed",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "ed96b76fb4ad",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "9eb5bf7d4c44",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "b2e360de52e2",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "1829c113e802",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "904e0acb0e3e",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "36afd6ab6873",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "bd4b052c92b1",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "b43b83f5ad05",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "7df1e5639c3f",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "705f99ca4898",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "0801df94c798",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "b8eaf52b334d",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "bdd139277751",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "83f2f98f5d21",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "441f6230b348",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "184dce719c43",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "8a02d9c06f18",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "8d1220314473",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "3c97e1f91112",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "100d975da772",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "7a82d393a31e",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "4ed1dff7c40c",
+    "budget_seconds": 1.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "9ddf0d04f95b",
+    "budget_seconds": 1.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "8f000f9d8a96",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "d2bb3fe38ecc",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "50042081de59",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "0ad20fb1ef4f",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "7426fa65268a",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "721109061e65",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "69719d0d73f2",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "796e221dd5d0",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "a272961db39f",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "3fb707f4ccd4",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "933536ca9704",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "be21bdcfac07",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "7d419e64df58",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "4e637d01fa69",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "772e819a0cf7",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "e35b46c91a83",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "912ccd327871",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "ef1261d13712",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "939fbe66c219",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "b1adcd1a0654",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "f213adb9a557",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "ba2694d0470d",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "95cada82fff4",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "d1b3d12bfe26",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "c19b6a42540a",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "4d587bfc881c",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "0159fb76aeca",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "5d3a2df47de5",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "64e7e1336efd",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "da4d8b614fc6",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "8278a6cd5ec8",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "2ce90c5cb2dc",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "99ec83d943e3",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "4dcac542e999",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "1d9f2738b2e0",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "b46d3ae994d2",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "6266b6469edb",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "3d5dad3e7667",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "288ae8233256",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "0630712a8478",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "a8433b1a843e",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "89702d61567e",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "baf8f3127d3b",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "8296f55c456c",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "012a227fcd38",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "e87b204ec64c",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "636eb2fb56ae",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "77ad49b9d5a8",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "cdb75036c466",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "7da7f17b46e4",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "ff3eb6cd69ab",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "3a4bb398c6f1",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "7b26fd7e221e",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "dac920c7f93f",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "01673ab82dbf",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "fc4e90e8c1ca",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "fd486524668f",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "b874a80d3c83",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "5513f139b268",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "d41d98351bc3",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "db3cc7194a78",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "43dcd867705a",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "3b338371ffa6",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "0c70f3bd426c",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "ee9ae502a870",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "3f5710848ba9",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "45729d70ceb3",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "17d60e6cee8b",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "a85534cb7d58",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "5e90c2add2c5",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "0403efcc8fc8",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "bc51457a64e5",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "3b58cc2a7101",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "3377d43f6c94",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "97d8575dc0b3",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "29214d1296a3",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "00301882b5ea",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "0bee9c59a591",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "0604470bf6fd",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "f05ba0afe5a4",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "e0bc79fc210c",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "aded0f8c7436",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "dd6f193e96ed",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "046b3530ae5a",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "3b5a9ffc7d39",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "96d2187ff0ec",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "e3bcbfd055b8",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "bb6b6e33bd4c",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "dedbb0852a2a",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "d90a0e502e50",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "780a3f3783df",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "e93c2f648211",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "e6cc6b2be8ca",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "6579e1c0f8d2",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "b7584feb59d1",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "ca974922d82b",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "9aceabef3824",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "4a20f63eb111",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "151d05a01fb1",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "5650d23df26a",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "9649f748d845",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "bb9ca21958d5",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "859c13932be5",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "222ea19f4eb9",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "b6a4c91139af",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "78579b7b6bfd",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "799313aa0fa0",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "a465e62a8f6d",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "aa194ce49eca",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "2abbc9271762",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "3344617f0d00",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "1faf97d87916",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "d67e7e361c4e",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "c8fc9f20fd01",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "6cc797f50342",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "d205c253f5d6",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "136efb01d20e",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "1e5d6296d7fa",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "a89c3094114b",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "1913ced4871b",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "08489ab854bc",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "80e8417e89a8",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "0ee7af396b49",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "2957599da9df",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "9f97b4569bff",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "39eed72b6faa",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "03560777a338",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "063254bd9132",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "ee56999ace4f",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "732694002541",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "501968d154ba",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "b4757dffea18",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "6f4545ae605d",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "aa826b211319",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "b1c4e1852487",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "4a9a268b84da",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "1b114b4f00fd",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "37981813ca01",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "36ef386268fd",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "0bee96252c3a",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "5e048c9ee249",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "7e7c6545252c",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "f6906427c6a8",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "0b9a0725d843",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "18b7150b0aed",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "ed96b76fb4ad",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "9eb5bf7d4c44",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "b2e360de52e2",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "1829c113e802",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "904e0acb0e3e",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "36afd6ab6873",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "bd4b052c92b1",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "b43b83f5ad05",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "7df1e5639c3f",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "705f99ca4898",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "0801df94c798",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "b8eaf52b334d",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "bdd139277751",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "83f2f98f5d21",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "441f6230b348",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "184dce719c43",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "8a02d9c06f18",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "8d1220314473",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "3c97e1f91112",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "100d975da772",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "7a82d393a31e",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "4ed1dff7c40c",
+    "budget_seconds": 2.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "9ddf0d04f95b",
+    "budget_seconds": 2.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "8f000f9d8a96",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "d2bb3fe38ecc",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "50042081de59",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "0ad20fb1ef4f",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "7426fa65268a",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "721109061e65",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "69719d0d73f2",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "796e221dd5d0",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "a272961db39f",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "3fb707f4ccd4",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "933536ca9704",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "be21bdcfac07",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "7d419e64df58",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "4e637d01fa69",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "772e819a0cf7",
+    "budget_seconds": 4.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "e35b46c91a83",
+    "budget_seconds": 4.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": true
+  },
+  {
+    "scene": "office",
+    "id": "912ccd327871",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "ef1261d13712",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "939fbe66c219",
+    "budget_seconds": 4.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": true
+  },
+  {
+    "scene": "office",
+    "id": "b1adcd1a0654",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "f213adb9a557",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "ba2694d0470d",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "95cada82fff4",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "d1b3d12bfe26",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "c19b6a42540a",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "office",
+    "id": "4d587bfc881c",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "0159fb76aeca",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": true
+  },
+  {
+    "scene": "terrace",
+    "id": "5d3a2df47de5",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "64e7e1336efd",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "da4d8b614fc6",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "8278a6cd5ec8",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "2ce90c5cb2dc",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "99ec83d943e3",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "4dcac542e999",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "1d9f2738b2e0",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "b46d3ae994d2",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "6266b6469edb",
+    "budget_seconds": 4.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "3d5dad3e7667",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "288ae8233256",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "0630712a8478",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "a8433b1a843e",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "89702d61567e",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "baf8f3127d3b",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "8296f55c456c",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "012a227fcd38",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "e87b204ec64c",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "636eb2fb56ae",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "77ad49b9d5a8",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "cdb75036c466",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "7da7f17b46e4",
+    "budget_seconds": 4.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "ff3eb6cd69ab",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "3a4bb398c6f1",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "7b26fd7e221e",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "dac920c7f93f",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "terrace",
+    "id": "01673ab82dbf",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "fc4e90e8c1ca",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "fd486524668f",
+    "budget_seconds": 4.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": true
+  },
+  {
+    "scene": "relief",
+    "id": "b874a80d3c83",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "5513f139b268",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "d41d98351bc3",
+    "budget_seconds": 4.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "db3cc7194a78",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "43dcd867705a",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "3b338371ffa6",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "0c70f3bd426c",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "ee9ae502a870",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "3f5710848ba9",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "45729d70ceb3",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "17d60e6cee8b",
+    "budget_seconds": 4.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "a85534cb7d58",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "5e90c2add2c5",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "0403efcc8fc8",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "bc51457a64e5",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "3b58cc2a7101",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "3377d43f6c94",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "97d8575dc0b3",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "29214d1296a3",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "00301882b5ea",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "0bee9c59a591",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "0604470bf6fd",
+    "budget_seconds": 4.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "f05ba0afe5a4",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "relief",
+    "id": "e0bc79fc210c",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "aded0f8c7436",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "dd6f193e96ed",
+    "budget_seconds": 4.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "046b3530ae5a",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "3b5a9ffc7d39",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "96d2187ff0ec",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "e3bcbfd055b8",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "bb6b6e33bd4c",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "dedbb0852a2a",
+    "budget_seconds": 4.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "d90a0e502e50",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "780a3f3783df",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "e93c2f648211",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "e6cc6b2be8ca",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "6579e1c0f8d2",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "b7584feb59d1",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "ca974922d82b",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "9aceabef3824",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "4a20f63eb111",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "151d05a01fb1",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "5650d23df26a",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "9649f748d845",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "bb9ca21958d5",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "859c13932be5",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "222ea19f4eb9",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "b6a4c91139af",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "78579b7b6bfd",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "799313aa0fa0",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "a465e62a8f6d",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "aa194ce49eca",
+    "budget_seconds": 4.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "playground",
+    "id": "2abbc9271762",
+    "budget_seconds": 4.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": true
+  },
+  {
+    "scene": "delivery_area",
+    "id": "3344617f0d00",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "1faf97d87916",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "d67e7e361c4e",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "c8fc9f20fd01",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "6cc797f50342",
+    "budget_seconds": 4.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "d205c253f5d6",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "136efb01d20e",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "1e5d6296d7fa",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "a89c3094114b",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "1913ced4871b",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "08489ab854bc",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "80e8417e89a8",
+    "budget_seconds": 4.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "0ee7af396b49",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "2957599da9df",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "9f97b4569bff",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "39eed72b6faa",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "03560777a338",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "063254bd9132",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "ee56999ace4f",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "732694002541",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "501968d154ba",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "b4757dffea18",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "6f4545ae605d",
+    "budget_seconds": 4.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "aa826b211319",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "b1c4e1852487",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "4a9a268b84da",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "1b114b4f00fd",
+    "budget_seconds": 4.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "37981813ca01",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "delivery_area",
+    "id": "36ef386268fd",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "0bee96252c3a",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "5e048c9ee249",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "7e7c6545252c",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "f6906427c6a8",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "0b9a0725d843",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "18b7150b0aed",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "ed96b76fb4ad",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "9eb5bf7d4c44",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "b2e360de52e2",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "1829c113e802",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "904e0acb0e3e",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "36afd6ab6873",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "bd4b052c92b1",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "b43b83f5ad05",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "7df1e5639c3f",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "705f99ca4898",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "0801df94c798",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "b8eaf52b334d",
+    "budget_seconds": 4.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "bdd139277751",
+    "budget_seconds": 4.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "83f2f98f5d21",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "441f6230b348",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "184dce719c43",
+    "budget_seconds": 4.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "8a02d9c06f18",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "8d1220314473",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "3c97e1f91112",
+    "budget_seconds": 4.0,
+    "median_feasible": false,
+    "all_repeats_feasible": false,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "100d975da772",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "7a82d393a31e",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "4ed1dff7c40c",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  },
+  {
+    "scene": "electro",
+    "id": "9ddf0d04f95b",
+    "budget_seconds": 4.0,
+    "median_feasible": true,
+    "all_repeats_feasible": true,
+    "timing_crosses_budget": false
+  }
+]

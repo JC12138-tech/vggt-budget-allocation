@@ -1,0 +1,181 @@
+{
+  "fresh_evaluation_settings": 108,
+  "development_settings": 6,
+  "scene_count": 6,
+  "seed_slots_per_scene": 3,
+  "starts": [
+    {
+      "baseline": 4,
+      "conditions": {
+        "baseline": {
+          "condition": "base4",
+          "baseline": 4,
+          "arm": "baseline",
+          "views": 4,
+          "long_edge": 336,
+          "chamfer": 0.8668973056073083,
+          "normalized_chamfer": 0.15539252099415551,
+          "seconds": 0.4651382042222344,
+          "peak_gib": 4.650538921356201,
+          "image_patch_tokens": 2304,
+          "total_aggregation_tokens": 2324
+        },
+        "images": {
+          "condition": "images4",
+          "baseline": 4,
+          "arm": "images",
+          "views": 9,
+          "long_edge": 336,
+          "chamfer": 0.7532875756519947,
+          "normalized_chamfer": 0.1277488701990413,
+          "seconds": 1.0854321353889087,
+          "peak_gib": 4.748830318450928,
+          "image_patch_tokens": 5184,
+          "total_aggregation_tokens": 5229
+        },
+        "resolution": {
+          "condition": "resolution4",
+          "baseline": 4,
+          "arm": "resolution",
+          "views": 4,
+          "long_edge": 504,
+          "chamfer": 0.5467445122357094,
+          "normalized_chamfer": 0.10222799798792713,
+          "seconds": 1.097421261055533,
+          "peak_gib": 5.050239086151123,
+          "image_patch_tokens": 5184,
+          "total_aggregation_tokens": 5204
+        }
+      },
+      "images_reduction_percent": 13.105327380816334,
+      "resolution_reduction_percent": 36.93087881353081,
+      "images_normalized_reduction_percent": 17.78956324169162,
+      "resolution_normalized_reduction_percent": 34.21305135285627,
+      "mean_scene_images_reduction_percent": 16.977534541720765,
+      "mean_scene_resolution_reduction_percent": 43.93940482798628,
+      "resolution_lower_error_scenes": 5,
+      "exceptions": [
+        "relief"
+      ],
+      "resolution_vs_images_error_reduction_percent": 27.41888623843498,
+      "runtime_ratio_resolution_over_images": 1.01104548619461,
+      "runtime_ratio_per_scene_range": [
+        0.9793796311088373,
+        1.0478970776173566
+      ],
+      "leave_one_scene_out": [
+        {
+          "omitted": "office",
+          "resolution_vs_images_error_reduction_percent": 26.218344971564388
+        },
+        {
+          "omitted": "terrace",
+          "resolution_vs_images_error_reduction_percent": 24.84520893184049
+        },
+        {
+          "omitted": "relief",
+          "resolution_vs_images_error_reduction_percent": 42.909129386196824
+        },
+        {
+          "omitted": "playground",
+          "resolution_vs_images_error_reduction_percent": 28.07620233883653
+        },
+        {
+          "omitted": "delivery_area",
+          "resolution_vs_images_error_reduction_percent": 13.260965433094785
+        },
+        {
+          "omitted": "electro",
+          "resolution_vs_images_error_reduction_percent": 22.758779844301202
+        }
+      ]
+    },
+    {
+      "baseline": 8,
+      "conditions": {
+        "baseline": {
+          "condition": "base8",
+          "baseline": 8,
+          "arm": "baseline",
+          "views": 8,
+          "long_edge": 336,
+          "chamfer": 0.7105213919785263,
+          "normalized_chamfer": 0.12327512498807963,
+          "seconds": 0.9400400793333653,
+          "peak_gib": 4.728976726531982,
+          "image_patch_tokens": 4608,
+          "total_aggregation_tokens": 4648
+        },
+        "images": {
+          "condition": "images8",
+          "baseline": 8,
+          "arm": "images",
+          "views": 18,
+          "long_edge": 336,
+          "chamfer": 0.46581887268027355,
+          "normalized_chamfer": 0.08916129843600806,
+          "seconds": 2.354831462777769,
+          "peak_gib": 4.994155406951904,
+          "image_patch_tokens": 10368,
+          "total_aggregation_tokens": 10458
+        },
+        "resolution": {
+          "condition": "resolution8",
+          "baseline": 8,
+          "arm": "resolution",
+          "views": 8,
+          "long_edge": 504,
+          "chamfer": 0.2987617307970288,
+          "normalized_chamfer": 0.05623747523265059,
+          "seconds": 2.4066838387222336,
+          "peak_gib": 5.231425762176514,
+          "image_patch_tokens": 10368,
+          "total_aggregation_tokens": 10408
+        }
+      },
+      "images_reduction_percent": 34.439852488726785,
+      "resolution_reduction_percent": 57.95176131641957,
+      "images_normalized_reduction_percent": 27.67291986552054,
+      "resolution_normalized_reduction_percent": 54.380516557506155,
+      "mean_scene_images_reduction_percent": 17.0424987509929,
+      "mean_scene_resolution_reduction_percent": 53.29041494684654,
+      "resolution_lower_error_scenes": 6,
+      "exceptions": [],
+      "resolution_vs_images_error_reduction_percent": 35.8631115399029,
+      "runtime_ratio_resolution_over_images": 1.0220195698775398,
+      "runtime_ratio_per_scene_range": [
+        1.0171572641663114,
+        1.028664489490677
+      ],
+      "leave_one_scene_out": [
+        {
+          "omitted": "office",
+          "resolution_vs_images_error_reduction_percent": 33.96693919539264
+        },
+        {
+          "omitted": "terrace",
+          "resolution_vs_images_error_reduction_percent": 32.41650128080936
+        },
+        {
+          "omitted": "relief",
+          "resolution_vs_images_error_reduction_percent": 40.93495115683313
+        },
+        {
+          "omitted": "playground",
+          "resolution_vs_images_error_reduction_percent": 38.378059657484386
+        },
+        {
+          "omitted": "delivery_area",
+          "resolution_vs_images_error_reduction_percent": 40.94157313109877
+        },
+        {
+          "omitted": "electro",
+          "resolution_vs_images_error_reduction_percent": 29.10371212569629
+        }
+      ]
+    }
+  ],
+  "primary_aggregation": "relative reduction of equally weighted six-scene mean raw Chamfer",
+  "scope": "Shared visible geometry in 3 fixed queries; frozen VGGT; previously examined ETH3D scenes",
+  "timing": "Mean of per-setting median of 5 synchronized forwards; loading/preprocessing/transfers/evaluation excluded"
+}

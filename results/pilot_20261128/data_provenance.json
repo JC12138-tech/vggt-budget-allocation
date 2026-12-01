@@ -1,0 +1,65 @@
+{
+  "archives": [
+    {
+      "scene": "courtyard",
+      "kind": "dslr_depth",
+      "url": "https://www.eth3d.net/data/courtyard_dslr_depth.7z",
+      "filename": "courtyard_dslr_depth.7z",
+      "bytes": 428289105,
+      "sha256": "c0a149fd43c3f3aaad2ea12cd070613ceb8b4835f115eeb2557cd8212c862639",
+      "download_seconds": 173.863708391,
+      "hash_note": "locally computed transfer record; no provider checksum was supplied"
+    },
+    {
+      "scene": "courtyard",
+      "kind": "dslr_jpg",
+      "url": "https://www.eth3d.net/data/courtyard_dslr_jpg.7z",
+      "filename": "courtyard_dslr_jpg.7z",
+      "bytes": 425492376,
+      "sha256": "91addd6e1f8be6d68ebac1c967ca934c06e8acaeee002d7cd9480fc223a37aef",
+      "download_seconds": 119.77980716599998,
+      "hash_note": "locally computed transfer record; no provider checksum was supplied"
+    },
+    {
+      "scene": "courtyard",
+      "kind": "dslr_undistorted",
+      "url": "https://www.eth3d.net/data/courtyard_dslr_undistorted.7z",
+      "filename": "courtyard_dslr_undistorted.7z",
+      "bytes": 500990569,
+      "sha256": "9dc3126363bc89b229e2b564c7725f1b858a52b46a5452ccfb9e9eb8e72ba26d",
+      "download_seconds": 408.134780288,
+      "hash_note": "locally computed transfer record; no provider checksum was supplied"
+    },
+    {
+      "scene": "pipes",
+      "kind": "dslr_depth",
+      "url": "https://www.eth3d.net/data/pipes_dslr_depth.7z",
+      "filename": "pipes_dslr_depth.7z",
+      "bytes": 127725253,
+      "sha256": "12300888d47911d453727c439072ea1da309f307ed443a5c43abb53bdee6c628",
+      "download_seconds": 13.954645829,
+      "hash_note": "locally computed transfer record; no provider checksum was supplied"
+    },
+    {
+      "scene": "pipes",
+      "kind": "dslr_jpg",
+      "url": "https://www.eth3d.net/data/pipes_dslr_jpg.7z",
+      "filename": "pipes_dslr_jpg.7z",
+      "bytes": 109668393,
+      "sha256": "e2f81386e24dbefcd7090b02431e510b288f61df69591c04fb483056ad0f6ab6",
+      "download_seconds": 29.234004800999998,
+      "hash_note": "locally computed transfer record; no provider checksum was supplied"
+    },
+    {
+      "scene": "pipes",
+      "kind": "dslr_undistorted",
+      "url": "https://www.eth3d.net/data/pipes_dslr_undistorted.7z",
+      "filename": "pipes_dslr_undistorted.7z",
+      "bytes": 145321540,
+      "sha256": "718981351c14e84759fcc73215e7251fce93d6e9ea1fe24f9e15f1028232c12c",
+      "download_seconds": 27.865440577999998,
+      "hash_note": "locally computed transfer record; no provider checksum was supplied"
+    }
+  ],
+  "note": "Locally computed archive hashes, official provider URLs; datasets excluded from Git."
+}

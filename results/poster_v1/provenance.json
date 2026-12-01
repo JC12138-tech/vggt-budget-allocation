@@ -1,0 +1,33 @@
+{
+  "scene": "office",
+  "condition": "native_HH",
+  "seed": 0,
+  "setting_id": "9c3f258895e2",
+  "prediction_sha256": "9a74dfd5565f3526f4f526e44842e7509026cc8f6426418d6132a8edeb794970",
+  "points": 169344,
+  "display_bounds": [
+    0.06829478816480938,
+    -0.03835987233731797,
+    1.5681139064177403,
+    1.0181687962149588
+  ],
+  "display": "first-camera median-depth normalization; yaw 12, pitch -5; all four views; no GT alignment or cleanup; point splats, no mesh",
+  "poster_size_inches": [
+    48,
+    36
+  ],
+  "language": "English",
+  "text_boxes": 115,
+  "minimum_body_font_points": 25,
+  "bibliography_font_points": 21,
+  "inputs_sha256_normalized_utf8": {
+    "results/mechanism_v1/condition_summary.csv": "82ec3d9d98c45fe070b2503bfafd3dc1b4955c039e2bc64debc2300b4e8516aa",
+    "results/mechanism_v1/scene_means.csv": "fc3c28358feb9bb8fdc73cb7c3c5a440192d1729025a94b557b940fdf0f4eff8",
+    "results/mechanism_v1/contrast_summary.csv": "8c98d342cfa84d1bdc885cd78bbe7290033862498426b7843d8a87c932864b0c"
+  },
+  "outputs_sha256": {
+    "vggt_detail_poster_v1.pdf": "20eeb96d1bccedb89ce414a4df58cf173fb494612e7cc1174cce0834943d4364",
+    "vggt_detail_poster_v1.svg": "a53a718bcd650ba28df3243be80e43a79611039ed46e9deab11058a75ca8cba0"
+  },
+  "future_work_in_poster": false
+}

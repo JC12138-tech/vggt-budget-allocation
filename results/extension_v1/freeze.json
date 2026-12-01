@@ -1,0 +1,279 @@
+{
+  "frozen_at_utc": "2026-12-01T04:38:51.571876+00:00",
+  "status_at_freeze": "extension inference NOT STARTED",
+  "scope": "post-hoc extension of previously examined scenes; not a new untouched test set",
+  "development_scenes": [
+    "pipes",
+    "courtyard"
+  ],
+  "evaluation_scenes": [
+    "office",
+    "terrace",
+    "relief",
+    "playground",
+    "delivery_area",
+    "electro"
+  ],
+  "config_sha256": "6e16ea1ee91709c0beb7718691e4ed9349735a72f57833547245bc95ec31612a",
+  "driver_sha256": "cf22deb1ae4710516cab483c7257ac37812990ed1ed4fd18d58fc949a46b6dd9",
+  "original_source_hashes": {
+    "vggt_budget/__init__.py": "8e3f6ca3a83cac0c47f89179517ce37c7ee3c4096352653c944a3708ddbe2962",
+    "vggt_budget/__main__.py": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+    "vggt_budget/cli.py": "eea14e33a8b0d1ab723748ccc91920343ad0a57b1cb1b83647ec0a72ed95f6a1",
+    "vggt_budget/data.py": "edf24bd8ac470eeeeeaef4f539057574dee68111847ef5bc5fcfdc20658e4b3a",
+    "vggt_budget/eth3d.py": "a22da13b4b7d03a2748ccc4b3978fafc6a60974868604463ef6e5278546e7306",
+    "vggt_budget/inference.py": "a6da6419ec3202ec2f9d7ad78fb1f52c7f9f63571fe7a9593df8854d42a66877",
+    "vggt_budget/metrics.py": "9e42fc3e4eda2c5f167bcd2473cf4fd15ca2279444b70d122bdf9054c9a11810",
+    "vggt_budget/planning.py": "6e4e5605a061668d0afa9930be406cb02b57a731d3377b429ea43c635288e9a5",
+    "vggt_budget/protocol.py": "afffd9949ff2306d59c88d24ec025bbc0a3657a055775a4661ac75ec650d51ca",
+    "vggt_budget/upstream_patch.py": "a3bd413163c83e116fa16df64c680d9b312b6b696aa99876668f379cf057fe9a",
+    "scripts/formal.py": "03c9b3317b990e5e733fa47ed879b4b63811490408968a5fee1e06948020701f",
+    "scripts/analyze_formal.py": "3d7c538cf4fe196f2631f3f46a81e9fdb87c6064eced86fc8e28966892ecdbba"
+  },
+  "original_sources": {
+    "pipes": {
+      "folder": "outputs/development_v2/pipes",
+      "plan_sha256": "966c2d31c68397c523d17f7fe470e0425cc4cd6881e61d277c9eab1dcfd7072b",
+      "results_sha256": "8a3b5b49c82f5c2e53e4816fcebf95588e93d4464873db5cb515dc49c837e02a",
+      "available_views": 14,
+      "new_configurations": 0,
+      "timing_anchors": 2,
+      "skipped": [
+        {
+          "seed": 0,
+          "requested": 16,
+          "reason": "not_enough_images"
+        },
+        {
+          "seed": 0,
+          "requested": 24,
+          "reason": "not_enough_images"
+        },
+        {
+          "seed": 0,
+          "requested": 32,
+          "reason": "not_enough_images"
+        },
+        {
+          "seed": 1,
+          "requested": 16,
+          "reason": "not_enough_images"
+        },
+        {
+          "seed": 1,
+          "requested": 24,
+          "reason": "not_enough_images"
+        },
+        {
+          "seed": 1,
+          "requested": 32,
+          "reason": "not_enough_images"
+        },
+        {
+          "seed": 2,
+          "requested": 16,
+          "reason": "not_enough_images"
+        },
+        {
+          "seed": 2,
+          "requested": 24,
+          "reason": "not_enough_images"
+        },
+        {
+          "seed": 2,
+          "requested": 32,
+          "reason": "not_enough_images"
+        }
+      ]
+    },
+    "courtyard": {
+      "folder": "outputs/development_v2/courtyard",
+      "plan_sha256": "c56de3ec1c78eeef01caa531f1439d8a156b91af8d8479cd96b1766b165b7e9b",
+      "results_sha256": "7a37e65769b8fab57307527feeff320478b28df6ec0e918460d610fd88ec86d4",
+      "available_views": 38,
+      "new_configurations": 27,
+      "timing_anchors": 2,
+      "skipped": []
+    },
+    "office": {
+      "folder": "outputs/formal_v1/office",
+      "plan_sha256": "526aca4e5c692db1d174f1b0ef1f5436bd9b04c6d622fa6952f0937b34a1f0ed",
+      "results_sha256": "44f7ba78abc166b3aad5ffb02ba594e30a3073d7435f3f1e643d274029addbf1",
+      "available_views": 26,
+      "new_configurations": 18,
+      "timing_anchors": 2,
+      "skipped": [
+        {
+          "seed": 0,
+          "requested": 32,
+          "reason": "not_enough_images"
+        },
+        {
+          "seed": 1,
+          "requested": 32,
+          "reason": "not_enough_images"
+        },
+        {
+          "seed": 2,
+          "requested": 32,
+          "reason": "not_enough_images"
+        }
+      ]
+    },
+    "terrace": {
+      "folder": "outputs/formal_v1/terrace",
+      "plan_sha256": "eb5afc0a492447a1b2be460a1bed2b4c3aabd06941341f4798d90e24c1b455ba",
+      "results_sha256": "8c7c12b5367a240e844ec58b149670de5d6a80f5b5f6c9d7296383b9acba1907",
+      "available_views": 23,
+      "new_configurations": 9,
+      "timing_anchors": 2,
+      "skipped": [
+        {
+          "seed": 0,
+          "requested": 24,
+          "reason": "not_enough_images"
+        },
+        {
+          "seed": 0,
+          "requested": 32,
+          "reason": "not_enough_images"
+        },
+        {
+          "seed": 1,
+          "requested": 24,
+          "reason": "not_enough_images"
+        },
+        {
+          "seed": 1,
+          "requested": 32,
+          "reason": "not_enough_images"
+        },
+        {
+          "seed": 2,
+          "requested": 24,
+          "reason": "not_enough_images"
+        },
+        {
+          "seed": 2,
+          "requested": 32,
+          "reason": "not_enough_images"
+        }
+      ]
+    },
+    "relief": {
+      "folder": "outputs/formal_v1/relief",
+      "plan_sha256": "db7c76c0ca75d68ca0015db6ed490f597567717e00346d68b055dd2a7ca49f46",
+      "results_sha256": "d2e4a6754643b545f89c7e33edc8346cbd78b32d320e33ecee0adbb1229090d2",
+      "available_views": 31,
+      "new_configurations": 18,
+      "timing_anchors": 2,
+      "skipped": [
+        {
+          "seed": 0,
+          "requested": 32,
+          "reason": "not_enough_images"
+        },
+        {
+          "seed": 1,
+          "requested": 32,
+          "reason": "not_enough_images"
+        },
+        {
+          "seed": 2,
+          "requested": 32,
+          "reason": "not_enough_images"
+        }
+      ]
+    },
+    "playground": {
+      "folder": "outputs/formal_v1/playground",
+      "plan_sha256": "c90589c0f32bd0c2e7b8bb057d97ede1cf8d36a29c612937d21efc76889664a2",
+      "results_sha256": "70b5aa9fe6716702633b02277a31c89d75a52a31e8c49d07ee96e575b4743111",
+      "available_views": 38,
+      "new_configurations": 27,
+      "timing_anchors": 2,
+      "skipped": []
+    },
+    "delivery_area": {
+      "folder": "outputs/formal_v1/delivery_area",
+      "plan_sha256": "093ea5d25c8b8bb941f12bd3539a768f74a25d65f6b3d0df3cc0eda6c55f9bfa",
+      "results_sha256": "c8cb248e22937503feb59436d9035d8e834e430e38474d78532ff91e8347bbfe",
+      "available_views": 44,
+      "new_configurations": 27,
+      "timing_anchors": 2,
+      "skipped": []
+    },
+    "electro": {
+      "folder": "outputs/formal_v1/electro",
+      "plan_sha256": "73f2467d55d0898c4e2ccf3e6633a6607853a6d75544143239bb10a2e2a9727a",
+      "results_sha256": "89ef6e589ed2830fe5c3f3c64f1a48cd1c164160d193388377874b970b779e55",
+      "available_views": 45,
+      "new_configurations": 27,
+      "timing_anchors": 2,
+      "skipped": []
+    }
+  },
+  "plan_sha256": {
+    "pipes": "2948f38a182da211601b5527deb11721315c145be1511069db44cee0ba8fb032",
+    "courtyard": "426dbe6f2efe38db0c3c2285e8fe9ea9b63bb4923cb056546bba31e5aefcb5e6",
+    "office": "5ece4f4d1f9ea52007d531f9b65cbfce6ca85e203d95aaa1c83ada34b40215d4",
+    "terrace": "737c0e4d9149f34e1339a9b604e16f9f60e243775ec831c0c19d422df13319da",
+    "relief": "e7858c752f7cad2a97bc242ad6abcb36729b852f1d64b8999785b4ed8c19a636",
+    "playground": "c6e216d29f8824ab83b4592d5fcf335016c33488614fa95546748c1fbe3c3b78",
+    "delivery_area": "e5c4c24f67f4f81d179aaeb954a1b626d6b8aa587e50205071db997ff37a5253",
+    "electro": "f1c2e96b76b5a932da611395066a198480fb7bf611815400315f8d5a9b3105ff"
+  },
+  "new_configurations": 153,
+  "timing_anchors": 16,
+  "timing_anchor_review": "Report prediction agreement and new/old timing ratios; investigate ratios outside [0.8,1.25] before making combined-cost claims.",
+  "runtime_estimate": {
+    "scenes": [
+      {
+        "scene": "pipes",
+        "configurations": 2,
+        "estimated_seconds": 38.91727943500001
+      },
+      {
+        "scene": "courtyard",
+        "configurations": 29,
+        "estimated_seconds": 896.338786603
+      },
+      {
+        "scene": "office",
+        "configurations": 20,
+        "estimated_seconds": 610.531617547
+      },
+      {
+        "scene": "terrace",
+        "configurations": 11,
+        "estimated_seconds": 324.72444849100003
+      },
+      {
+        "scene": "relief",
+        "configurations": 20,
+        "estimated_seconds": 610.531617547
+      },
+      {
+        "scene": "playground",
+        "configurations": 29,
+        "estimated_seconds": 896.338786603
+      },
+      {
+        "scene": "delivery_area",
+        "configurations": 29,
+        "estimated_seconds": 896.338786603
+      },
+      {
+        "scene": "electro",
+        "configurations": 29,
+        "estimated_seconds": 896.338786603
+      }
+    ],
+    "estimated_seconds": 5170.060109431999,
+    "planning_range_seconds": [
+      4136.0480875456,
+      9306.108196977599
+    ],
+    "method": "Development per-setting wall time includes 1 warmup, 3 repeats, preprocessing, metrics/export; adds per-scene model load. Unseen view counts extrapolate quadratically. 0.8x-1.8x is a planning range, not a confidence interval; data download/preparation already completed."
+  }
+}

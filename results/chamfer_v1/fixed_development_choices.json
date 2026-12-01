@@ -1,0 +1,78 @@
+{
+  "original": {
+    "0.5": {
+      "requested_views": 4,
+      "long_edge": 336,
+      "maximum_development_forward_seconds": 0.49082987799988587,
+      "development_overall": 0.965942952955394
+    },
+    "1.0": {
+      "requested_views": 4,
+      "long_edge": 336,
+      "maximum_development_forward_seconds": 0.49082987799988587,
+      "development_overall": 0.965942952955394
+    },
+    "2.0": {
+      "requested_views": 4,
+      "long_edge": 518,
+      "maximum_development_forward_seconds": 1.214351446999899,
+      "development_overall": 0.5001273341806955
+    },
+    "4.0": {
+      "requested_views": 8,
+      "long_edge": 518,
+      "maximum_development_forward_seconds": 2.584721274000003,
+      "development_overall": 0.12306216471149545
+    },
+    "8.0": {
+      "requested_views": 12,
+      "long_edge": 518,
+      "maximum_development_forward_seconds": 5.246020233000081,
+      "development_overall": 0.10765930791244813
+    },
+    "10.0": {
+      "requested_views": 12,
+      "long_edge": 518,
+      "maximum_development_forward_seconds": 5.246020233000081,
+      "development_overall": 0.10765930791244813
+    }
+  },
+  "expanded": {
+    "0.5": {
+      "requested_views": 4,
+      "long_edge": 336,
+      "maximum_development_forward_seconds": 0.49082987799988587,
+      "development_overall": 0.965942952955394
+    },
+    "1.0": {
+      "requested_views": 4,
+      "long_edge": 336,
+      "maximum_development_forward_seconds": 0.49082987799988587,
+      "development_overall": 0.965942952955394
+    },
+    "2.0": {
+      "requested_views": 4,
+      "long_edge": 518,
+      "maximum_development_forward_seconds": 1.214351446999899,
+      "development_overall": 0.5001273341806955
+    },
+    "4.0": {
+      "requested_views": 8,
+      "long_edge": 518,
+      "maximum_development_forward_seconds": 2.584721274000003,
+      "development_overall": 0.12306216471149545
+    },
+    "8.0": {
+      "requested_views": 12,
+      "long_edge": 518,
+      "maximum_development_forward_seconds": 5.246020233000081,
+      "development_overall": 0.10765930791244813
+    },
+    "10.0": {
+      "requested_views": 12,
+      "long_edge": 518,
+      "maximum_development_forward_seconds": 5.246020233000081,
+      "development_overall": 0.10765930791244813
+    }
+  }
+}

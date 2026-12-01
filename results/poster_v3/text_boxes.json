@@ -1,0 +1,902 @@
+[
+  {
+    "text": "More Images or Higher Resolution?",
+    "bbox": [
+      60,
+      48,
+      1385.0712890625,
+      82
+    ],
+    "size": 82
+  },
+  {
+    "text": "Compute allocation and complementary information in frozen VGGT",
+    "bbox": [
+      63,
+      151,
+      1022.3740234375001,
+      34
+    ],
+    "size": 34
+  },
+  {
+    "text": "Junchi Fan  |  Chenzhe Zhang  ·  Carnegie Mellon University",
+    "bbox": [
+      63,
+      211,
+      722.8564453125,
+      27
+    ],
+    "size": 27
+  },
+  {
+    "text": "16-825 Learning for 3D Vision",
+    "bbox": [
+      2199.8466796875,
+      211,
+      332.1533203125,
+      25
+    ],
+    "size": 25
+  },
+  {
+    "text": "01",
+    "bbox": [
+      60,
+      302,
+      31.14453125,
+      28
+    ],
+    "size": 28
+  },
+  {
+    "text": "Question & experiment",
+    "bbox": [
+      120,
+      300,
+      394.08398437500006,
+      36
+    ],
+    "size": 36
+  },
+  {
+    "text": "•",
+    "bbox": [
+      60,
+      395,
+      9.802734375,
+      28
+    ],
+    "size": 28
+  },
+  {
+    "text": "Under the same time limit, should VGGT process more images",
+    "bbox": [
+      88,
+      395,
+      750.26513671875,
+      27
+    ],
+    "size": 27
+  },
+  {
+    "text": "or larger inputs?",
+    "bbox": [
+      88,
+      433,
+      195.10400390625,
+      27
+    ],
+    "size": 27
+  },
+  {
+    "text": "Real ETH3D input photograph",
+    "bbox": [
+      288.537841796875,
+      870,
+      334.92431640625,
+      25
+    ],
+    "size": 25
+  },
+  {
+    "text": "Images",
+    "bbox": [
+      95,
+      970,
+      103.388671875,
+      30
+    ],
+    "size": 30
+  },
+  {
+    "text": "Frozen VGGT",
+    "bbox": [
+      330,
+      970,
+      191.6748046875,
+      30
+    ],
+    "size": 30
+  },
+  {
+    "text": "3D points",
+    "bbox": [
+      655,
+      970,
+      136.669921875,
+      30
+    ],
+    "size": 30
+  },
+  {
+    "text": "Depth + camera predictions → common-query geometry",
+    "bbox": [
+      156.873046875,
+      1031,
+      598.25390625,
+      24
+    ],
+    "size": 24
+  },
+  {
+    "text": "•",
+    "bbox": [
+      60,
+      1130,
+      9.802734375,
+      28
+    ],
+    "size": 28
+  },
+  {
+    "text": "Vary image count and input size: 4–all images; 224 / 336 / 518",
+    "bbox": [
+      88,
+      1130,
+      745.96728515625,
+      27
+    ],
+    "size": 27
+  },
+  {
+    "text": "pixels.",
+    "bbox": [
+      88,
+      1168,
+      76.53076171875,
+      27
+    ],
+    "size": 27
+  },
+  {
+    "text": "•",
+    "bbox": [
+      60,
+      1237,
+      9.802734375,
+      28
+    ],
+    "size": 28
+  },
+  {
+    "text": "Keep the same 3 query images. Measure aligned Chamfer on 6",
+    "bbox": [
+      88,
+      1237,
+      759.427734375,
+      27
+    ],
+    "size": 27
+  },
+  {
+    "text": "evaluation scenes.",
+    "bbox": [
+      88,
+      1275,
+      223.646484375,
+      27
+    ],
+    "size": 27
+  },
+  {
+    "text": "One scene, the same 4-second limit",
+    "bbox": [
+      60,
+      1400,
+      491.56982421875,
+      29
+    ],
+    "size": 29
+  },
+  {
+    "text": "26 images · 336 px",
+    "bbox": [
+      142.520263671875,
+      1732,
+      220.95947265625,
+      25
+    ],
+    "size": 25
+  },
+  {
+    "text": "Chamfer 0.160",
+    "bbox": [
+      173.623046875,
+      1771,
+      158.75390625,
+      24
+    ],
+    "size": 24
+  },
+  {
+    "text": "8 images · 518 px",
+    "bbox": [
+      555.47216796875,
+      1732,
+      207.0556640625,
+      25
+    ],
+    "size": 25
+  },
+  {
+    "text": "Chamfer 0.058",
+    "bbox": [
+      579.623046875,
+      1771,
+      158.75390625,
+      24
+    ],
+    "size": 24
+  },
+  {
+    "text": "02",
+    "bbox": [
+      900,
+      302,
+      31.14453125,
+      28
+    ],
+    "size": 28
+  },
+  {
+    "text": "Budget result",
+    "bbox": [
+      960,
+      300,
+      232.01367187500003,
+      36
+    ],
+    "size": 36
+  },
+  {
+    "text": "•",
+    "bbox": [
+      900,
+      395,
+      9.802734375,
+      28
+    ],
+    "size": 28
+  },
+  {
+    "text": "Resolution priority gives lower mean 3D error across the tested",
+    "bbox": [
+      928,
+      395,
+      753.32373046875,
+      27
+    ],
+    "size": 27
+  },
+  {
+    "text": "time limits.",
+    "bbox": [
+      928,
+      433,
+      127.49853515625,
+      27
+    ],
+    "size": 27
+  },
+  {
+    "text": "Reduction in mean Chamfer (%)",
+    "bbox": [
+      900,
+      519,
+      423.158203125,
+      28
+    ],
+    "size": 28
+  },
+  {
+    "text": "0",
+    "bbox": [
+      978.326171875,
+      1222,
+      13.34765625,
+      24
+    ],
+    "size": 24
+  },
+  {
+    "text": "20",
+    "bbox": [
+      1135.90234375,
+      1222,
+      26.6953125,
+      24
+    ],
+    "size": 24
+  },
+  {
+    "text": "40",
+    "bbox": [
+      1300.15234375,
+      1222,
+      26.6953125,
+      24
+    ],
+    "size": 24
+  },
+  {
+    "text": "60",
+    "bbox": [
+      1464.40234375,
+      1222,
+      26.6953125,
+      24
+    ],
+    "size": 24
+  },
+  {
+    "text": "80",
+    "bbox": [
+      1628.65234375,
+      1222,
+      26.6953125,
+      24
+    ],
+    "size": 24
+  },
+  {
+    "text": "0.5s",
+    "bbox": [
+      916.3427734375,
+      634,
+      48.6572265625,
+      25
+    ],
+    "size": 25
+  },
+  {
+    "text": "25.1",
+    "bbox": [
+      1202.9698951349847,
+      634,
+      50.60351562500001,
+      26
+    ],
+    "size": 26
+  },
+  {
+    "text": "1s",
+    "bbox": [
+      937.1923828125,
+      733,
+      27.8076171875,
+      25
+    ],
+    "size": 25
+  },
+  {
+    "text": "29.1",
+    "bbox": [
+      1235.597179089822,
+      733,
+      50.60351562500001,
+      26
+    ],
+    "size": 26
+  },
+  {
+    "text": "2s",
+    "bbox": [
+      937.1923828125,
+      832,
+      27.8076171875,
+      25
+    ],
+    "size": 25
+  },
+  {
+    "text": "38.6",
+    "bbox": [
+      1313.7159621263168,
+      832,
+      50.60351562500001,
+      26
+    ],
+    "size": 26
+  },
+  {
+    "text": "4s",
+    "bbox": [
+      937.1923828125,
+      931,
+      27.8076171875,
+      25
+    ],
+    "size": 25
+  },
+  {
+    "text": "54.3",
+    "bbox": [
+      1442.695101431226,
+      931,
+      50.60351562500001,
+      26
+    ],
+    "size": 26
+  },
+  {
+    "text": "8s",
+    "bbox": [
+      937.1923828125,
+      1030,
+      27.8076171875,
+      25
+    ],
+    "size": 25
+  },
+  {
+    "text": "69.3",
+    "bbox": [
+      1566.1785822532022,
+      1030,
+      50.60351562500001,
+      26
+    ],
+    "size": 26
+  },
+  {
+    "text": "10s",
+    "bbox": [
+      923.28857421875,
+      1129,
+      41.71142578125,
+      25
+    ],
+    "size": 25
+  },
+  {
+    "text": "63.4",
+    "bbox": [
+      1517.3377811988194,
+      1129,
+      50.60351562500001,
+      26
+    ],
+    "size": 26
+  },
+  {
+    "text": "54.3%",
+    "bbox": [
+      930,
+      1346,
+      198.48144531250003,
+      70
+    ],
+    "size": 70
+  },
+  {
+    "text": "lower mean 3D error",
+    "bbox": [
+      1190,
+      1361,
+      299.78271484375,
+      31
+    ],
+    "size": 31
+  },
+  {
+    "text": "at a 4-second budget",
+    "bbox": [
+      1190,
+      1412,
+      272.48388671875,
+      29
+    ],
+    "size": 29
+  },
+  {
+    "text": "•",
+    "bbox": [
+      900,
+      1565,
+      9.802734375,
+      28
+    ],
+    "size": 28
+  },
+  {
+    "text": "Compare image-count priority with resolution priority under",
+    "bbox": [
+      928,
+      1565,
+      700.80029296875,
+      27
+    ],
+    "size": 27
+  },
+  {
+    "text": "each time cap.",
+    "bbox": [
+      928,
+      1603,
+      175.59228515625,
+      27
+    ],
+    "size": 27
+  },
+  {
+    "text": "•",
+    "bbox": [
+      900,
+      1675,
+      9.802734375,
+      28
+    ],
+    "size": 28
+  },
+  {
+    "text": "Each policy maximizes its priority first, then the other input",
+    "bbox": [
+      928,
+      1675,
+      694.775390625,
+      27
+    ],
+    "size": 27
+  },
+  {
+    "text": "variable.",
+    "bbox": [
+      928,
+      1713,
+      102.05419921875,
+      27
+    ],
+    "size": 27
+  },
+  {
+    "text": "Median forward-time rule; 0.5 s is timing-sensitive.",
+    "bbox": [
+      900,
+      1792,
+      489.0595703125,
+      22
+    ],
+    "size": 22
+  },
+  {
+    "text": "03",
+    "bbox": [
+      1740,
+      302,
+      31.14453125,
+      28
+    ],
+    "size": 28
+  },
+  {
+    "text": "Probe the explanation",
+    "bbox": [
+      1800,
+      300,
+      376.06640625000006,
+      36
+    ],
+    "size": 36
+  },
+  {
+    "text": "•",
+    "bbox": [
+      1740,
+      395,
+      9.802734375,
+      28
+    ],
+    "size": 28
+  },
+  {
+    "text": "Do additional low-resolution images still carry recoverable",
+    "bbox": [
+      1768,
+      395,
+      688.80322265625,
+      27
+    ],
+    "size": 27
+  },
+  {
+    "text": "detail?",
+    "bbox": [
+      1768,
+      433,
+      79.56298828125,
+      27
+    ],
+    "size": 27
+  },
+  {
+    "text": "•",
+    "bbox": [
+      1740,
+      497,
+      9.802734375,
+      28
+    ],
+    "size": 28
+  },
+  {
+    "text": "Fix 336-pixel inputs. Recover the same 36 surface patches",
+    "bbox": [
+      1768,
+      497,
+      702.35595703125,
+      27
+    ],
+    "size": 27
+  },
+  {
+    "text": "using GT geometry.",
+    "bbox": [
+      1768,
+      535,
+      237.09375,
+      27
+    ],
+    "size": 27
+  },
+  {
+    "text": "Real photos versus ideal image formation",
+    "bbox": [
+      1740,
+      625,
+      555.474609375,
+      28
+    ],
+    "size": 28
+  },
+  {
+    "text": "0.66",
+    "bbox": [
+      1788.181640625,
+      1133.0,
+      42.818359375,
+      22
+    ],
+    "size": 22
+  },
+  {
+    "text": "1.02",
+    "bbox": [
+      1788.181640625,
+      1036.0,
+      42.818359375,
+      22
+    ],
+    "size": 22
+  },
+  {
+    "text": "1.38",
+    "bbox": [
+      1788.181640625,
+      939.0,
+      42.818359375,
+      22
+    ],
+    "size": 22
+  },
+  {
+    "text": "1.73",
+    "bbox": [
+      1788.181640625,
+      842.0,
+      42.818359375,
+      22
+    ],
+    "size": 22
+  },
+  {
+    "text": "2.09",
+    "bbox": [
+      1788.181640625,
+      745.0,
+      42.818359375,
+      22
+    ],
+    "size": 22
+  },
+  {
+    "text": "Patch error relative to 4 images ↓",
+    "bbox": [
+      1740,
+      697,
+      352.1484375,
+      24
+    ],
+    "size": 24
+  },
+  {
+    "text": "4",
+    "bbox": [
+      1838.326171875,
+      1166,
+      13.34765625,
+      24
+    ],
+    "size": 24
+  },
+  {
+    "text": "8",
+    "bbox": [
+      2051.326171875,
+      1166,
+      13.34765625,
+      24
+    ],
+    "size": 24
+  },
+  {
+    "text": "12",
+    "bbox": [
+      2257.65234375,
+      1166,
+      26.6953125,
+      24
+    ],
+    "size": 24
+  },
+  {
+    "text": "16",
+    "bbox": [
+      2470.65234375,
+      1166,
+      26.6953125,
+      24
+    ],
+    "size": 24
+  },
+  {
+    "text": "Number of input images",
+    "bbox": [
+      2031.79736328125,
+      1210,
+      265.4052734375,
+      25
+    ],
+    "size": 25
+  },
+  {
+    "text": "Real photographs: robust recovery",
+    "bbox": [
+      1844,
+      1250,
+      416.748046875,
+      25
+    ],
+    "size": 25
+  },
+  {
+    "text": "Synthetic matched-forward control",
+    "bbox": [
+      1844,
+      1296,
+      413.9404296875,
+      25
+    ],
+    "size": 25
+  },
+  {
+    "text": "4 → 16 images",
+    "bbox": [
+      1740,
+      1392,
+      208.447265625,
+      30
+    ],
+    "size": 30
+  },
+  {
+    "text": "Real-photo patch error: +86.5%",
+    "bbox": [
+      1740,
+      1450,
+      377.47265625,
+      27
+    ],
+    "size": 27
+  },
+  {
+    "text": "Synthetic-control error: -22.0%",
+    "bbox": [
+      1740,
+      1497,
+      366.14794921875,
+      27
+    ],
+    "size": 27
+  },
+  {
+    "text": "•",
+    "bbox": [
+      1740,
+      1582,
+      9.802734375,
+      28
+    ],
+    "size": 28
+  },
+  {
+    "text": "This diagnostic tests usable detail; it does not establish an",
+    "bbox": [
+      1768,
+      1582,
+      694.9072265625,
+      27
+    ],
+    "size": 27
+  },
+  {
+    "text": "information ceiling or a VGGT fusion bottleneck.",
+    "bbox": [
+      1768,
+      1620,
+      573.275390625,
+      27
+    ],
+    "size": 27
+  },
+  {
+    "text": "GT-assisted patch recovery is not a budget competitor.",
+    "bbox": [
+      1740,
+      1734,
+      534.359375,
+      22
+    ],
+    "size": 22
+  },
+  {
+    "text": "Synthetic measurements are generated from the reference.",
+    "bbox": [
+      1740,
+      1770,
+      577.1884765625,
+      22
+    ],
+    "size": 22
+  },
+  {
+    "text": "[1] VGGT, CVPR 2025.  [2] ETH3D, CVPR 2017.  [3] EpiMISR, IEEE Access 2024.  [4] Farsiu et al., TIP 2004.",
+    "bbox": [
+      60,
+      1864,
+      877.3681640625001,
+      18
+    ],
+    "size": 18
+  },
+  {
+    "text": "Visible-query geometry; post-hoc diagnostic on previously examined scenes. Images: ETH3D, CC BY-NC-SA 4.0.",
+    "bbox": [
+      60,
+      1899,
+      905.3876953125001,
+      18
+    ],
+    "size": 18
+  }
+]

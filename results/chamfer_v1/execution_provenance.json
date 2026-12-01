@@ -1,0 +1,34 @@
+{
+  "status": "completed",
+  "metadata": {
+    "sessions": [
+      {
+        "started_at_utc": "2026-12-01T07:32:07.851174+00:00",
+        "initial_records": 0,
+        "finished_at_utc": "2026-12-01T07:32:09.050006+00:00",
+        "final_records": 3
+      },
+      {
+        "started_at_utc": "2026-12-01T07:34:28.474443+00:00",
+        "initial_records": 3,
+        "finished_at_utc": "2026-12-01T07:39:57.175406+00:00",
+        "final_records": 431
+      }
+    ],
+    "status": "completed",
+    "freeze_sha256": "45c1780d9a7350798bc9f76435d1d68a581420489bb2d670840a87898af93814",
+    "records": 431,
+    "status_counts": {
+      "ok": 394,
+      "oom_under_declared_cap": 37
+    }
+  },
+  "raw_results_sha256": "d9eb8d7a3b6cd474c31a99f55444f2459cc08676d03f14d7e5ef56ddebb1cd19",
+  "cpu_session_seconds": 329.899795,
+  "scored_predictions": 394,
+  "unchanged_old_policy_slots": 1080,
+  "new_metric_policy_slots": 432,
+  "no_gpu_inference": true,
+  "units": "native ETH3D GT coordinate units; no scene-size normalization in primary Overall",
+  "scope": "post-hoc common-query geometry evaluation; not full-scene surface completeness or the official ETH3D benchmark"
+}

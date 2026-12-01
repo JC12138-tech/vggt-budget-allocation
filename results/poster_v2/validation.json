@@ -1,0 +1,34 @@
+{
+  "pages": 1,
+  "size_inches": [
+    36.0,
+    27.0
+  ],
+  "text_boxes": 110,
+  "text_overlaps": [],
+  "numerical_claim_checks": "pass",
+  "source_hash_checks": "pass",
+  "font_records": [
+    {
+      "font": "/Helvetica",
+      "embedded": false
+    },
+    {
+      "font": "/AAAAAA+Arial-BoldMT",
+      "embedded": true
+    },
+    {
+      "font": "/AAAAAA+ArialMT",
+      "embedded": true
+    }
+  ],
+  "svg_text_elements": 110,
+  "rendered_with": "Poppler pdftoppm at 72 dpi",
+  "preview_size_pixels": [
+    2592,
+    1944
+  ],
+  "no_hardware_or_future_work": true,
+  "no_new_inference": true,
+  "visual_review": "passed: full 72-dpi page and enlarged intervention-panel crop inspected; no clipping, text collisions or broken glyphs"
+}

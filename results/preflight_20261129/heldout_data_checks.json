@@ -1,0 +1,398 @@
+{
+  "office": {
+    "available_views": 26,
+    "query_ids": [
+      "1",
+      "13",
+      "26"
+    ],
+    "depth_alignment": {
+      "method": "pinhole pixel centers -> rays -> original distorted camera; nearest depth, no hole filling",
+      "pycolmap": "4.2.1",
+      "checks": [
+        {
+          "sampled_pixels": 100492,
+          "rgb_mae_255": 1.114203616429175,
+          "rgb_p95_abs_255": 2.9691567488673627,
+          "ray_roundtrip_max_pixels": 8.439224201838779e-07,
+          "view_id": "1",
+          "name": "DSC_0219.JPG",
+          "native_shape": [
+            4146,
+            6221
+          ],
+          "valid_depth_fraction": 0.18023604440183735,
+          "depth_p01_p99": [
+            1.069182711839676,
+            3.503739857673645
+          ]
+        },
+        {
+          "sampled_pixels": 100492,
+          "rgb_mae_255": 1.103680454794194,
+          "rgb_p95_abs_255": 2.96180536845727,
+          "ray_roundtrip_max_pixels": 8.439224201838779e-07,
+          "view_id": "13",
+          "name": "DSC_0238.JPG",
+          "native_shape": [
+            4146,
+            6221
+          ],
+          "valid_depth_fraction": 0.29837331857542104,
+          "depth_p01_p99": [
+            1.2829637336730957,
+            3.2259594488143915
+          ]
+        },
+        {
+          "sampled_pixels": 100492,
+          "rgb_mae_255": 1.097253559562679,
+          "rgb_p95_abs_255": 2.928856220732655,
+          "ray_roundtrip_max_pixels": 8.439224201838779e-07,
+          "view_id": "26",
+          "name": "DSC_0255.JPG",
+          "native_shape": [
+            4146,
+            6221
+          ],
+          "valid_depth_fraction": 0.07267585562276692,
+          "depth_p01_p99": [
+            0.6397817206382751,
+            2.746825113296509
+          ]
+        }
+      ],
+      "validation": "identical poses for every image; provider RGB warp and inverse-ray roundtrip for each query"
+    }
+  },
+  "terrace": {
+    "available_views": 23,
+    "query_ids": [
+      "1",
+      "12",
+      "23"
+    ],
+    "depth_alignment": {
+      "method": "pinhole pixel centers -> rays -> original distorted camera; nearest depth, no hole filling",
+      "pycolmap": "4.2.1",
+      "checks": [
+        {
+          "sampled_pixels": 99846,
+          "rgb_mae_255": 1.0345317627846082,
+          "rgb_p95_abs_255": 2.987735736129177,
+          "ray_roundtrip_max_pixels": 8.360541602350924e-07,
+          "view_id": "1",
+          "name": "DSC_0259.JPG",
+          "native_shape": [
+            4133,
+            6206
+          ],
+          "valid_depth_fraction": 0.2197768150348012,
+          "depth_p01_p99": [
+            2.9286545944213866,
+            41.01595687866211
+          ]
+        },
+        {
+          "sampled_pixels": 99846,
+          "rgb_mae_255": 1.1078587422481372,
+          "rgb_p95_abs_255": 2.975691414130418,
+          "ray_roundtrip_max_pixels": 8.457004238794491e-07,
+          "view_id": "12",
+          "name": "DSC_0271.JPG",
+          "native_shape": [
+            4135,
+            6204
+          ],
+          "valid_depth_fraction": 0.38206493138958597,
+          "depth_p01_p99": [
+            2.93842276096344,
+            9.872723093032837
+          ]
+        },
+        {
+          "sampled_pixels": 99846,
+          "rgb_mae_255": 1.102152372996739,
+          "rgb_p95_abs_255": 3.052348312223868,
+          "ray_roundtrip_max_pixels": 8.360541602350924e-07,
+          "view_id": "23",
+          "name": "DSC_0285.JPG",
+          "native_shape": [
+            4133,
+            6206
+          ],
+          "valid_depth_fraction": 0.039225521004430594,
+          "depth_p01_p99": [
+            2.8607139110565187,
+            38.09852066040039
+          ]
+        }
+      ],
+      "validation": "identical poses for every image; provider RGB warp and inverse-ray roundtrip for each query"
+    }
+  },
+  "relief": {
+    "available_views": 31,
+    "query_ids": [
+      "1",
+      "16",
+      "31"
+    ],
+    "depth_alignment": {
+      "method": "pinhole pixel centers -> rays -> original distorted camera; nearest depth, no hole filling",
+      "pycolmap": "4.2.1",
+      "checks": [
+        {
+          "sampled_pixels": 100104,
+          "rgb_mae_255": 1.0996516366818136,
+          "rgb_p95_abs_255": 2.9670395368449047,
+          "ray_roundtrip_max_pixels": 8.442736271620995e-07,
+          "view_id": "1",
+          "name": "DSC_0427.JPG",
+          "native_shape": [
+            4141,
+            6212
+          ],
+          "valid_depth_fraction": 0.4000487562302003,
+          "depth_p01_p99": [
+            2.2373552560806274,
+            5.366462230682373
+          ]
+        },
+        {
+          "sampled_pixels": 100104,
+          "rgb_mae_255": 1.1152268900280218,
+          "rgb_p95_abs_255": 2.9714050049986858,
+          "ray_roundtrip_max_pixels": 8.442736271620995e-07,
+          "view_id": "16",
+          "name": "DSC_0442.JPG",
+          "native_shape": [
+            4141,
+            6212
+          ],
+          "valid_depth_fraction": 0.434968355488353,
+          "depth_p01_p99": [
+            2.498989477157593,
+            5.0010267353057865
+          ]
+        },
+        {
+          "sampled_pixels": 100104,
+          "rgb_mae_255": 1.1000291878926576,
+          "rgb_p95_abs_255": 2.923470311501918,
+          "ray_roundtrip_max_pixels": 8.442736271620995e-07,
+          "view_id": "31",
+          "name": "DSC_0457.JPG",
+          "native_shape": [
+            4141,
+            6212
+          ],
+          "valid_depth_fraction": 0.18808475793631851,
+          "depth_p01_p99": [
+            1.6896942853927612,
+            15.570711135864258
+          ]
+        }
+      ],
+      "validation": "identical poses for every image; provider RGB warp and inverse-ray roundtrip for each query"
+    }
+  },
+  "playground": {
+    "available_views": 38,
+    "query_ids": [
+      "1",
+      "19",
+      "38"
+    ],
+    "depth_alignment": {
+      "method": "pinhole pixel centers -> rays -> original distorted camera; nearest depth, no hole filling",
+      "pycolmap": "4.2.1",
+      "checks": [
+        {
+          "sampled_pixels": 100104,
+          "rgb_mae_255": 1.5045020872770563,
+          "rgb_p95_abs_255": 4.042704761349555,
+          "ray_roundtrip_max_pixels": 8.48032477846936e-07,
+          "view_id": "1",
+          "name": "DSC_0567.JPG",
+          "native_shape": [
+            4141,
+            6215
+          ],
+          "valid_depth_fraction": 0.08183692964591084,
+          "depth_p01_p99": [
+            1.250136137008667,
+            11.166089248657226
+          ]
+        },
+        {
+          "sampled_pixels": 100104,
+          "rgb_mae_255": 1.4322157689986463,
+          "rgb_p95_abs_255": 3.8430100237773197,
+          "ray_roundtrip_max_pixels": 8.423232102423274e-07,
+          "view_id": "19",
+          "name": "DSC_0585.JPG",
+          "native_shape": [
+            4140,
+            6215
+          ],
+          "valid_depth_fraction": 0.09050963657350729,
+          "depth_p01_p99": [
+            1.3234994411468506,
+            14.06105975151062
+          ]
+        },
+        {
+          "sampled_pixels": 100104,
+          "rgb_mae_255": 1.2979345225663144,
+          "rgb_p95_abs_255": 3.4554516392405916,
+          "ray_roundtrip_max_pixels": 8.48032477846936e-07,
+          "view_id": "38",
+          "name": "DSC_0606.JPG",
+          "native_shape": [
+            4141,
+            6215
+          ],
+          "valid_depth_fraction": 0.10087271623773644,
+          "depth_p01_p99": [
+            1.9949392414093017,
+            6.813210048675536
+          ]
+        }
+      ],
+      "validation": "identical poses for every image; provider RGB warp and inverse-ray roundtrip for each query"
+    }
+  },
+  "delivery_area": {
+    "available_views": 44,
+    "query_ids": [
+      "1",
+      "23",
+      "44"
+    ],
+    "depth_alignment": {
+      "method": "pinhole pixel centers -> rays -> original distorted camera; nearest depth, no hole filling",
+      "pycolmap": "4.2.1",
+      "checks": [
+        {
+          "sampled_pixels": 99846,
+          "rgb_mae_255": 0.9339991826270725,
+          "rgb_p95_abs_255": 2.7700055799144194,
+          "ray_roundtrip_max_pixels": 8.369982100056575e-07,
+          "view_id": "1",
+          "name": "DSC_0675.JPG",
+          "native_shape": [
+            4135,
+            6208
+          ],
+          "valid_depth_fraction": 0.08535368802902056,
+          "depth_p01_p99": [
+            3.6068485260009764,
+            4.522651672363281
+          ]
+        },
+        {
+          "sampled_pixels": 99846,
+          "rgb_mae_255": 1.0598658529305716,
+          "rgb_p95_abs_255": 2.9149888514923195,
+          "ray_roundtrip_max_pixels": 8.369982100056575e-07,
+          "view_id": "23",
+          "name": "DSC_0697.JPG",
+          "native_shape": [
+            4135,
+            6208
+          ],
+          "valid_depth_fraction": 0.08570623854697765,
+          "depth_p01_p99": [
+            2.1178075790405275,
+            31.10202589035034
+          ]
+        },
+        {
+          "sampled_pixels": 99846,
+          "rgb_mae_255": 1.0757921042025331,
+          "rgb_p95_abs_255": 2.9475451202962692,
+          "ray_roundtrip_max_pixels": 8.369982100056575e-07,
+          "view_id": "44",
+          "name": "DSC_0718.JPG",
+          "native_shape": [
+            4135,
+            6208
+          ],
+          "valid_depth_fraction": 0.1510511848813872,
+          "depth_p01_p99": [
+            3.121274936199188,
+            30.15281476974483
+          ]
+        }
+      ],
+      "validation": "identical poses for every image; provider RGB warp and inverse-ray roundtrip for each query"
+    }
+  },
+  "electro": {
+    "available_views": 45,
+    "query_ids": [
+      "1",
+      "23",
+      "45"
+    ],
+    "depth_alignment": {
+      "method": "pinhole pixel centers -> rays -> original distorted camera; nearest depth, no hole filling",
+      "pycolmap": "4.2.1",
+      "checks": [
+        {
+          "sampled_pixels": 99846,
+          "rgb_mae_255": 1.02303423761925,
+          "rgb_p95_abs_255": 2.9121239463613486,
+          "ray_roundtrip_max_pixels": 8.384880725431525e-07,
+          "view_id": "1",
+          "name": "DSC_9257.JPG",
+          "native_shape": [
+            4132,
+            6198
+          ],
+          "valid_depth_fraction": 0.32551080556542145,
+          "depth_p01_p99": [
+            2.9207581281661987,
+            9.036224365234375
+          ]
+        },
+        {
+          "sampled_pixels": 99846,
+          "rgb_mae_255": 1.0300704796026245,
+          "rgb_p95_abs_255": 2.901875555851486,
+          "ray_roundtrip_max_pixels": 8.385283125681992e-07,
+          "view_id": "23",
+          "name": "DSC_9279.JPG",
+          "native_shape": [
+            4134,
+            6205
+          ],
+          "valid_depth_fraction": 0.23977284732609866,
+          "depth_p01_p99": [
+            2.873320519924164,
+            6.696361064910889
+          ]
+        },
+        {
+          "sampled_pixels": 99846,
+          "rgb_mae_255": 1.0179387929948387,
+          "rgb_p95_abs_255": 2.9265628764038243,
+          "ray_roundtrip_max_pixels": 8.457194065964454e-07,
+          "view_id": "45",
+          "name": "DSC_9303.JPG",
+          "native_shape": [
+            4134,
+            6203
+          ],
+          "valid_depth_fraction": 0.09130025961656427,
+          "depth_p01_p99": [
+            2.5404433250427245,
+            12.637049484252962
+          ]
+        }
+      ],
+      "validation": "identical poses for every image; provider RGB warp and inverse-ray roundtrip for each query"
+    }
+  }
+}

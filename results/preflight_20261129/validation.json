@@ -1,0 +1,41 @@
+{
+  "linux_unit_tests": {
+    "passed": 24,
+    "total": 24,
+    "command": "python -m unittest discover -s tests -v"
+  },
+  "memory_equivalence": {
+    "initial_settings": 6,
+    "archived_settings": 44,
+    "depth_camera_intrinsics": "bitwise identical"
+  },
+  "auc_reference": {
+    "settings": 44,
+    "auc5_auc30": "exact match"
+  },
+  "resume": {
+    "real_development_settings": 3,
+    "partial_resume": true,
+    "completed_skip": true,
+    "duplicate_lock_rejected": true,
+    "changed_plan_rejected": true,
+    "final_metadata_interruption_recovery": true
+  },
+  "proposal_pdf": {
+    "pages": 4,
+    "rendered_and_visually_checked": true
+  },
+  "formal_inference_started": false,
+  "manual_launcher_check": {
+    "ready": true,
+    "scenes": 6,
+    "settings": 206,
+    "formal_inference_started": false
+  },
+  "synthetic_full_plan_report": {
+    "physical_measurements": 206,
+    "policy_seed_slots": 360,
+    "logical_controls": 36,
+    "note": "Synthetic metrics in ignored tmp folder only; no held-out model predictions"
+  }
+}

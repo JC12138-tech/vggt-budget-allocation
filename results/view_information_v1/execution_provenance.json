@@ -1,0 +1,148 @@
+{
+  "completion": [
+    {
+      "scene": "pipes",
+      "rows": 270,
+      "patches": 6,
+      "counts": [
+        1,
+        4,
+        8,
+        12,
+        14
+      ],
+      "raw_sha256": "6215e8ac29dd9275b90a26d7c9d26480c7d907422cb723bb9b3089db0053294b",
+      "solver_seconds": 0.719465426000113
+    },
+    {
+      "scene": "courtyard",
+      "rows": 432,
+      "patches": 6,
+      "counts": [
+        1,
+        4,
+        8,
+        12,
+        16,
+        24,
+        32,
+        38
+      ],
+      "raw_sha256": "8ca3a73c86d36e60f0970f0ad284dd513f2690740c6a5c48a32927271adf1238",
+      "solver_seconds": 1.2581348650000734
+    },
+    {
+      "scene": "office",
+      "rows": 378,
+      "patches": 6,
+      "counts": [
+        1,
+        4,
+        8,
+        12,
+        16,
+        24,
+        26
+      ],
+      "raw_sha256": "2f985a050cac7992c29bd874deba988ec46c5ac35e0c9bb02064aeca09e0c103",
+      "solver_seconds": 1.1191289379995624
+    },
+    {
+      "scene": "terrace",
+      "rows": 324,
+      "patches": 6,
+      "counts": [
+        1,
+        4,
+        8,
+        12,
+        16,
+        23
+      ],
+      "raw_sha256": "c13657fae9bb0f870e13fd5567875e52a8a60362df43bfcb105504645a32325d",
+      "solver_seconds": 0.971429540000031
+    },
+    {
+      "scene": "relief",
+      "rows": 378,
+      "patches": 6,
+      "counts": [
+        1,
+        4,
+        8,
+        12,
+        16,
+        24,
+        31
+      ],
+      "raw_sha256": "1658d8b5eb6457b5b9969691f655118aea78cff9551de5112a08e378247eed2d",
+      "solver_seconds": 1.4353703860001588
+    },
+    {
+      "scene": "playground",
+      "rows": 432,
+      "patches": 6,
+      "counts": [
+        1,
+        4,
+        8,
+        12,
+        16,
+        24,
+        32,
+        38
+      ],
+      "raw_sha256": "6926d2430b50f6e5085f0d046e5729de9cf7d33cda6c3f7b49dc8c71401bcd33",
+      "solver_seconds": 1.2796257569992235
+    },
+    {
+      "scene": "delivery_area",
+      "rows": 432,
+      "patches": 6,
+      "counts": [
+        1,
+        4,
+        8,
+        12,
+        16,
+        24,
+        32,
+        44
+      ],
+      "raw_sha256": "4adecc9dcecb47a33f57b248880f38e628366950fec52e2fd107b50fcdae3338",
+      "solver_seconds": 1.0631808600012391
+    },
+    {
+      "scene": "electro",
+      "rows": 432,
+      "patches": 6,
+      "counts": [
+        1,
+        4,
+        8,
+        12,
+        16,
+        24,
+        32,
+        45
+      ],
+      "raw_sha256": "3707f75f6e0939d5dc1af9d7a225f1de0b8f60f78025e51d83a30eb0f2559838",
+      "solver_seconds": 1.3181722670000227
+    }
+  ],
+  "rows": 3078,
+  "common_counts": [
+    1,
+    4,
+    8,
+    12,
+    16
+  ],
+  "all_solvers_converged": true,
+  "new_gpu_inference_runs": 0,
+  "old_vggt_pairs": 147,
+  "unique_old_vggt_measurements": 110,
+  "evaluation_patch_count": 36,
+  "limitations": "Post-hoc GT-geometry-assisted planar-patch luminance recovery diagnostic; not a deployable model, information-theoretic bound, or equal-budget competitor.",
+  "analysis_sha256": "26faf729f5ef75f69f6e84ea4ad94d961f6cc7724635196dff8d7b09a95ed60e"
+}

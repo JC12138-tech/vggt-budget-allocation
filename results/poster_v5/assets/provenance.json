@@ -1,0 +1,181 @@
+{
+  "scene": "office",
+  "seed": 0,
+  "baseline": 8,
+  "selection": "predeclared before new inference",
+  "query_id": "1",
+  "display": {
+    "bounds": [
+      0.07007244502502569,
+      -0.04692101103268492,
+      1.5436416512087168,
+      0.9944486388026739
+    ],
+    "yaw": 12,
+    "pitch": -5,
+    "distance": 1.25
+  },
+  "colour_quantity": "predicted-to-GT unsquared nearest-neighbour distance, first query only",
+  "colour_limits_gt_units": [
+    0,
+    0.5
+  ],
+  "colour_saturation": "Values >= 0.5 saturate; no score filtering",
+  "rgb_display": "Native photograph colours on the full first-query prediction grid; not a mesh",
+  "sources": {
+    "results/common_start_v1/plans/office.json": "92d3a9754dffa827c61bdb80ae1f82b5dc5176f6b0bca700f526b8b590292634",
+    "outputs/chamfer_v1/ground_truth/office.npz": "f77e499666ad418a9cbc93ab747fd3f38b4fc5dcabc866e02bc4389c66b21bd8",
+    "data/eth3d/office/dslr_undistorted/office/images/dslr_images_undistorted/DSC_0219.JPG": "7a409e5321a9c2ab2ba68be759871069d5aaf213d4b5c8769096036953ec5978",
+    "outputs/common_start_v1/office/scored.jsonl": "1359f8c1d31bf8233a1ca6f0fabfe8ef9d31811cd939659b07f58ed8eda64fd1"
+  },
+  "conditions": {
+    "base8": {
+      "id": "efefea76b5aa",
+      "views": 8,
+      "long_edge": 336,
+      "inference_seconds": 0.9406453430000283,
+      "chamfer": 0.209578643674387,
+      "query_mean_accuracy": 0.2867839476252841,
+      "query_fraction_at_colour_max": 0.12044939635641352,
+      "displayed_points": 32221,
+      "rgb_points": 178710,
+      "shared_rgb_error_geometry_verified": true,
+      "prediction_sha256": "e0868410955087c6fb0b1bcc358ff35e9b495a10405d8c0137163366d618a198",
+      "transforms_sha256": "eb8a71355c541c19bfcf1d7258508e765bb42e27d3c9b2e3f6a61061f061509a",
+      "alignment": {
+        "scale": 2.9302035865607485,
+        "rotation": [
+          [
+            -0.928365420247071,
+            0.029784798523571354,
+            0.37047336242486995
+          ],
+          [
+            -0.3687858413659242,
+            0.05009023750745906,
+            -0.9281637631983233
+          ],
+          [
+            -0.046202269397790624,
+            -0.9983004727452334,
+            -0.03551783241045786
+          ]
+        ],
+        "translation": [
+          -1.7580615042507368,
+          0.13120528178344726,
+          -0.00364488685173181
+        ],
+        "singular_values": [
+          0.9178521205321023,
+          0.39489230909436074,
+          0.1866769201239174
+        ],
+        "det_rotation": 0.9999999999999993
+      }
+    },
+    "images8": {
+      "id": "4bba51076884",
+      "views": 18,
+      "long_edge": 336,
+      "inference_seconds": 2.3963960119999683,
+      "chamfer": 0.1631453701707008,
+      "query_mean_accuracy": 0.24762970074580853,
+      "query_fraction_at_colour_max": 0.08466528040718786,
+      "displayed_points": 32221,
+      "rgb_points": 178710,
+      "shared_rgb_error_geometry_verified": true,
+      "prediction_sha256": "982e92c2374d1671ba581d1cbe971e696881fe7a303cfc4f9c12f33de042c5f3",
+      "transforms_sha256": "4219f7ee197e9cd05bc00f3f05a18a8c831635b11ea54002784a41d13f2c6a2d",
+      "alignment": {
+        "scale": 2.7775451536177993,
+        "rotation": [
+          [
+            -0.8991060325242362,
+            0.07231730619926602,
+            0.4317158203061465
+          ],
+          [
+            -0.4317450358213335,
+            0.0160362238669729,
+            -0.9018531274923449
+          ],
+          [
+            -0.07214268030897314,
+            -0.9972527496819299,
+            0.016804372337800577
+          ]
+        ],
+        "translation": [
+          -1.863125765891731,
+          -0.028114386397734226,
+          -0.13483468075080474
+        ],
+        "singular_values": [
+          0.9498650917792595,
+          0.42852851056663566,
+          0.20485678793487233
+        ],
+        "det_rotation": 1.0
+      }
+    },
+    "resolution8": {
+      "id": "b978bdbbdea0",
+      "views": 8,
+      "long_edge": 504,
+      "inference_seconds": 2.4425175459999764,
+      "chamfer": 0.05750233057354261,
+      "query_mean_accuracy": 0.039205927342292494,
+      "query_fraction_at_colour_max": 0.0,
+      "displayed_points": 32221,
+      "rgb_points": 178710,
+      "shared_rgb_error_geometry_verified": true,
+      "prediction_sha256": "13778441e003790ed7320303b4c61ef53545c2995d74a4adda030386ae437b9b",
+      "transforms_sha256": "1d07250742c8de9131c8881f5e0349ef6db1d9374e14e41fdb6bbdfa9333a652",
+      "alignment": {
+        "scale": 2.674722512831534,
+        "rotation": [
+          [
+            -0.9393247614250562,
+            -0.0022952247066978515,
+            0.34302146363938757
+          ],
+          [
+            -0.3427963316998797,
+            0.04311638843874199,
+            -0.9384197632302432
+          ],
+          [
+            -0.012635962443281884,
+            -0.9990674196427114,
+            -0.04128708589361457
+          ]
+        ],
+        "translation": [
+          -1.5167273768004434,
+          -0.011769777039664753,
+          -0.1098437002944872
+        ],
+        "singular_values": [
+          1.0849612960248183,
+          0.3625050815122333,
+          0.24140528797321048
+        ],
+        "det_rotation": 1.0000000000000007
+      }
+    }
+  },
+  "assets": {
+    "base8_error.png": "d72fcaa5140519c480334e55eb76dee68240c48b05621b71bcab231c90389df2",
+    "base8_error_map.png": "69a4a374f15da404b597b3f2a810a6b57ad0dab61fa031eb06ec38c0c4fda47c",
+    "base8_rgb.png": "b75047666271a8400666f4cb801d46c44e96153def7e72a14d8c742edce7f8db",
+    "common_start_geometry.png": "4a6987e1b79bb85e2ad67dbcbcf2fd16bada0d58daf7f0f0e8a1ff8405e0905d",
+    "error_colourbar.png": "d375ae196590b380694087189e4ff960322827bcc05749f9b4225695af01f67a",
+    "images8_error.png": "d6aebd02baeae304f3395f631ab39d5b61080b7753c59e09a2721f559cb86251",
+    "images8_error_map.png": "05f391fa47de2de5e2ebe67ffc73a1b2417716c91abce0e9c48418491f5bd3dc",
+    "images8_rgb.png": "54728d08ff4de932cddb27524cf856c0c6d50dfdd7adefe8a2bc7a777a770694",
+    "resolution8_error.png": "d527916205f528c8292742677135e90a3507c10cdc2821c6aef41b2ecfa7c64f",
+    "resolution8_error_map.png": "640e0c8a077404fc7a8df2cb7d8b42436b113a65c868dc39ee27a430dcf78a95",
+    "resolution8_rgb.png": "6c848c0c871df58e1feb489d32a602113b38a4ee880b424f6c35583238ccf367"
+  }
+}

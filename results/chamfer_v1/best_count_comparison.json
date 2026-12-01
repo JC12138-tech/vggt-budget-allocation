@@ -1,0 +1,167 @@
+{
+  "note": "Test-GT best count after averaging seed slots; descriptive only, not an online method or statistical significance test.",
+  "rows": [
+    {
+      "scene": "office",
+      "long_edge": 224,
+      "original_count": "12",
+      "expanded_count": "16",
+      "original_overall": 0.4475193973135611,
+      "expanded_overall": 0.44714610433583174,
+      "difference": -0.000373292977729367
+    },
+    {
+      "scene": "office",
+      "long_edge": 336,
+      "original_count": "all",
+      "expanded_count": "all",
+      "original_overall": 0.16011476299248995,
+      "expanded_overall": 0.16011476299248995,
+      "difference": 0.0
+    },
+    {
+      "scene": "office",
+      "long_edge": 518,
+      "original_count": "12",
+      "expanded_count": "16",
+      "original_overall": 0.048646267827342674,
+      "expanded_overall": 0.04123881437496006,
+      "difference": -0.007407453452382612
+    },
+    {
+      "scene": "terrace",
+      "long_edge": 224,
+      "original_count": "12",
+      "expanded_count": "16",
+      "original_overall": 1.2690542940232767,
+      "expanded_overall": 1.2090381695253722,
+      "difference": -0.0600161244979045
+    },
+    {
+      "scene": "terrace",
+      "long_edge": 336,
+      "original_count": "8",
+      "expanded_count": "8",
+      "original_overall": 0.6705670911187874,
+      "expanded_overall": 0.6705670911187874,
+      "difference": 0.0
+    },
+    {
+      "scene": "terrace",
+      "long_edge": 518,
+      "original_count": "8",
+      "expanded_count": "16",
+      "original_overall": 0.3493079935613073,
+      "expanded_overall": 0.3209963770923563,
+      "difference": -0.02831161646895103
+    },
+    {
+      "scene": "relief",
+      "long_edge": 224,
+      "original_count": "all",
+      "expanded_count": "24",
+      "original_overall": 0.7482011021914412,
+      "expanded_overall": 0.7331116229608922,
+      "difference": -0.015089479230549041
+    },
+    {
+      "scene": "relief",
+      "long_edge": 336,
+      "original_count": "all",
+      "expanded_count": "24",
+      "original_overall": 0.3521978497759187,
+      "expanded_overall": 0.3466617875881855,
+      "difference": -0.005536062187733226
+    },
+    {
+      "scene": "relief",
+      "long_edge": 518,
+      "original_count": "12",
+      "expanded_count": "16",
+      "original_overall": 0.35658116377565247,
+      "expanded_overall": 0.08347920730219657,
+      "difference": -0.2731019564734559
+    },
+    {
+      "scene": "playground",
+      "long_edge": 224,
+      "original_count": "8",
+      "expanded_count": "8",
+      "original_overall": 0.4032924969302116,
+      "expanded_overall": 0.4032924969302116,
+      "difference": 0.0
+    },
+    {
+      "scene": "playground",
+      "long_edge": 336,
+      "original_count": "all",
+      "expanded_count": "16",
+      "original_overall": 0.39537548215027457,
+      "expanded_overall": 0.3903977114703244,
+      "difference": -0.004977770679950144
+    },
+    {
+      "scene": "playground",
+      "long_edge": 518,
+      "original_count": "12",
+      "expanded_count": "16",
+      "original_overall": 0.2862251880468652,
+      "expanded_overall": 0.2771431087065224,
+      "difference": -0.009082079340342775
+    },
+    {
+      "scene": "delivery_area",
+      "long_edge": 224,
+      "original_count": "all",
+      "expanded_count": "all",
+      "original_overall": 2.2202610853552875,
+      "expanded_overall": 2.2202610853552875,
+      "difference": 0.0
+    },
+    {
+      "scene": "delivery_area",
+      "long_edge": 336,
+      "original_count": "all",
+      "expanded_count": "all",
+      "original_overall": 0.671149281578002,
+      "expanded_overall": 0.671149281578002,
+      "difference": 0.0
+    },
+    {
+      "scene": "delivery_area",
+      "long_edge": 518,
+      "original_count": "12",
+      "expanded_count": "16",
+      "original_overall": 0.40272493423247685,
+      "expanded_overall": 0.21448151268193358,
+      "difference": -0.18824342155054327
+    },
+    {
+      "scene": "electro",
+      "long_edge": 224,
+      "original_count": "8",
+      "expanded_count": "8",
+      "original_overall": 0.7040341667087784,
+      "expanded_overall": 0.7040341667087784,
+      "difference": 0.0
+    },
+    {
+      "scene": "electro",
+      "long_edge": 336,
+      "original_count": "12",
+      "expanded_count": "16",
+      "original_overall": 0.3653792381571746,
+      "expanded_overall": 0.3584517066330146,
+      "difference": -0.00692753152415998
+    },
+    {
+      "scene": "electro",
+      "long_edge": 518,
+      "original_count": "12",
+      "expanded_count": "16",
+      "original_overall": 0.051018167490788364,
+      "expanded_overall": 0.04914810725716603,
+      "difference": -0.0018700602336223365
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "created_at_utc": "2026-12-01T07:31:34.427041+00:00",
+  "status_at_freeze": "not_scored",
+  "scope": "post-hoc common-query geometry evaluation; not full-scene surface completeness or the official ETH3D benchmark",
+  "config": {
+    "name": "common-query-chamfer-v1",
+    "eval_long_edge": 518,
+    "sampling": "all finite positive GT pixels on the frozen common evaluation grid",
+    "query_count": 3,
+    "alignment": "one positive-scale proper-rotation Umeyama similarity fitted to pooled same-pixel correspondences across all three queries",
+    "distance": "unsquared Euclidean nearest-neighbor distance",
+    "overall": "0.5 * (mean prediction-to-GT distance + mean GT-to-prediction distance)",
+    "point_weighting": "equal weight per valid sampled point, pooled across queries",
+    "aggregate_weighting": "mean seed slots within scene, then equal scene weights",
+    "filters": "fixed GT mask only; no confidence, outlier, distance, ICP or per-view alignment",
+    "time_budgets_seconds": [
+      0.5,
+      1.0,
+      2.0,
+      4.0,
+      8.0,
+      10.0
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "nearest_neighbor_workers": 4,
+    "scope": "post-hoc common-query geometry evaluation; not full-scene surface completeness or the official ETH3D benchmark"
+  },
+  "source_sha256": {
+    "configs/chamfer_v1.json": "fda53e4da600e7b1da7aa8b0610b09e03c8344ef6b4835b845737a1fbc412876",
+    "scripts/chamfer_geometry.py": "a07ab56932f84a510e29c7816579d6614884bb815e91d14c2b6a21fbc08481e6",
+    "scripts/evaluate_chamfer.py": "3e82fbc84396e0cfe0d17425c25085dda4c3e04b5bcd129b2df4d1110e8732fd"
+  },
+  "inputs_sha256": "93bbf99316a7d7fb8744fe6e0405609bdb61d6653de054c2013d150072a4a3dd",
+  "development_scenes": [
+    "pipes",
+    "courtyard"
+  ],
+  "evaluation_scenes": [
+    "office",
+    "terrace",
+    "relief",
+    "playground",
+    "delivery_area",
+    "electro"
+  ],
+  "records": 431,
+  "status_counts": {
+    "ok": 394,
+    "oom_under_declared_cap": 37
+  },
+  "runtime": {
+    "python": "3.10.21 (main, Aug 27 2026, 14:42:07) [GCC 14.3.0]",
+    "numpy": "1.26.4",
+    "scipy": "1.15.3"
+  }
+}

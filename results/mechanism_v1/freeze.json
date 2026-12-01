@@ -1,0 +1,119 @@
+{
+  "created_at_utc": "2026-12-01T08:34:05.261872+00:00",
+  "status_at_freeze": "new inference NOT STARTED",
+  "config": {
+    "name": "mechanism_v1",
+    "development_scenes": [
+      "pipes",
+      "courtyard"
+    ],
+    "evaluation_scenes": [
+      "office",
+      "terrace",
+      "relief",
+      "playground",
+      "delivery_area",
+      "electro"
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "allocator_cap_gib": 6.25,
+    "warmups": 1,
+    "repeats": 3,
+    "execution_order_seed": 20261201,
+    "probe_max_points": 256,
+    "probe_z_relative_tolerance": 0.01,
+    "probe_correct_diagonal_fraction": 0.01,
+    "conditions": [
+      {
+        "condition": "LL",
+        "views": 4,
+        "encoder": 336,
+        "fusion": 336,
+        "decoder": 336,
+        "detail": 336
+      },
+      {
+        "condition": "LH",
+        "views": 4,
+        "encoder": 336,
+        "fusion": 504,
+        "decoder": 504,
+        "detail": 336
+      },
+      {
+        "condition": "HL",
+        "views": 4,
+        "encoder": 504,
+        "fusion": 336,
+        "decoder": 336,
+        "detail": 336
+      },
+      {
+        "condition": "HH",
+        "views": 4,
+        "encoder": 504,
+        "fusion": 504,
+        "decoder": 504,
+        "detail": 336
+      },
+      {
+        "condition": "native_HH",
+        "views": 4,
+        "encoder": 504,
+        "fusion": 504,
+        "decoder": 504,
+        "detail": 504
+      },
+      {
+        "condition": "decoder_lift",
+        "views": 4,
+        "encoder": 336,
+        "fusion": 336,
+        "decoder": 504,
+        "detail": 336
+      },
+      {
+        "condition": "round_trip",
+        "views": 4,
+        "encoder": 336,
+        "fusion": 336,
+        "decoder": 336,
+        "detail": 336,
+        "round_trip": 504
+      },
+      {
+        "condition": "more_views",
+        "views": 9,
+        "encoder": 336,
+        "fusion": 336,
+        "decoder": 336,
+        "detail": 336
+      }
+    ]
+  },
+  "source_sha256": {
+    "configs/mechanism_v1.json": "046a9c1d417936685c4f28551c18a303cd8dd9e7c22a39820771e8c0d563a4fc",
+    "scripts/run_mechanism.py": "d55dd3bb3edd12654b494d7601ae7ec62ed664b46a6b66a3ea7b32671e6492ab",
+    "scripts/mechanism_hooks.py": "9e06264ab7c3574f292d19d87886da09882521af1e8dabee1aba4d5f74e6454a",
+    "docs/MECHANISM_PROTOCOL.md": "f32ae93f90a863e9b5eb77f812a86a69ec6d751b0c591c181c5788fc26587709"
+  },
+  "plans_sha256": {
+    "pipes": "6761858902eb3d439c5d2988f505a0bebfeceb86bb73a079eb07c07a10a30054",
+    "courtyard": "311f7b73501bfc84c2585f7e0a055ce5594c9673bade5dd5e71c6b0901e73da5",
+    "office": "97cb771451f64edebc6a8f69ebd3067f10ef60d9c19b7347c9ca7fb72b4ac122",
+    "terrace": "a3e0213999696e6b21ae3efaa38721ee2c8ddbdb88543c7738ce6a9b8b24dc09",
+    "relief": "278f5cfabf36925627d2313b5707d2f4578ceed28f07d443bae2ba6f3b0fdfc7",
+    "playground": "5f744d0a1994576845d26d8e5277dbb4c9a4581782d5bf1a0d348d45e427bb70",
+    "delivery_area": "99b775ba675c01cbd88e3e51a49508c91e917d8095ba376cd333262213a63e38",
+    "electro": "b3c01af1a0c9919e32f2957ffdd6625f5546babd0af634234190e6ba7f76527b"
+  },
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "expected_runs": 192,
+  "scope": "post-hoc inference interventions on previously examined scenes",
+  "checkpoint_revision": "860abec7937da0a4c03c41d3c269c366e82abdf9",
+  "chamfer_freeze_sha256": "45c1780d9a7350798bc9f76435d1d68a581420489bb2d670840a87898af93814"
+}

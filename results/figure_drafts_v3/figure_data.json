@@ -1,0 +1,39 @@
+{
+  "budget": {
+    "budgets_seconds": [
+      0.5,
+      1.0,
+      2.0,
+      4.0,
+      8.0,
+      10.0
+    ],
+    "error_reduction_percent": [
+      25.080048113848974,
+      29.052928960708925,
+      38.56510954353932,
+      54.270331985537425,
+      69.30637226827423,
+      63.359242763935384
+    ],
+    "aggregate": "relative reduction of the six-scene mean; not mean of per-scene percentages"
+  },
+  "detail": {
+    "conditions": [
+      "LL",
+      "HH",
+      "native_HH"
+    ],
+    "mean_chamfer": [
+      0.8668973056073083,
+      0.8693480160264179,
+      0.5467445122357093
+    ],
+    "resize_error_change_percent": 0.2826990467334145,
+    "detail_error_reduction_percent": 37.108671998269706
+  },
+  "source_hashes": {
+    "results/chamfer_v1/policy_summary.csv": "c46fbf9bcf917c2aa6aa57b18c1f39bcfe98042e5b9e2a4a47c3552e4e8d8ac9",
+    "results/mechanism_v1/condition_summary.csv": "82ec3d9d98c45fe070b2503bfafd3dc1b4955c039e2bc64debc2300b4e8516aa"
+  }
+}

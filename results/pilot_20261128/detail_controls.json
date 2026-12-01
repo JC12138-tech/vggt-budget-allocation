@@ -1,0 +1,1417 @@
+{
+  "interpretation": "development diagnostic, not an equal-budget method comparison",
+  "native_regression": {
+    "pipes": {
+      "maximum_absolute_array_differences": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "depth_absrel_difference": 0.0
+    },
+    "courtyard": {
+      "maximum_absolute_array_differences": {
+        "depth": 0.0,
+        "extrinsics_w2c": 0.0,
+        "intrinsics": 0.0
+      },
+      "depth_absrel_difference": 0.0
+    }
+  },
+  "metadata": {
+    "pipes_detail_224": {
+      "status": "completed",
+      "plan_sha256": "b682df9344d39e5dce42c4689817932d0f93cbe93997081b2acfaa07086dd901",
+      "upstream_commit": "a1dd6310c9447ca6d25cf4efbd5c46fb625d8a58",
+      "weight_revision": "860abec7937da0a4c03c41d3c269c366e82abdf9",
+      "weight_bytes": 5026367224,
+      "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "torch": "2.4.1+cu121",
+      "cuda": "12.1",
+      "allocator_cap_gib": 6.25,
+      "config": {
+        "schema_version": 1,
+        "name": "detail-control-v1",
+        "long_edges": [
+          518
+        ],
+        "view_counts": [
+          4
+        ],
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "query_count": 3,
+        "eval_long_edge": 518,
+        "time_budgets_seconds": [
+          0.5,
+          1.0,
+          2.0
+        ],
+        "allocator_cap_gib": 6.25,
+        "warmups": 1,
+        "repeats": 3,
+        "precision": "fp32_weights_bf16_aggregator_fp32_heads",
+        "depth_alignment": "one_median_ratio_scale_for_all_queries",
+        "diagnostic": "detail loss at fixed input canvas; not a low-compute method",
+        "detail_long_edge": 224
+      },
+      "timing_scope": "CPU preprocessing once + warmed CPU-tensor-to-GPU-predictions median; excludes model loading, metrics and disk export",
+      "source_sha256": "f1335244ccc91a3369e67d98bfa93c9108f3747e2488fad0ea8eaaf70a3d0590",
+      "memory_implementation": "pinned RobustVGGT fork, all AA outputs until heads, FP32 head taps, depth chunks=1",
+      "model_load_seconds": 19.393595052000137,
+      "attempted_configurations": 3
+    },
+    "pipes_detail_336": {
+      "status": "completed",
+      "plan_sha256": "9e30ebc16ec5250ba46b39ba2ae870144b306ddaba05cc8df7450f6c1cd142e3",
+      "upstream_commit": "a1dd6310c9447ca6d25cf4efbd5c46fb625d8a58",
+      "weight_revision": "860abec7937da0a4c03c41d3c269c366e82abdf9",
+      "weight_bytes": 5026367224,
+      "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "torch": "2.4.1+cu121",
+      "cuda": "12.1",
+      "allocator_cap_gib": 6.25,
+      "config": {
+        "schema_version": 1,
+        "name": "detail-control-v1",
+        "long_edges": [
+          518
+        ],
+        "view_counts": [
+          4
+        ],
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "query_count": 3,
+        "eval_long_edge": 518,
+        "time_budgets_seconds": [
+          0.5,
+          1.0,
+          2.0
+        ],
+        "allocator_cap_gib": 6.25,
+        "warmups": 1,
+        "repeats": 3,
+        "precision": "fp32_weights_bf16_aggregator_fp32_heads",
+        "depth_alignment": "one_median_ratio_scale_for_all_queries",
+        "diagnostic": "detail loss at fixed input canvas; not a low-compute method",
+        "detail_long_edge": 336
+      },
+      "timing_scope": "CPU preprocessing once + warmed CPU-tensor-to-GPU-predictions median; excludes model loading, metrics and disk export",
+      "source_sha256": "f1335244ccc91a3369e67d98bfa93c9108f3747e2488fad0ea8eaaf70a3d0590",
+      "memory_implementation": "pinned RobustVGGT fork, all AA outputs until heads, FP32 head taps, depth chunks=1",
+      "model_load_seconds": 20.082592091999913,
+      "attempted_configurations": 3
+    },
+    "courtyard_detail_224": {
+      "status": "completed",
+      "plan_sha256": "e0e7c3407113ae912ee6ebfa14265c3f759a1554fa4152d7e9450a9447322731",
+      "upstream_commit": "a1dd6310c9447ca6d25cf4efbd5c46fb625d8a58",
+      "weight_revision": "860abec7937da0a4c03c41d3c269c366e82abdf9",
+      "weight_bytes": 5026367224,
+      "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "torch": "2.4.1+cu121",
+      "cuda": "12.1",
+      "allocator_cap_gib": 6.25,
+      "config": {
+        "schema_version": 1,
+        "name": "detail-control-v1",
+        "long_edges": [
+          518
+        ],
+        "view_counts": [
+          4
+        ],
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "query_count": 3,
+        "eval_long_edge": 518,
+        "time_budgets_seconds": [
+          0.5,
+          1.0,
+          2.0
+        ],
+        "allocator_cap_gib": 6.25,
+        "warmups": 1,
+        "repeats": 3,
+        "precision": "fp32_weights_bf16_aggregator_fp32_heads",
+        "depth_alignment": "one_median_ratio_scale_for_all_queries",
+        "diagnostic": "detail loss at fixed input canvas; not a low-compute method",
+        "detail_long_edge": 224
+      },
+      "timing_scope": "CPU preprocessing once + warmed CPU-tensor-to-GPU-predictions median; excludes model loading, metrics and disk export",
+      "source_sha256": "f1335244ccc91a3369e67d98bfa93c9108f3747e2488fad0ea8eaaf70a3d0590",
+      "memory_implementation": "pinned RobustVGGT fork, all AA outputs until heads, FP32 head taps, depth chunks=1",
+      "model_load_seconds": 19.018695545000128,
+      "attempted_configurations": 3
+    },
+    "courtyard_detail_336": {
+      "status": "completed",
+      "plan_sha256": "d0f04d92b4b3716ec3e6b6da1aef15c91ce0dadb1454089b0d1fe0701da0d1c2",
+      "upstream_commit": "a1dd6310c9447ca6d25cf4efbd5c46fb625d8a58",
+      "weight_revision": "860abec7937da0a4c03c41d3c269c366e82abdf9",
+      "weight_bytes": 5026367224,
+      "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "torch": "2.4.1+cu121",
+      "cuda": "12.1",
+      "allocator_cap_gib": 6.25,
+      "config": {
+        "schema_version": 1,
+        "name": "detail-control-v1",
+        "long_edges": [
+          518
+        ],
+        "view_counts": [
+          4
+        ],
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "query_count": 3,
+        "eval_long_edge": 518,
+        "time_budgets_seconds": [
+          0.5,
+          1.0,
+          2.0
+        ],
+        "allocator_cap_gib": 6.25,
+        "warmups": 1,
+        "repeats": 3,
+        "precision": "fp32_weights_bf16_aggregator_fp32_heads",
+        "depth_alignment": "one_median_ratio_scale_for_all_queries",
+        "diagnostic": "detail loss at fixed input canvas; not a low-compute method",
+        "detail_long_edge": 336
+      },
+      "timing_scope": "CPU preprocessing once + warmed CPU-tensor-to-GPU-predictions median; excludes model loading, metrics and disk export",
+      "source_sha256": "f1335244ccc91a3369e67d98bfa93c9108f3747e2488fad0ea8eaaf70a3d0590",
+      "memory_implementation": "pinned RobustVGGT fork, all AA outputs until heads, FP32 head taps, depth chunks=1",
+      "model_load_seconds": 19.29635806100009,
+      "attempted_configurations": 3
+    }
+  },
+  "pairs": [
+    {
+      "scene": "pipes",
+      "seed": 0,
+      "detail_long_edge": 224,
+      "native_518_absrel": 0.06956499992692235,
+      "low_detail_at_518_absrel": 0.058672057690649086,
+      "native_small_canvas_absrel": 0.15414003693999143,
+      "detail_loss_effect": -0.01089294223627326,
+      "resize_to_518_effect": -0.09546797924934233,
+      "control_row": {
+        "view_ids": [
+          "1",
+          "7",
+          "14",
+          "6"
+        ],
+        "query_ids": [
+          "1",
+          "7",
+          "14"
+        ],
+        "views": 4,
+        "long_edge": 518,
+        "seed": 0,
+        "detail_long_edge": 224,
+        "id": "a59fea98cea2",
+        "scene": "pipes",
+        "depth_status": "evaluated",
+        "pose_status": "evaluated",
+        "preprocessing_seconds": 1.3784983409998404,
+        "status": "ok",
+        "runs": [
+          {
+            "seconds": 1.2079721699999482,
+            "peak_allocated_gib": 5.514247894287109,
+            "peak_reserved_gib": 5.775390625
+          },
+          {
+            "seconds": 1.2502701749999687,
+            "peak_allocated_gib": 5.513729095458984,
+            "peak_reserved_gib": 5.904296875
+          },
+          {
+            "seconds": 1.2209179769999992,
+            "peak_allocated_gib": 5.513729095458984,
+            "peak_reserved_gib": 5.904296875
+          }
+        ],
+        "inference_seconds": 1.2209179769999992,
+        "peak_allocated_gib": 5.514247894287109,
+        "pipeline_seconds": 2.5994163179998395,
+        "feasible_time_budgets": [],
+        "pose": {
+          "rotation_mean_deg": 3.4039348114088064,
+          "translation_direction_mean_deg": 22.166521615634988,
+          "degenerate_translation_pairs": 0,
+          "pairs": [
+            {
+              "i": 0,
+              "j": 1,
+              "rotation_deg": 5.054934009882321,
+              "translation_direction_deg": 9.730552550148436
+            },
+            {
+              "i": 0,
+              "j": 2,
+              "rotation_deg": 1.8696917463343996,
+              "translation_direction_deg": 52.72563115596829
+            },
+            {
+              "i": 1,
+              "j": 2,
+              "rotation_deg": 3.2871786780096985,
+              "translation_direction_deg": 4.043381140788238
+            }
+          ]
+        },
+        "depth": {
+          "shared_scale": 2.343189706236143,
+          "abs_rel": 0.058672057690649086,
+          "delta_1_25": 0.9592870122624948,
+          "queries": [
+            {
+              "abs_rel": 0.029550830454577723,
+              "delta_1_25": 0.997030526190759,
+              "valid_pixels": 16838
+            },
+            {
+              "abs_rel": 0.08893694216674768,
+              "delta_1_25": 0.9450783378746594,
+              "valid_pixels": 23488
+            },
+            {
+              "abs_rel": 0.05752840045062186,
+              "delta_1_25": 0.9357521727220659,
+              "valid_pixels": 40157
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scene": "pipes",
+      "seed": 1,
+      "detail_long_edge": 224,
+      "native_518_absrel": 0.06029827030366167,
+      "low_detail_at_518_absrel": 0.07915481773460144,
+      "native_small_canvas_absrel": 0.36853262571233375,
+      "detail_loss_effect": 0.018856547430939764,
+      "resize_to_518_effect": -0.2893778079777323,
+      "control_row": {
+        "view_ids": [
+          "1",
+          "7",
+          "14",
+          "4"
+        ],
+        "query_ids": [
+          "1",
+          "7",
+          "14"
+        ],
+        "views": 4,
+        "long_edge": 518,
+        "seed": 1,
+        "detail_long_edge": 224,
+        "id": "48fd0725b073",
+        "scene": "pipes",
+        "depth_status": "evaluated",
+        "pose_status": "evaluated",
+        "preprocessing_seconds": 1.4293139999999767,
+        "status": "ok",
+        "runs": [
+          {
+            "seconds": 1.2561380070001178,
+            "peak_allocated_gib": 5.514247894287109,
+            "peak_reserved_gib": 5.775390625
+          },
+          {
+            "seconds": 1.276087533000009,
+            "peak_allocated_gib": 5.513729095458984,
+            "peak_reserved_gib": 5.904296875
+          },
+          {
+            "seconds": 1.2090683790002004,
+            "peak_allocated_gib": 5.513729095458984,
+            "peak_reserved_gib": 5.904296875
+          }
+        ],
+        "inference_seconds": 1.2561380070001178,
+        "peak_allocated_gib": 5.514247894287109,
+        "pipeline_seconds": 2.6854520070000945,
+        "feasible_time_budgets": [],
+        "pose": {
+          "rotation_mean_deg": 2.3502209871077353,
+          "translation_direction_mean_deg": 22.716219133765463,
+          "degenerate_translation_pairs": 0,
+          "pairs": [
+            {
+              "i": 0,
+              "j": 1,
+              "rotation_deg": 2.7661682314675793,
+              "translation_direction_deg": 9.278120973251045
+            },
+            {
+              "i": 0,
+              "j": 2,
+              "rotation_deg": 3.141319804364426,
+              "translation_direction_deg": 54.060803180267065
+            },
+            {
+              "i": 1,
+              "j": 2,
+              "rotation_deg": 1.143174925491201,
+              "translation_direction_deg": 4.809733247778279
+            }
+          ]
+        },
+        "depth": {
+          "shared_scale": 2.7588661955296057,
+          "abs_rel": 0.07915481773460144,
+          "delta_1_25": 0.960679239307528,
+          "queries": [
+            {
+              "abs_rel": 0.04204647147640026,
+              "delta_1_25": 0.9975650314764224,
+              "valid_pixels": 16838
+            },
+            {
+              "abs_rel": 0.09980152948481612,
+              "delta_1_25": 0.9532527247956403,
+              "valid_pixels": 23488
+            },
+            {
+              "abs_rel": 0.09561645224258791,
+              "delta_1_25": 0.9312199616505217,
+              "valid_pixels": 40157
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scene": "pipes",
+      "seed": 2,
+      "detail_long_edge": 224,
+      "native_518_absrel": 0.04240580306005167,
+      "low_detail_at_518_absrel": 0.06680082143705364,
+      "native_small_canvas_absrel": 0.2623006479621031,
+      "detail_loss_effect": 0.02439501837700197,
+      "resize_to_518_effect": -0.1954998265250495,
+      "control_row": {
+        "view_ids": [
+          "1",
+          "7",
+          "14",
+          "5"
+        ],
+        "query_ids": [
+          "1",
+          "7",
+          "14"
+        ],
+        "views": 4,
+        "long_edge": 518,
+        "seed": 2,
+        "detail_long_edge": 224,
+        "id": "6f7b48c18086",
+        "scene": "pipes",
+        "depth_status": "evaluated",
+        "pose_status": "evaluated",
+        "preprocessing_seconds": 1.4156728479999856,
+        "status": "ok",
+        "runs": [
+          {
+            "seconds": 1.233764070999996,
+            "peak_allocated_gib": 5.514247894287109,
+            "peak_reserved_gib": 5.775390625
+          },
+          {
+            "seconds": 1.2360544999999092,
+            "peak_allocated_gib": 5.513729095458984,
+            "peak_reserved_gib": 5.904296875
+          },
+          {
+            "seconds": 1.1799106620001112,
+            "peak_allocated_gib": 5.513729095458984,
+            "peak_reserved_gib": 5.904296875
+          }
+        ],
+        "inference_seconds": 1.233764070999996,
+        "peak_allocated_gib": 5.514247894287109,
+        "pipeline_seconds": 2.6494369189999816,
+        "feasible_time_budgets": [],
+        "pose": {
+          "rotation_mean_deg": 1.6866173132181401,
+          "translation_direction_mean_deg": 22.811153034474568,
+          "degenerate_translation_pairs": 0,
+          "pairs": [
+            {
+              "i": 0,
+              "j": 1,
+              "rotation_deg": 2.2283970652001015,
+              "translation_direction_deg": 9.789920910534981
+            },
+            {
+              "i": 0,
+              "j": 2,
+              "rotation_deg": 2.0534766614222684,
+              "translation_direction_deg": 53.44943164474821
+            },
+            {
+              "i": 1,
+              "j": 2,
+              "rotation_deg": 0.77797821303205,
+              "translation_direction_deg": 5.194106548140517
+            }
+          ]
+        },
+        "depth": {
+          "shared_scale": 2.8311575039235795,
+          "abs_rel": 0.06680082143705364,
+          "delta_1_25": 0.9640962960985401,
+          "queries": [
+            {
+              "abs_rel": 0.03992219573309545,
+              "delta_1_25": 0.9972680840954983,
+              "valid_pixels": 16838
+            },
+            {
+              "abs_rel": 0.08827586764717264,
+              "delta_1_25": 0.9544873978201635,
+              "valid_pixels": 23488
+            },
+            {
+              "abs_rel": 0.07220440093089282,
+              "delta_1_25": 0.9405334063799586,
+              "valid_pixels": 40157
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scene": "pipes",
+      "seed": 0,
+      "detail_long_edge": 336,
+      "native_518_absrel": 0.06956499992692235,
+      "low_detail_at_518_absrel": 0.04741995642310535,
+      "native_small_canvas_absrel": 0.0861492958742882,
+      "detail_loss_effect": -0.022145043503816998,
+      "resize_to_518_effect": -0.03872933945118285,
+      "control_row": {
+        "view_ids": [
+          "1",
+          "7",
+          "14",
+          "6"
+        ],
+        "query_ids": [
+          "1",
+          "7",
+          "14"
+        ],
+        "views": 4,
+        "long_edge": 518,
+        "seed": 0,
+        "detail_long_edge": 336,
+        "id": "ab7eb1082f3e",
+        "scene": "pipes",
+        "depth_status": "evaluated",
+        "pose_status": "evaluated",
+        "preprocessing_seconds": 1.4450531350000801,
+        "status": "ok",
+        "runs": [
+          {
+            "seconds": 1.2247413770001003,
+            "peak_allocated_gib": 5.514247894287109,
+            "peak_reserved_gib": 5.775390625
+          },
+          {
+            "seconds": 1.2403280749999794,
+            "peak_allocated_gib": 5.513729095458984,
+            "peak_reserved_gib": 5.904296875
+          },
+          {
+            "seconds": 1.2282992489999742,
+            "peak_allocated_gib": 5.513729095458984,
+            "peak_reserved_gib": 5.904296875
+          }
+        ],
+        "inference_seconds": 1.2282992489999742,
+        "peak_allocated_gib": 5.514247894287109,
+        "pipeline_seconds": 2.6733523840000544,
+        "feasible_time_budgets": [],
+        "pose": {
+          "rotation_mean_deg": 1.7806918921680754,
+          "translation_direction_mean_deg": 2.028541056606323,
+          "degenerate_translation_pairs": 0,
+          "pairs": [
+            {
+              "i": 0,
+              "j": 1,
+              "rotation_deg": 1.3448290602572335,
+              "translation_direction_deg": 0.6660218526281323
+            },
+            {
+              "i": 0,
+              "j": 2,
+              "rotation_deg": 1.6519359824143742,
+              "translation_direction_deg": 3.757031599945921
+            },
+            {
+              "i": 1,
+              "j": 2,
+              "rotation_deg": 2.345310633832619,
+              "translation_direction_deg": 1.6625697172449152
+            }
+          ]
+        },
+        "depth": {
+          "shared_scale": 2.892270080156671,
+          "abs_rel": 0.04741995642310535,
+          "delta_1_25": 0.9877287986875034,
+          "queries": [
+            {
+              "abs_rel": 0.020110284287313217,
+              "delta_1_25": 0.9999406105238152,
+              "valid_pixels": 16838
+            },
+            {
+              "abs_rel": 0.08026180224249813,
+              "delta_1_25": 0.9637687329700273,
+              "valid_pixels": 23488
+            },
+            {
+              "abs_rel": 0.04188778273950469,
+              "delta_1_25": 0.9994770525686679,
+              "valid_pixels": 40157
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scene": "pipes",
+      "seed": 1,
+      "detail_long_edge": 336,
+      "native_518_absrel": 0.06029827030366167,
+      "low_detail_at_518_absrel": 0.034816353118824764,
+      "native_small_canvas_absrel": 0.14516210132814275,
+      "detail_loss_effect": -0.02548191718483691,
+      "resize_to_518_effect": -0.11034574820931799,
+      "control_row": {
+        "view_ids": [
+          "1",
+          "7",
+          "14",
+          "4"
+        ],
+        "query_ids": [
+          "1",
+          "7",
+          "14"
+        ],
+        "views": 4,
+        "long_edge": 518,
+        "seed": 1,
+        "detail_long_edge": 336,
+        "id": "314f6230cd52",
+        "scene": "pipes",
+        "depth_status": "evaluated",
+        "pose_status": "evaluated",
+        "preprocessing_seconds": 1.5898201790000712,
+        "status": "ok",
+        "runs": [
+          {
+            "seconds": 1.3374254909999763,
+            "peak_allocated_gib": 5.514247894287109,
+            "peak_reserved_gib": 5.775390625
+          },
+          {
+            "seconds": 1.2592075869999917,
+            "peak_allocated_gib": 5.513729095458984,
+            "peak_reserved_gib": 5.904296875
+          },
+          {
+            "seconds": 1.2368751649999012,
+            "peak_allocated_gib": 5.513729095458984,
+            "peak_reserved_gib": 5.904296875
+          }
+        ],
+        "inference_seconds": 1.2592075869999917,
+        "peak_allocated_gib": 5.514247894287109,
+        "pipeline_seconds": 2.849027766000063,
+        "feasible_time_budgets": [],
+        "pose": {
+          "rotation_mean_deg": 1.4659705698292835,
+          "translation_direction_mean_deg": 4.165852278089462,
+          "degenerate_translation_pairs": 0,
+          "pairs": [
+            {
+              "i": 0,
+              "j": 1,
+              "rotation_deg": 2.002387450041152,
+              "translation_direction_deg": 1.5489418572077691
+            },
+            {
+              "i": 0,
+              "j": 2,
+              "rotation_deg": 0.48644377420378093,
+              "translation_direction_deg": 9.206690855717671
+            },
+            {
+              "i": 1,
+              "j": 2,
+              "rotation_deg": 1.9090804852429177,
+              "translation_direction_deg": 1.7419241213429453
+            }
+          ]
+        },
+        "depth": {
+          "shared_scale": 3.275644663303388,
+          "abs_rel": 0.034816353118824764,
+          "delta_1_25": 0.9871710594794804,
+          "queries": [
+            {
+              "abs_rel": 0.02675693135013683,
+              "delta_1_25": 0.9998812210476303,
+              "valid_pixels": 16838
+            },
+            {
+              "abs_rel": 0.0558732818440056,
+              "delta_1_25": 0.9633004087193461,
+              "valid_pixels": 23488
+            },
+            {
+              "abs_rel": 0.021818846162331856,
+              "delta_1_25": 0.9983315486714645,
+              "valid_pixels": 40157
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scene": "pipes",
+      "seed": 2,
+      "detail_long_edge": 336,
+      "native_518_absrel": 0.04240580306005167,
+      "low_detail_at_518_absrel": 0.03260964116143531,
+      "native_small_canvas_absrel": 0.12011276204105736,
+      "detail_loss_effect": -0.00979616189861636,
+      "resize_to_518_effect": -0.08750312087962206,
+      "control_row": {
+        "view_ids": [
+          "1",
+          "7",
+          "14",
+          "5"
+        ],
+        "query_ids": [
+          "1",
+          "7",
+          "14"
+        ],
+        "views": 4,
+        "long_edge": 518,
+        "seed": 2,
+        "detail_long_edge": 336,
+        "id": "ac2b9cf71de0",
+        "scene": "pipes",
+        "depth_status": "evaluated",
+        "pose_status": "evaluated",
+        "preprocessing_seconds": 1.4035557140000492,
+        "status": "ok",
+        "runs": [
+          {
+            "seconds": 1.2713671799999702,
+            "peak_allocated_gib": 5.514247894287109,
+            "peak_reserved_gib": 5.775390625
+          },
+          {
+            "seconds": 1.2470065439999871,
+            "peak_allocated_gib": 5.513729095458984,
+            "peak_reserved_gib": 5.904296875
+          },
+          {
+            "seconds": 1.1967924030000177,
+            "peak_allocated_gib": 5.513729095458984,
+            "peak_reserved_gib": 5.904296875
+          }
+        ],
+        "inference_seconds": 1.2470065439999871,
+        "peak_allocated_gib": 5.514247894287109,
+        "pipeline_seconds": 2.6505622580000363,
+        "feasible_time_budgets": [],
+        "pose": {
+          "rotation_mean_deg": 1.4953590216730506,
+          "translation_direction_mean_deg": 4.713731361628793,
+          "degenerate_translation_pairs": 0,
+          "pairs": [
+            {
+              "i": 0,
+              "j": 1,
+              "rotation_deg": 2.0620628847541522,
+              "translation_direction_deg": 1.3664835875429162
+            },
+            {
+              "i": 0,
+              "j": 2,
+              "rotation_deg": 0.18552626607920158,
+              "translation_direction_deg": 11.280812478442783
+            },
+            {
+              "i": 1,
+              "j": 2,
+              "rotation_deg": 2.238487914185798,
+              "translation_direction_deg": 1.4938980189006783
+            }
+          ]
+        },
+        "depth": {
+          "shared_scale": 3.3166217895664163,
+          "abs_rel": 0.03260964116143531,
+          "delta_1_25": 0.9869793385226102,
+          "queries": [
+            {
+              "abs_rel": 0.025168984797863832,
+              "delta_1_25": 0.9998812210476303,
+              "valid_pixels": 16838
+            },
+            {
+              "abs_rel": 0.05182266683679836,
+              "delta_1_25": 0.962874659400545,
+              "valid_pixels": 23488
+            },
+            {
+              "abs_rel": 0.020837271849643735,
+              "delta_1_25": 0.9981821351196554,
+              "valid_pixels": 40157
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scene": "courtyard",
+      "seed": 0,
+      "detail_long_edge": 224,
+      "native_518_absrel": 0.07287125666411846,
+      "low_detail_at_518_absrel": 0.11705726299919544,
+      "native_small_canvas_absrel": 0.4860361652635575,
+      "detail_loss_effect": 0.04418600633507698,
+      "resize_to_518_effect": -0.36897890226436203,
+      "control_row": {
+        "view_ids": [
+          "1",
+          "19",
+          "38",
+          "17"
+        ],
+        "query_ids": [
+          "1",
+          "19",
+          "38"
+        ],
+        "views": 4,
+        "long_edge": 518,
+        "seed": 0,
+        "detail_long_edge": 224,
+        "id": "ea5f64fe14a0",
+        "scene": "courtyard",
+        "depth_status": "evaluated",
+        "pose_status": "evaluated",
+        "preprocessing_seconds": 1.8028779549999854,
+        "status": "ok",
+        "runs": [
+          {
+            "seconds": 1.3599341010001353,
+            "peak_allocated_gib": 5.514247894287109,
+            "peak_reserved_gib": 5.775390625
+          },
+          {
+            "seconds": 1.3083266389999153,
+            "peak_allocated_gib": 5.513729095458984,
+            "peak_reserved_gib": 5.904296875
+          },
+          {
+            "seconds": 1.3340423950000968,
+            "peak_allocated_gib": 5.513729095458984,
+            "peak_reserved_gib": 5.904296875
+          }
+        ],
+        "inference_seconds": 1.3340423950000968,
+        "peak_allocated_gib": 5.514247894287109,
+        "pipeline_seconds": 3.136920350000082,
+        "feasible_time_budgets": [],
+        "pose": {
+          "rotation_mean_deg": 6.692291735468619,
+          "translation_direction_mean_deg": 33.3115349049531,
+          "degenerate_translation_pairs": 0,
+          "pairs": [
+            {
+              "i": 0,
+              "j": 1,
+              "rotation_deg": 9.386690580934912,
+              "translation_direction_deg": 79.56129170285898
+            },
+            {
+              "i": 0,
+              "j": 2,
+              "rotation_deg": 0.8789032249378151,
+              "translation_direction_deg": 4.353389004651443
+            },
+            {
+              "i": 1,
+              "j": 2,
+              "rotation_deg": 9.811281400533131,
+              "translation_direction_deg": 16.019924007348873
+            }
+          ]
+        },
+        "depth": {
+          "shared_scale": 10.255179945734714,
+          "abs_rel": 0.11705726299919544,
+          "delta_1_25": 0.8109578242248365,
+          "queries": [
+            {
+              "abs_rel": 0.30976574606333,
+              "delta_1_25": 0.4346969187136471,
+              "valid_pixels": 20803
+            },
+            {
+              "abs_rel": 0.021688037511154466,
+              "delta_1_25": 0.9988779969292547,
+              "valid_pixels": 16934
+            },
+            {
+              "abs_rel": 0.01971800542310185,
+              "delta_1_25": 0.9992985570316079,
+              "valid_pixels": 69856
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scene": "courtyard",
+      "seed": 1,
+      "detail_long_edge": 224,
+      "native_518_absrel": 0.07546385131179283,
+      "low_detail_at_518_absrel": 0.1282079166804846,
+      "native_small_canvas_absrel": 0.47803683527370056,
+      "detail_loss_effect": 0.052744065368691764,
+      "resize_to_518_effect": -0.34982891859321597,
+      "control_row": {
+        "view_ids": [
+          "1",
+          "19",
+          "38",
+          "8"
+        ],
+        "query_ids": [
+          "1",
+          "19",
+          "38"
+        ],
+        "views": 4,
+        "long_edge": 518,
+        "seed": 1,
+        "detail_long_edge": 224,
+        "id": "654c6417b00f",
+        "scene": "courtyard",
+        "depth_status": "evaluated",
+        "pose_status": "evaluated",
+        "preprocessing_seconds": 1.6360295380000025,
+        "status": "ok",
+        "runs": [
+          {
+            "seconds": 1.2858289109999532,
+            "peak_allocated_gib": 5.514247894287109,
+            "peak_reserved_gib": 5.775390625
+          },
+          {
+            "seconds": 1.2806483580000076,
+            "peak_allocated_gib": 5.513729095458984,
+            "peak_reserved_gib": 5.904296875
+          },
+          {
+            "seconds": 1.2695791349999581,
+            "peak_allocated_gib": 5.513729095458984,
+            "peak_reserved_gib": 5.904296875
+          }
+        ],
+        "inference_seconds": 1.2806483580000076,
+        "peak_allocated_gib": 5.514247894287109,
+        "pipeline_seconds": 2.91667789600001,
+        "feasible_time_budgets": [],
+        "pose": {
+          "rotation_mean_deg": 8.177975673890055,
+          "translation_direction_mean_deg": 29.918506036911783,
+          "degenerate_translation_pairs": 0,
+          "pairs": [
+            {
+              "i": 0,
+              "j": 1,
+              "rotation_deg": 11.170922417867509,
+              "translation_direction_deg": 77.15490160666563
+            },
+            {
+              "i": 0,
+              "j": 2,
+              "rotation_deg": 1.80666384897599,
+              "translation_direction_deg": 4.471230984072312
+            },
+            {
+              "i": 1,
+              "j": 2,
+              "rotation_deg": 11.556340754826667,
+              "translation_direction_deg": 8.129385519997408
+            }
+          ]
+        },
+        "depth": {
+          "shared_scale": 8.79179950286415,
+          "abs_rel": 0.1282079166804846,
+          "delta_1_25": 0.6851947449121841,
+          "queries": [
+            {
+              "abs_rel": 0.3112672279438728,
+              "delta_1_25": 0.06167379704850262,
+              "valid_pixels": 20803
+            },
+            {
+              "abs_rel": 0.04878258965110475,
+              "delta_1_25": 0.9946261958190622,
+              "valid_pixels": 16934
+            },
+            {
+              "abs_rel": 0.024573932446476238,
+              "delta_1_25": 0.9992842418689877,
+              "valid_pixels": 69856
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scene": "courtyard",
+      "seed": 2,
+      "detail_long_edge": 224,
+      "native_518_absrel": 0.04176184504292559,
+      "low_detail_at_518_absrel": 0.07361994482842696,
+      "native_small_canvas_absrel": 0.35227687427670173,
+      "detail_loss_effect": 0.031858099785501366,
+      "resize_to_518_effect": -0.2786569294482748,
+      "control_row": {
+        "view_ids": [
+          "1",
+          "19",
+          "38",
+          "25"
+        ],
+        "query_ids": [
+          "1",
+          "19",
+          "38"
+        ],
+        "views": 4,
+        "long_edge": 518,
+        "seed": 2,
+        "detail_long_edge": 224,
+        "id": "962fa5a8c1f6",
+        "scene": "courtyard",
+        "depth_status": "evaluated",
+        "pose_status": "evaluated",
+        "preprocessing_seconds": 1.42585608100012,
+        "status": "ok",
+        "runs": [
+          {
+            "seconds": 1.2177172090000568,
+            "peak_allocated_gib": 5.514247894287109,
+            "peak_reserved_gib": 5.775390625
+          },
+          {
+            "seconds": 1.2278281310000239,
+            "peak_allocated_gib": 5.513729095458984,
+            "peak_reserved_gib": 5.904296875
+          },
+          {
+            "seconds": 1.2101556799998434,
+            "peak_allocated_gib": 5.513729095458984,
+            "peak_reserved_gib": 5.904296875
+          }
+        ],
+        "inference_seconds": 1.2177172090000568,
+        "peak_allocated_gib": 5.514247894287109,
+        "pipeline_seconds": 2.6435732900001767,
+        "feasible_time_budgets": [],
+        "pose": {
+          "rotation_mean_deg": 11.56452949453186,
+          "translation_direction_mean_deg": 29.968499939914526,
+          "degenerate_translation_pairs": 0,
+          "pairs": [
+            {
+              "i": 0,
+              "j": 1,
+              "rotation_deg": 16.11042631788241,
+              "translation_direction_deg": 70.15178813674426
+            },
+            {
+              "i": 0,
+              "j": 2,
+              "rotation_deg": 1.7235796750260404,
+              "translation_direction_deg": 2.8446375486917703
+            },
+            {
+              "i": 1,
+              "j": 2,
+              "rotation_deg": 16.859582490687128,
+              "translation_direction_deg": 16.90907413430756
+            }
+          ]
+        },
+        "depth": {
+          "shared_scale": 9.259980406674945,
+          "abs_rel": 0.07361994482842696,
+          "delta_1_25": 0.9942522555010326,
+          "queries": [
+            {
+              "abs_rel": 0.1730567123498475,
+              "delta_1_25": 0.9880786425034851,
+              "valid_pixels": 20803
+            },
+            {
+              "abs_rel": 0.02400751087525392,
+              "delta_1_25": 0.9953938821306247,
+              "valid_pixels": 16934
+            },
+            {
+              "abs_rel": 0.023795611260179463,
+              "delta_1_25": 0.9992842418689877,
+              "valid_pixels": 69856
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scene": "courtyard",
+      "seed": 0,
+      "detail_long_edge": 336,
+      "native_518_absrel": 0.07287125666411846,
+      "low_detail_at_518_absrel": 0.051806710577976645,
+      "native_small_canvas_absrel": 0.13144720484253372,
+      "detail_loss_effect": -0.02106454608614182,
+      "resize_to_518_effect": -0.07964049426455708,
+      "control_row": {
+        "view_ids": [
+          "1",
+          "19",
+          "38",
+          "17"
+        ],
+        "query_ids": [
+          "1",
+          "19",
+          "38"
+        ],
+        "views": 4,
+        "long_edge": 518,
+        "seed": 0,
+        "detail_long_edge": 336,
+        "id": "9ac53eced116",
+        "scene": "courtyard",
+        "depth_status": "evaluated",
+        "pose_status": "evaluated",
+        "preprocessing_seconds": 1.6336108990001321,
+        "status": "ok",
+        "runs": [
+          {
+            "seconds": 1.2183566799999426,
+            "peak_allocated_gib": 5.514247894287109,
+            "peak_reserved_gib": 5.775390625
+          },
+          {
+            "seconds": 1.2115018889999192,
+            "peak_allocated_gib": 5.513729095458984,
+            "peak_reserved_gib": 5.904296875
+          },
+          {
+            "seconds": 1.188059646000056,
+            "peak_allocated_gib": 5.513729095458984,
+            "peak_reserved_gib": 5.904296875
+          }
+        ],
+        "inference_seconds": 1.2115018889999192,
+        "peak_allocated_gib": 5.514247894287109,
+        "pipeline_seconds": 2.8451127880000513,
+        "feasible_time_budgets": [],
+        "pose": {
+          "rotation_mean_deg": 8.081815619076556,
+          "translation_direction_mean_deg": 26.62046868235798,
+          "degenerate_translation_pairs": 0,
+          "pairs": [
+            {
+              "i": 0,
+              "j": 1,
+              "rotation_deg": 11.503131665819396,
+              "translation_direction_deg": 65.06224115671077
+            },
+            {
+              "i": 0,
+              "j": 2,
+              "rotation_deg": 1.5609344586314253,
+              "translation_direction_deg": 0.8022127523418774
+            },
+            {
+              "i": 1,
+              "j": 2,
+              "rotation_deg": 11.181380732778845,
+              "translation_direction_deg": 13.996952138021301
+            }
+          ]
+        },
+        "depth": {
+          "shared_scale": 11.19175901210866,
+          "abs_rel": 0.051806710577976645,
+          "delta_1_25": 0.9986245041766809,
+          "queries": [
+            {
+              "abs_rel": 0.10908740509134586,
+              "delta_1_25": 0.9975484305148296,
+              "valid_pixels": 20803
+            },
+            {
+              "abs_rel": 0.033091857525176634,
+              "delta_1_25": 0.9990551553088461,
+              "valid_pixels": 16934
+            },
+            {
+              "abs_rel": 0.013240869117407442,
+              "delta_1_25": 0.9992699267063674,
+              "valid_pixels": 69856
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scene": "courtyard",
+      "seed": 1,
+      "detail_long_edge": 336,
+      "native_518_absrel": 0.07546385131179283,
+      "low_detail_at_518_absrel": 0.07382728729659666,
+      "native_small_canvas_absrel": 0.13572678629966597,
+      "detail_loss_effect": -0.0016365640151961708,
+      "resize_to_518_effect": -0.06189949900306932,
+      "control_row": {
+        "view_ids": [
+          "1",
+          "19",
+          "38",
+          "8"
+        ],
+        "query_ids": [
+          "1",
+          "19",
+          "38"
+        ],
+        "views": 4,
+        "long_edge": 518,
+        "seed": 1,
+        "detail_long_edge": 336,
+        "id": "2b0c3b21290f",
+        "scene": "courtyard",
+        "depth_status": "evaluated",
+        "pose_status": "evaluated",
+        "preprocessing_seconds": 1.5936250170000221,
+        "status": "ok",
+        "runs": [
+          {
+            "seconds": 1.212206950000109,
+            "peak_allocated_gib": 5.514247894287109,
+            "peak_reserved_gib": 5.775390625
+          },
+          {
+            "seconds": 1.2728968499998246,
+            "peak_allocated_gib": 5.513729095458984,
+            "peak_reserved_gib": 5.904296875
+          },
+          {
+            "seconds": 1.193044400999952,
+            "peak_allocated_gib": 5.513729095458984,
+            "peak_reserved_gib": 5.904296875
+          }
+        ],
+        "inference_seconds": 1.212206950000109,
+        "peak_allocated_gib": 5.514247894287109,
+        "pipeline_seconds": 2.805831967000131,
+        "feasible_time_budgets": [],
+        "pose": {
+          "rotation_mean_deg": 4.286029443923931,
+          "translation_direction_mean_deg": 22.993650264965595,
+          "degenerate_translation_pairs": 0,
+          "pairs": [
+            {
+              "i": 0,
+              "j": 1,
+              "rotation_deg": 5.6146258144285275,
+              "translation_direction_deg": 62.56909938547056
+            },
+            {
+              "i": 0,
+              "j": 2,
+              "rotation_deg": 1.4023769419166074,
+              "translation_direction_deg": 1.1294572397307658
+            },
+            {
+              "i": 1,
+              "j": 2,
+              "rotation_deg": 5.841085575426658,
+              "translation_direction_deg": 5.282394169695458
+            }
+          ]
+        },
+        "depth": {
+          "shared_scale": 8.971990204816967,
+          "abs_rel": 0.07382728729659666,
+          "delta_1_25": 0.998737623171075,
+          "queries": [
+            {
+              "abs_rel": 0.10082198037747558,
+              "delta_1_25": 0.9994231601211364,
+              "valid_pixels": 20803
+            },
+            {
+              "abs_rel": 0.10450583712792838,
+              "delta_1_25": 0.9975197826857211,
+              "valid_pixels": 16934
+            },
+            {
+              "abs_rel": 0.016154044384386015,
+              "delta_1_25": 0.9992699267063674,
+              "valid_pixels": 69856
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scene": "courtyard",
+      "seed": 2,
+      "detail_long_edge": 336,
+      "native_518_absrel": 0.04176184504292559,
+      "low_detail_at_518_absrel": 0.041259484682751306,
+      "native_small_canvas_absrel": 0.06073925054810392,
+      "detail_loss_effect": -0.0005023603601742865,
+      "resize_to_518_effect": -0.019479765865352612,
+      "control_row": {
+        "view_ids": [
+          "1",
+          "19",
+          "38",
+          "25"
+        ],
+        "query_ids": [
+          "1",
+          "19",
+          "38"
+        ],
+        "views": 4,
+        "long_edge": 518,
+        "seed": 2,
+        "detail_long_edge": 336,
+        "id": "a771010189b3",
+        "scene": "courtyard",
+        "depth_status": "evaluated",
+        "pose_status": "evaluated",
+        "preprocessing_seconds": 1.5655123180001738,
+        "status": "ok",
+        "runs": [
+          {
+            "seconds": 1.2586951099999624,
+            "peak_allocated_gib": 5.514247894287109,
+            "peak_reserved_gib": 5.775390625
+          },
+          {
+            "seconds": 1.2339776130002065,
+            "peak_allocated_gib": 5.513729095458984,
+            "peak_reserved_gib": 5.904296875
+          },
+          {
+            "seconds": 1.1630641920000926,
+            "peak_allocated_gib": 5.513729095458984,
+            "peak_reserved_gib": 5.904296875
+          }
+        ],
+        "inference_seconds": 1.2339776130002065,
+        "peak_allocated_gib": 5.514247894287109,
+        "pipeline_seconds": 2.7994899310003802,
+        "feasible_time_budgets": [],
+        "pose": {
+          "rotation_mean_deg": 4.562122790601491,
+          "translation_direction_mean_deg": 24.12951672142479,
+          "degenerate_translation_pairs": 0,
+          "pairs": [
+            {
+              "i": 0,
+              "j": 1,
+              "rotation_deg": 6.447670235999579,
+              "translation_direction_deg": 60.629766989372165
+            },
+            {
+              "i": 0,
+              "j": 2,
+              "rotation_deg": 1.109243931614958,
+              "translation_direction_deg": 1.151939718243992
+            },
+            {
+              "i": 1,
+              "j": 2,
+              "rotation_deg": 6.129454204189939,
+              "translation_direction_deg": 10.6068434566582
+            }
+          ]
+        },
+        "depth": {
+          "shared_scale": 9.408040331097295,
+          "abs_rel": 0.041259484682751306,
+          "delta_1_25": 0.9990694964813667,
+          "queries": [
+            {
+              "abs_rel": 0.034528635737078456,
+              "delta_1_25": 0.9989424602220833,
+              "valid_pixels": 20803
+            },
+            {
+              "abs_rel": 0.07512103259911922,
+              "delta_1_25": 0.998996102515649,
+              "valid_pixels": 16934
+            },
+            {
+              "abs_rel": 0.014128785712056257,
+              "delta_1_25": 0.9992699267063674,
+              "valid_pixels": 69856
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

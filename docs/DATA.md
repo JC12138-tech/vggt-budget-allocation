@@ -1,51 +1,65 @@
 # Data and evaluation coordinates
 
-Primary sources: [ETH3D datasets](https://www.eth3d.net/datasets), [official documentation](https://www.eth3d.net/documentation).
+2026-12-01: the same verified query GT and calibration now support [common-query 3D Chamfer evaluation](CHAMFER_PROTOCOL.md). All valid common-grid pixels are unprojected; no full-scene GT surface was added. The original depth sampling/alignment rules below remain unchanged.
 
-## First stage: undistorted RGB + camera truth
+Sources: [ETH3D datasets](https://www.eth3d.net/datasets), [official documentation](https://www.eth3d.net/documentation), [official depth creation](https://github.com/ETH3D/dataset-pipeline/blob/master/src/exe/ground_truth_creator.cc).
 
-Download a **high-res training** scene's `_dslr_undistorted.7z`, starting with `pipes`, and extract under `data/eth3d/`. The importer accepts PINHOLE/SIMPLE_PINHOLE cameras and checks RGB/calibration dimensions.
+## Reproduce data preparation
 
-Locate `cameras.txt` and `images.txt` in the extracted archive. Choose the image root so each NAME in `images.txt` resolves relative to it. The paths below are explicit placeholders for the actual archive layout:
+Install the data extra in your own environment: `python -m pip install -e '.[data]'`.
+On the existing WSL machine use `PYTHONPATH=.linux-deps:.data-deps`; the conda environment is unchanged.
 
 ```bash
-python -m vggt_budget import-eth3d \
-  --scene pipes \
-  --cameras data/eth3d/pipes/PATH_TO_CALIBRATION/cameras.txt \
-  --images-txt data/eth3d/pipes/PATH_TO_CALIBRATION/images.txt \
-  --image-root data/eth3d/pipes/PATH_TO_IMAGE_ROOT \
-  --output data/manifests/pipes.json
-python -m vggt_budget plan --manifest data/manifests/pipes.json --config configs/pilot.json --output outputs/plans/pipes.json
-python -m vggt_budget run --plan outputs/plans/pipes.json --output outputs/pipes-first-check --limit 1
+python scripts/fetch_eth3d.py --scenes pipes courtyard
+python scripts/prepare_eth3d.py --scenes pipes courtyard
+python -m vggt_budget plan --manifest data/manifests/pipes.json --config configs/pilot.json --output outputs/plans/pipes-pilot-v1.json
+python -m vggt_budget run --plan outputs/plans/pipes-pilot-v1.json --output outputs/pilot_v1/pipes
 ```
 
-The archive layout has not yet been validated locally, so it is not guessed here. The importer selects three evenly indexed starting query views; inspect/freeze them during development before comparisons. Synthetic COLMAP tests are included; real ETH3D integration remains a milestone.
+Repeat the last two commands with `courtyard`. Always choose a fresh run output directory. The downloader records URL, bytes and a locally computed SHA256; this is a transfer record, not a provider-authenticated checksum. Completed downloads/extractions are reused.
 
-## Depth alignment gate
+The verified official archive layout is preserved separately for each archive:
 
-**Official `_depth.7z` files match distorted original RGB, not the pre-undistorted photos.** Their `.JPG` filenames contain raw float32 row-major depth, not JPEG pixels; infinity means invalid depth. Do not pair them directly with undistorted RGB. [Official explanation](https://www.eth3d.net/documentation)
-
-Before evaluating depth, render scans/occlusion geometry into undistorted cameras or perform validated distortion-aware reprojection. Preserve invalid/occluded regions and check correspondences and camera conventions. Renaming or resizing is insufficient.
-
-The importer therefore enables camera GT only. The runner supports a query's **already aligned, native RGB-sized** `.npy` depth if its manifest explicitly contains:
-
-```json
-{
-  "depth_npy": "/absolute/local/path/to/aligned_depth.npy",
-  "depth_alignment_verified": true
-}
+```text
+data/eth3d/{scene}/
+  dslr_undistorted/{scene}/dslr_calibration_undistorted/{cameras,images}.txt
+  dslr_undistorted/{scene}/images/dslr_images_undistorted/*.JPG
+  dslr_jpg/{scene}/dslr_calibration_jpg/{cameras,images}.txt
+  dslr_jpg/{scene}/images/dslr_images/*.JPG
+  dslr_depth/{scene}/ground_truth_depth/dslr_images/*.JPG
+  aligned_queries/*.JPG.npy
 ```
 
-Set the flag only after geometric validation. Code checks the declaration and dimensions, but cannot certify a supplied map's actual correctness.
+Pipes has 14 views, with 6220×4141 undistorted RGB and 6048×4032 original RGB/depth. The importer sorts image IDs numerically and selects three evenly indexed query images before observing model quality. Those queries are retained first in all settings; context subsets are nested across counts and shared across resolutions.
 
-## Manifest and evaluation contract
+Courtyard has 38 views and multiple calibrated cameras; its undistorted dimensions vary slightly by camera. Mapping uses each image's actual camera, never a single hard-coded camera or image size. Query IDs are pipes `[1,7,14]` and courtyard `[1,19,38]`.
 
-Manifests are machine-local, ignored by Git and regenerated per machine. Fields: `schema_version`, `scene`, `query_ids`, `views`. Each view has a unique string `id`, absolute `image` path, optional 3×4 world-to-camera `w2c` and native 3×3 `K`. Ground truth is read for evaluation only after model inference.
+## Depth alignment and validation
 
-- The same three query images occur first, in fixed order, in every subset.
-- Relative rotation and translation direction use the same query pairs. Degenerate baselines are counted, not treated as zero error.
-- Native RGB is resized with preserved aspect and white padding; transforms are recorded.
-- Verified depth is evaluated at common native-image coordinates; invalid GT is preserved. One shared scale aligns all query maps, never one scale per image.
-- Query-depth precision is not whole-scene completeness. Scan/occlusion surface evaluation is a separate extension, not implemented here.
+ETH3D's depth `.JPG` files are **raw float32 optical-axis z**, with infinity marking missing data. They match the **distorted** camera. The official generator writes `image_point.z()` at the projected pixel; depth is not Euclidean ray distance. Undistortion preserves the camera pose and hence z.
 
-Datasets, local paths and dense predictions stay out of Git. Share reviewed aggregate records with provenance.
+For each native pinhole pixel center (x+0.5,y+0.5), `vggt_budget/eth3d.py` computes the camera ray, projects it through the original THIN_PRISM_FISHEYE camera using pycolmap, converts back to zero-centered array coordinates, and samples depth by nearest neighbor. It keeps invalid samples and out-of-bounds pixels invalid, with no hole filling or edge clamping. Processing 64 rows at a time bounds CPU memory. Only the three query depths need conversion.
+
+Before declaring a query aligned, preparation checks:
+
+- Distorted and undistorted camera poses agree for **every** image.
+- Original depth byte count and RGB dimensions match calibration.
+- Reprojecting original RGB agrees with the provider's independently generated undistorted RGB (sampled mean absolute difference ≤10/255, a gross-error gate fixed before inference).
+- Mapping rays back gives maximum pixel error ≤0.01.
+- At least 1% of the native map has valid depth.
+
+The numerical records are saved in `data/manifests/{scene}.alignment.json`. Synthetic tests independently check the half-pixel convention and preservation of invalid/out-of-bounds samples. For pipes, RGB MAE is about 1.0/255 and maximum ray roundtrip error is below 0.000001 pixels. This validates coordinates; it does not eliminate dataset scan/calibration errors or depth discontinuity sampling effects.
+
+The same general pycolmap mapping is also used by [NVIDIA DVLT preprocessing](https://github.com/nv-tlabs/dvlt/blob/main/src/dvlt/scripts/preprocess/eth3d/undistort_depth.py). Our implementation is independently written, uses explicit pixel centers, checks source bounds, preserves invalid geometry and validates against RGB. The [COLMAP convention](https://github.com/colmap/colmap/blob/main/src/colmap/sensor/models/thin_prism.h) places the first pixel center at (0.5,0.5).
+
+## Evaluation contract
+
+Manifests contain local absolute paths and are regenerated on each machine. Dense predictions, datasets and manifests stay out of Git. A query's `depth_alignment_verified: true` is written only after the checks above; a manually supplied flag alone cannot certify correctness.
+
+- Camera metrics use the same query pairs, with world-to-camera extrinsics. The oriented diagnostic retains translation sign; v2 AUC separately follows released VGGT's sign-ambiguous convention. Degenerate baselines are counted. See [metric conventions](FORMAL_PROTOCOL.md).
+- RGB is resized directly from the original full-resolution undistorted image, preserving aspect ratio and white-padding to a square.
+- All predictions are sampled at the same native-image coordinates on a common longest-edge-518 evaluation grid. GT uses nearest-neighbor; predictions use bilinear interpolation. The same GT validity mask applies to every configuration.
+- One median GT/prediction scale is shared across all three queries. AbsRel and delta1.25 are computed per query and then averaged equally.
+- These are sparse query-depth and relative-pose metrics, **not whole-scene surface accuracy/completeness**. Surface evaluation remains a separate extension.
+
+Ground truth is used only by the evaluator, never as a model input or test-time selection signal.

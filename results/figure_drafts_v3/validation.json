@@ -1,0 +1,9 @@
+{
+  "source_csv_hashes": "unchanged",
+  "quantitative_labels": "verified against figure_data.json and extracted PDF text",
+  "five_prediction_scores_for_office": "recomputed from saved predictions and agree with recorded Chamfer to rtol 1e-9",
+  "layout": "both figures visually inspected, matched camera and display bounds",
+  "poster_modified": false,
+  "new_inference": false,
+  "scope": "draft figures for user review"
+}

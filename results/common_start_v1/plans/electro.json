@@ -1,0 +1,2593 @@
+{
+  "schema_version": 1,
+  "scene": "electro",
+  "manifest": {
+    "schema_version": 1,
+    "scene": "electro",
+    "dataset": "ETH3D high-res training",
+    "ground_truth": "camera poses and distortion-aware optical-z depth on common query images",
+    "query_ids": [
+      "1",
+      "23",
+      "45"
+    ],
+    "views": [
+      {
+        "id": "1",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9257.JPG",
+        "name": "dslr_images_undistorted/DSC_9257.JPG",
+        "K": [
+          [
+            3404.55,
+            0,
+            3113.61
+          ],
+          [
+            0,
+            3404.11,
+            2060.62
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6198,
+        "height": 4132,
+        "w2c": [
+          [
+            0.5964643667303887,
+            0.8021612713087549,
+            -0.027704765533001108,
+            -6.26678
+          ],
+          [
+            -0.08776211320687849,
+            0.03086955602320951,
+            -0.9956630363714389,
+            -2.92148
+          ],
+          [
+            -0.7978270932391176,
+            0.5963089512352238,
+            0.08881195848740431,
+            3.94991
+          ]
+        ],
+        "depth_npy": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/aligned_queries/DSC_9257.JPG.npy",
+        "depth_alignment_verified": true
+      },
+      {
+        "id": "2",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9258.JPG",
+        "name": "dslr_images_undistorted/DSC_9258.JPG",
+        "K": [
+          [
+            3408.91,
+            0,
+            3115.92
+          ],
+          [
+            0,
+            3408.38,
+            2064.56
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6205,
+        "height": 4134,
+        "w2c": [
+          [
+            0.21264945089770038,
+            0.9767284785911383,
+            -0.027958722108616885,
+            -4.60153
+          ],
+          [
+            -0.08409077750884286,
+            -0.010214070707566414,
+            -0.9964057476236974,
+            -2.89995
+          ],
+          [
+            -0.9735034423004703,
+            0.21423620578375907,
+            0.07996184065236367,
+            4.9496
+          ]
+        ]
+      },
+      {
+        "id": "3",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9259.JPG",
+        "name": "dslr_images_undistorted/DSC_9259.JPG",
+        "K": [
+          [
+            3408.91,
+            0,
+            3115.92
+          ],
+          [
+            0,
+            3408.38,
+            2064.56
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6205,
+        "height": 4134,
+        "w2c": [
+          [
+            0.15888536517850138,
+            0.9870827388206903,
+            -0.020569575939697327,
+            -4.04207
+          ],
+          [
+            -0.08294150893372743,
+            -0.007415733230906607,
+            -0.9965268250260222,
+            -3.01213
+          ],
+          [
+            -0.9838069662428146,
+            0.1600396001709974,
+            0.08069188031776553,
+            4.03232
+          ]
+        ]
+      },
+      {
+        "id": "4",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9260.JPG",
+        "name": "dslr_images_undistorted/DSC_9260.JPG",
+        "K": [
+          [
+            3408.91,
+            0,
+            3115.92
+          ],
+          [
+            0,
+            3408.38,
+            2064.56
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6205,
+        "height": 4134,
+        "w2c": [
+          [
+            -0.19686889132450291,
+            0.9801475144754407,
+            -0.023526357480000648,
+            -2.38348
+          ],
+          [
+            -0.06525738610737963,
+            -0.03704256555729146,
+            -0.9971806866838959,
+            -3.06528
+          ],
+          [
+            -0.978255648175411,
+            -0.19477858764389255,
+            0.0712543936073915,
+            4.18698
+          ]
+        ]
+      },
+      {
+        "id": "5",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9261.JPG",
+        "name": "dslr_images_undistorted/DSC_9261.JPG",
+        "K": [
+          [
+            3408.91,
+            0,
+            3115.92
+          ],
+          [
+            0,
+            3408.38,
+            2064.56
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6205,
+        "height": 4134,
+        "w2c": [
+          [
+            -0.6739898858676021,
+            0.738173303005567,
+            -0.02894492145487304,
+            -0.513109
+          ],
+          [
+            -0.02726157853073702,
+            -0.064007754128661,
+            -0.9975769713397648,
+            -3.16596
+          ],
+          [
+            -0.7382373873519207,
+            -0.6715677048081278,
+            0.06326434836899719,
+            3.83035
+          ]
+        ]
+      },
+      {
+        "id": "6",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9262.JPG",
+        "name": "dslr_images_undistorted/DSC_9262.JPG",
+        "K": [
+          [
+            3409.18,
+            0,
+            3115.05
+          ],
+          [
+            0,
+            3408.84,
+            2066.28
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6203,
+        "height": 4134,
+        "w2c": [
+          [
+            -0.866947557592908,
+            0.49706691544066295,
+            -0.036419966474401905,
+            0.216932
+          ],
+          [
+            0.0015170103233246024,
+            -0.0704417933112762,
+            -0.9975147379536657,
+            -3.27057
+          ],
+          [
+            -0.49839706165202324,
+            -0.8648482151969767,
+            0.06031528502156869,
+            2.81605
+          ]
+        ]
+      },
+      {
+        "id": "7",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9263.JPG",
+        "name": "dslr_images_undistorted/DSC_9263.JPG",
+        "K": [
+          [
+            3408.95,
+            0,
+            3112.19
+          ],
+          [
+            0,
+            3408.5,
+            2061.79
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6198,
+        "height": 4130,
+        "w2c": [
+          [
+            -0.9662599716001763,
+            -0.2541400325237057,
+            -0.04188688520379456,
+            1.19518
+          ],
+          [
+            0.05742427331457163,
+            -0.054026464342980196,
+            -0.9968869514568288,
+            -3.42658
+          ],
+          [
+            0.251085881955795,
+            -0.9656572813475008,
+            0.06679741658952143,
+            1.0154
+          ]
+        ]
+      },
+      {
+        "id": "8",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9264.JPG",
+        "name": "dslr_images_undistorted/DSC_9264.JPG",
+        "K": [
+          [
+            3408.95,
+            0,
+            3112.19
+          ],
+          [
+            0,
+            3408.5,
+            2061.79
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6198,
+        "height": 4130,
+        "w2c": [
+          [
+            -0.8414275673108251,
+            -0.5386485444351513,
+            -0.043097500476012324,
+            0.622626
+          ],
+          [
+            0.07283209353561795,
+            -0.03402014579638668,
+            -0.9967638214899313,
+            -3.49844
+          ],
+          [
+            0.5354391983415167,
+            -0.8418434386855347,
+            0.06785638968813856,
+            -0.312104
+          ]
+        ]
+      },
+      {
+        "id": "9",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9265.JPG",
+        "name": "dslr_images_undistorted/DSC_9265.JPG",
+        "K": [
+          [
+            3408.95,
+            0,
+            3112.19
+          ],
+          [
+            0,
+            3408.5,
+            2061.79
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6198,
+        "height": 4130,
+        "w2c": [
+          [
+            -0.39591047969566606,
+            -0.9173885889999234,
+            -0.04065794928273542,
+            -0.329421
+          ],
+          [
+            0.08077924275638299,
+            0.009311171794093909,
+            -0.9966885250766793,
+            -3.55445
+          ],
+          [
+            0.9147292528430766,
+            -0.3978837504253607,
+            0.07041956504123181,
+            -1.51403
+          ]
+        ]
+      },
+      {
+        "id": "10",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9266.JPG",
+        "name": "dslr_images_undistorted/DSC_9266.JPG",
+        "K": [
+          [
+            3409.18,
+            0,
+            3115.05
+          ],
+          [
+            0,
+            3408.84,
+            2066.28
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6203,
+        "height": 4134,
+        "w2c": [
+          [
+            -0.006533815615948901,
+            -0.9990598229483061,
+            -0.04285766470535035,
+            -1.43741
+          ],
+          [
+            0.07226211849815356,
+            0.04227480494027902,
+            -0.9964893512212863,
+            -3.56013
+          ],
+          [
+            0.9973642742166252,
+            -0.009607863329628707,
+            0.07191796353195479,
+            -2.18457
+          ]
+        ]
+      },
+      {
+        "id": "11",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9267.JPG",
+        "name": "dslr_images_undistorted/DSC_9267.JPG",
+        "K": [
+          [
+            3409.18,
+            0,
+            3115.05
+          ],
+          [
+            0,
+            3408.84,
+            2066.28
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6203,
+        "height": 4134,
+        "w2c": [
+          [
+            0.3262102579349233,
+            -0.9441993984217306,
+            -0.04554518238049787,
+            -2.63092
+          ],
+          [
+            0.05203161859260619,
+            0.06604237188097506,
+            -0.9964592895763322,
+            -3.53814
+          ],
+          [
+            0.9438641736418776,
+            0.32268545231599305,
+            0.07067192213997475,
+            -2.66749
+          ]
+        ]
+      },
+      {
+        "id": "12",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9268.JPG",
+        "name": "dslr_images_undistorted/DSC_9268.JPG",
+        "K": [
+          [
+            3408.91,
+            0,
+            3115.92
+          ],
+          [
+            0,
+            3408.38,
+            2064.56
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6205,
+        "height": 4134,
+        "w2c": [
+          [
+            0.6934601251733817,
+            -0.7190375651293344,
+            -0.04580430904834071,
+            -4.27661
+          ],
+          [
+            0.025590889815415074,
+            0.0881141031469298,
+            -0.9957816081777507,
+            -3.476
+          ],
+          [
+            0.7200403885567621,
+            0.689362665626367,
+            0.07950442810017933,
+            -2.55073
+          ]
+        ]
+      },
+      {
+        "id": "13",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9269.JPG",
+        "name": "dslr_images_undistorted/DSC_9269.JPG",
+        "K": [
+          [
+            3409.18,
+            0,
+            3115.05
+          ],
+          [
+            0,
+            3408.84,
+            2066.28
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6203,
+        "height": 4134,
+        "w2c": [
+          [
+            0.9638818548386789,
+            -0.2622223123854441,
+            -0.04659644621619234,
+            -6.09156
+          ],
+          [
+            -0.023177085169444833,
+            0.09170672611471409,
+            -0.9955162977613018,
+            -3.27301
+          ],
+          [
+            0.2653197931474322,
+            0.9606400654108443,
+            0.08231690040114714,
+            -1.09977
+          ]
+        ]
+      },
+      {
+        "id": "14",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9270.JPG",
+        "name": "dslr_images_undistorted/DSC_9270.JPG",
+        "K": [
+          [
+            3409.18,
+            0,
+            3115.05
+          ],
+          [
+            0,
+            3408.84,
+            2066.28
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6203,
+        "height": 4134,
+        "w2c": [
+          [
+            0.9963105621029079,
+            -0.074081961049835,
+            -0.0433258224295677,
+            -7.15083
+          ],
+          [
+            -0.037219070990512006,
+            0.08191397421136326,
+            -0.9959441960187845,
+            -3.21598
+          ],
+          [
+            0.07733048943845454,
+            0.9938822686193323,
+            0.07885449592317628,
+            -0.783817
+          ]
+        ]
+      },
+      {
+        "id": "15",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9271.JPG",
+        "name": "dslr_images_undistorted/DSC_9271.JPG",
+        "K": [
+          [
+            3408.91,
+            0,
+            3115.92
+          ],
+          [
+            0,
+            3408.38,
+            2064.56
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6205,
+        "height": 4134,
+        "w2c": [
+          [
+            0.9991277283108757,
+            0.022466889590759213,
+            -0.035199735687437866,
+            -7.99985
+          ],
+          [
+            -0.036840450267870556,
+            0.07735967903167018,
+            -0.996322368154092,
+            -3.26548
+          ],
+          [
+            -0.0196612243873419,
+            0.9967500784711452,
+            0.07811989070241321,
+            -1.17176
+          ]
+        ]
+      },
+      {
+        "id": "16",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9272.JPG",
+        "name": "dslr_images_undistorted/DSC_9272.JPG",
+        "K": [
+          [
+            3408.91,
+            0,
+            3115.92
+          ],
+          [
+            0,
+            3408.38,
+            2064.56
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6205,
+        "height": 4134,
+        "w2c": [
+          [
+            0.778833761443019,
+            0.626439853269967,
+            -0.031481459172359005,
+            -7.81641
+          ],
+          [
+            -0.0773362229426594,
+            0.046099328912119764,
+            -0.9959387333038189,
+            -2.94877
+          ],
+          [
+            -0.6224444398157011,
+            0.7781053669709227,
+            0.08435020588927822,
+            3.03751
+          ]
+        ]
+      },
+      {
+        "id": "17",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9273.JPG",
+        "name": "dslr_images_undistorted/DSC_9273.JPG",
+        "K": [
+          [
+            3404.55,
+            0,
+            3113.61
+          ],
+          [
+            0,
+            3404.11,
+            2060.62
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6198,
+        "height": 4132,
+        "w2c": [
+          [
+            0.4879421749420475,
+            0.8723642535333078,
+            -0.029883826229237076,
+            -6.43482
+          ],
+          [
+            -0.09329891755400316,
+            0.018084083293044673,
+            -0.9954738961493174,
+            -2.82343
+          ],
+          [
+            -0.8678754207235482,
+            0.4885218266246917,
+            0.09021462750130482,
+            4.67946
+          ]
+        ]
+      },
+      {
+        "id": "18",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9274.JPG",
+        "name": "dslr_images_undistorted/DSC_9274.JPG",
+        "K": [
+          [
+            3404.55,
+            0,
+            3113.61
+          ],
+          [
+            0,
+            3404.11,
+            2060.62
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6198,
+        "height": 4132,
+        "w2c": [
+          [
+            0.8296701264539929,
+            0.5571159474970085,
+            -0.03562726925159898,
+            -6.28178
+          ],
+          [
+            -0.08249464361701628,
+            0.05923413106489561,
+            -0.9948296092756228,
+            -3.08459
+          ],
+          [
+            -0.5521250900333339,
+            0.8283194666078404,
+            0.09510387055312641,
+            1.44336
+          ]
+        ]
+      },
+      {
+        "id": "19",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9275.JPG",
+        "name": "dslr_images_undistorted/DSC_9275.JPG",
+        "K": [
+          [
+            3408.91,
+            0,
+            3115.92
+          ],
+          [
+            0,
+            3408.38,
+            2064.56
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6205,
+        "height": 4134,
+        "w2c": [
+          [
+            0.4707788391532639,
+            -0.8804098241529889,
+            -0.05697215232381814,
+            -0.757866
+          ],
+          [
+            0.04003376317913543,
+            0.08582722648169006,
+            -0.9955053917484211,
+            -3.86578
+          ],
+          [
+            0.8813424887132255,
+            0.46638206304419955,
+            0.07565176045151945,
+            -6.0856
+          ]
+        ]
+      },
+      {
+        "id": "20",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9276.JPG",
+        "name": "dslr_images_undistorted/DSC_9276.JPG",
+        "K": [
+          [
+            3408.95,
+            0,
+            3112.19
+          ],
+          [
+            0,
+            3408.5,
+            2061.79
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6198,
+        "height": 4130,
+        "w2c": [
+          [
+            -0.8492411383941312,
+            -0.5264766073824383,
+            -0.04014811001924301,
+            6.30006
+          ],
+          [
+            0.0647342521822652,
+            -0.02835313786653182,
+            -0.9974996622393031,
+            -3.7589
+          ],
+          [
+            0.5240219131424202,
+            -0.8497167065864946,
+            0.05815972054917795,
+            -1.04994
+          ]
+        ]
+      },
+      {
+        "id": "21",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9277.JPG",
+        "name": "dslr_images_undistorted/DSC_9277.JPG",
+        "K": [
+          [
+            3408.91,
+            0,
+            3115.92
+          ],
+          [
+            0,
+            3408.38,
+            2064.56
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6205,
+        "height": 4134,
+        "w2c": [
+          [
+            -0.48594970519138925,
+            0.8736784301650373,
+            -0.023213889996245463,
+            0.888552
+          ],
+          [
+            -0.05423849847989903,
+            -0.05665649647030779,
+            -0.9969193681990314,
+            -3.00618
+          ],
+          [
+            -0.872302166285885,
+            -0.4831935865386314,
+            0.07491921396335,
+            6.14479
+          ]
+        ]
+      },
+      {
+        "id": "22",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9278.JPG",
+        "name": "dslr_images_undistorted/DSC_9278.JPG",
+        "K": [
+          [
+            3408.91,
+            0,
+            3115.92
+          ],
+          [
+            0,
+            3408.38,
+            2064.56
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6205,
+        "height": 4134,
+        "w2c": [
+          [
+            -0.4728393540316942,
+            0.8806215689149878,
+            -0.030472900101481626,
+            0.641689
+          ],
+          [
+            -0.047798216942436356,
+            -0.06016622914254577,
+            -0.9970433066461507,
+            -3.20816
+          ],
+          [
+            -0.8798512804650643,
+            -0.4699847627662749,
+            0.07054110171747185,
+            3.69449
+          ]
+        ]
+      },
+      {
+        "id": "23",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9279.JPG",
+        "name": "dslr_images_undistorted/DSC_9279.JPG",
+        "K": [
+          [
+            3408.91,
+            0,
+            3115.92
+          ],
+          [
+            0,
+            3408.38,
+            2064.56
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6205,
+        "height": 4134,
+        "w2c": [
+          [
+            0.8181570143989223,
+            0.5742711204860382,
+            -0.028840595790513512,
+            -3.45348
+          ],
+          [
+            -0.07176766062952206,
+            0.05222349555928385,
+            -0.9960532663464013,
+            -3.24416
+          ],
+          [
+            -0.5704984686023331,
+            0.8169977886673131,
+            0.08394111409263638,
+            1.28536
+          ]
+        ],
+        "depth_npy": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/aligned_queries/DSC_9279.JPG.npy",
+        "depth_alignment_verified": true
+      },
+      {
+        "id": "24",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9280.JPG",
+        "name": "dslr_images_undistorted/DSC_9280.JPG",
+        "K": [
+          [
+            3408.95,
+            0,
+            3112.19
+          ],
+          [
+            0,
+            3408.5,
+            2061.79
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6198,
+        "height": 4130,
+        "w2c": [
+          [
+            -0.9079266999205158,
+            -0.41721802011869824,
+            -0.039977884632326904,
+            3.56241
+          ],
+          [
+            0.06292947534584545,
+            -0.04139571755242355,
+            -0.9971591025012092,
+            -3.63242
+          ],
+          [
+            0.41437783326830935,
+            -0.907863160534975,
+            0.0638395883391154,
+            -0.572709
+          ]
+        ]
+      },
+      {
+        "id": "25",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9281.JPG",
+        "name": "dslr_images_undistorted/DSC_9281.JPG",
+        "K": [
+          [
+            3409.18,
+            0,
+            3115.05
+          ],
+          [
+            0,
+            3408.84,
+            2066.28
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6203,
+        "height": 4134,
+        "w2c": [
+          [
+            0.45758341743789743,
+            -0.8876942610185197,
+            -0.0511499270834197,
+            -0.956257
+          ],
+          [
+            0.04589392332637293,
+            0.081027855565317,
+            -0.9956546762930405,
+            -3.69512
+          ],
+          [
+            0.8879815110054758,
+            0.45324759853447705,
+            0.07781677540968723,
+            -3.7129
+          ]
+        ]
+      },
+      {
+        "id": "26",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9282.JPG",
+        "name": "dslr_images_undistorted/DSC_9282.JPG",
+        "K": [
+          [
+            3408.91,
+            0,
+            3115.92
+          ],
+          [
+            0,
+            3408.38,
+            2064.56
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6205,
+        "height": 4134,
+        "w2c": [
+          [
+            -0.5460891439258377,
+            0.837191160736912,
+            -0.029960094631480638,
+            0.730099
+          ],
+          [
+            -0.044670039686171004,
+            -0.06481310129935403,
+            -0.9968971107663998,
+            -3.40741
+          ],
+          [
+            -0.8365352559460847,
+            -0.5430563711843748,
+            0.07279109337877232,
+            0.941335
+          ]
+        ]
+      },
+      {
+        "id": "27",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9283.JPG",
+        "name": "dslr_images_undistorted/DSC_9283.JPG",
+        "K": [
+          [
+            3409.18,
+            0,
+            3115.05
+          ],
+          [
+            0,
+            3408.84,
+            2066.28
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6203,
+        "height": 4134,
+        "w2c": [
+          [
+            0.8561872145796007,
+            0.515486346890823,
+            -0.034889536534310234,
+            -0.916444
+          ],
+          [
+            -0.07072641152522327,
+            0.05004343950104684,
+            -0.9962396443003407,
+            -3.3618
+          ],
+          [
+            -0.5118019424574213,
+            0.8554352578261308,
+            0.07930505258021836,
+            0.797233
+          ]
+        ]
+      },
+      {
+        "id": "28",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9284.JPG",
+        "name": "dslr_images_undistorted/DSC_9284.JPG",
+        "K": [
+          [
+            3409.18,
+            0,
+            3115.05
+          ],
+          [
+            0,
+            3408.84,
+            2066.28
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6203,
+        "height": 4134,
+        "w2c": [
+          [
+            0.45891621951251005,
+            -0.8873984623777005,
+            -0.043816348981156716,
+            -0.803079
+          ],
+          [
+            0.04409622841721217,
+            0.07200413545574735,
+            -0.9964290878515376,
+            -3.49308
+          ],
+          [
+            0.8873845987550847,
+            0.45534533427604496,
+            0.0721747909267082,
+            -0.986341
+          ]
+        ]
+      },
+      {
+        "id": "29",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9285.JPG",
+        "name": "dslr_images_undistorted/DSC_9285.JPG",
+        "K": [
+          [
+            3408.95,
+            0,
+            3112.19
+          ],
+          [
+            0,
+            3408.5,
+            2061.79
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6198,
+        "height": 4130,
+        "w2c": [
+          [
+            -0.8521727838747366,
+            -0.5219386825924897,
+            -0.03716931579673838,
+            0.80987
+          ],
+          [
+            0.06620874562431034,
+            -0.03709087999411986,
+            -0.9971161760918921,
+            -3.53964
+          ],
+          [
+            0.5190548607093828,
+            -0.8521762014013758,
+            0.0661647439282067,
+            -0.829439
+          ]
+        ]
+      },
+      {
+        "id": "30",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9287.JPG",
+        "name": "dslr_images_undistorted/DSC_9287.JPG",
+        "K": [
+          [
+            3409.18,
+            0,
+            3115.05
+          ],
+          [
+            0,
+            3408.84,
+            2066.28
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6203,
+        "height": 4134,
+        "w2c": [
+          [
+            0.42517160345569316,
+            -0.903744613445939,
+            -0.04974717361182496,
+            -0.840295
+          ],
+          [
+            0.04854559257366936,
+            0.07765284020718832,
+            -0.9957978519003885,
+            -3.68699
+          ],
+          [
+            0.9038099540592515,
+            0.42096996338837184,
+            0.07688860037877387,
+            -3.55161
+          ]
+        ]
+      },
+      {
+        "id": "31",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9289.JPG",
+        "name": "dslr_images_undistorted/DSC_9289.JPG",
+        "K": [
+          [
+            3398.23,
+            0,
+            3109.28
+          ],
+          [
+            0,
+            3396.19,
+            2056.78
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6192,
+        "height": 4121,
+        "w2c": [
+          [
+            -0.28836146526119655,
+            0.9574954424861943,
+            -0.007081170142198195,
+            -1.6049
+          ],
+          [
+            -0.9544744948876522,
+            -0.28684643117457087,
+            0.08183864326449496,
+            1.90161
+          ],
+          [
+            0.07632891956117792,
+            0.03035790738142628,
+            0.9966204360226836,
+            3.36044
+          ]
+        ]
+      },
+      {
+        "id": "32",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9290.JPG",
+        "name": "dslr_images_undistorted/DSC_9290.JPG",
+        "K": [
+          [
+            3398.23,
+            0,
+            3109.28
+          ],
+          [
+            0,
+            3396.19,
+            2056.78
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6192,
+        "height": 4121,
+        "w2c": [
+          [
+            -0.2261543525651002,
+            0.9740856847798177,
+            0.003359690892586198,
+            -2.72162
+          ],
+          [
+            -0.9700387832994951,
+            -0.22552639349698533,
+            0.09034713460358185,
+            1.32364
+          ],
+          [
+            0.08876354944849403,
+            0.017173367266678313,
+            0.9959046680009229,
+            3.41185
+          ]
+        ]
+      },
+      {
+        "id": "33",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9291.JPG",
+        "name": "dslr_images_undistorted/DSC_9291.JPG",
+        "K": [
+          [
+            3398.23,
+            0,
+            3109.28
+          ],
+          [
+            0,
+            3396.19,
+            2056.78
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6192,
+        "height": 4121,
+        "w2c": [
+          [
+            -0.7726326138353807,
+            0.6347460561212451,
+            -0.011674256997030893,
+            3.34467
+          ],
+          [
+            -0.6332881447551036,
+            -0.7693068280739925,
+            0.08433937390905537,
+            1.97998
+          ],
+          [
+            0.04455299934400149,
+            0.07255651946763693,
+            0.9963686976878569,
+            3.42554
+          ]
+        ]
+      },
+      {
+        "id": "34",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9292.JPG",
+        "name": "dslr_images_undistorted/DSC_9292.JPG",
+        "K": [
+          [
+            3400.23,
+            0,
+            3107.51
+          ],
+          [
+            0,
+            3404.6,
+            2054.19
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6172,
+        "height": 4118,
+        "w2c": [
+          [
+            -0.818019621827283,
+            -0.5749652256169329,
+            0.016089985606549312,
+            2.60034
+          ],
+          [
+            0.40559993061175204,
+            -0.5964416734799685,
+            -0.6926370091354903,
+            -4.40352
+          ],
+          [
+            0.4078389321696635,
+            -0.5600645672310334,
+            0.7211068477965134,
+            0.511351
+          ]
+        ]
+      },
+      {
+        "id": "35",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9293.JPG",
+        "name": "dslr_images_undistorted/DSC_9293.JPG",
+        "K": [
+          [
+            3408.95,
+            0,
+            3112.19
+          ],
+          [
+            0,
+            3408.5,
+            2061.79
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6198,
+        "height": 4130,
+        "w2c": [
+          [
+            0.7413375311458106,
+            0.670648906754764,
+            0.025469762136196283,
+            -2.05698
+          ],
+          [
+            -0.4803529960288916,
+            0.5567225699675988,
+            -0.6777322327399958,
+            -2.24734
+          ],
+          [
+            -0.46869997239246997,
+            0.49019386364714135,
+            0.7348675471960819,
+            2.68052
+          ]
+        ]
+      },
+      {
+        "id": "36",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9294.JPG",
+        "name": "dslr_images_undistorted/DSC_9294.JPG",
+        "K": [
+          [
+            3409.18,
+            0,
+            3115.05
+          ],
+          [
+            0,
+            3408.84,
+            2066.28
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6203,
+        "height": 4134,
+        "w2c": [
+          [
+            0.6892220695616111,
+            0.7245284475942086,
+            0.005609586075259243,
+            -2.11398
+          ],
+          [
+            -0.3074812067123376,
+            0.2994904934935916,
+            -0.9031947474524471,
+            -2.98859
+          ],
+          [
+            -0.656070305948939,
+            0.6207769107607748,
+            0.42919433910336535,
+            1.72401
+          ]
+        ]
+      },
+      {
+        "id": "37",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9295.JPG",
+        "name": "dslr_images_undistorted/DSC_9295.JPG",
+        "K": [
+          [
+            3408.91,
+            0,
+            3115.92
+          ],
+          [
+            0,
+            3408.38,
+            2064.56
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6205,
+        "height": 4134,
+        "w2c": [
+          [
+            0.7630108571372922,
+            0.646366916462606,
+            -0.004923534628400172,
+            -2.16803
+          ],
+          [
+            -0.11749185968518266,
+            0.13119636141967816,
+            -0.9843694314930522,
+            -3.36472
+          ],
+          [
+            -0.6356178842656428,
+            0.7516630389029781,
+            0.1760470992342913,
+            0.609036
+          ]
+        ]
+      },
+      {
+        "id": "38",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9296.JPG",
+        "name": "dslr_images_undistorted/DSC_9296.JPG",
+        "K": [
+          [
+            3408.91,
+            0,
+            3115.92
+          ],
+          [
+            0,
+            3408.38,
+            2064.56
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6205,
+        "height": 4134,
+        "w2c": [
+          [
+            0.6697921110276069,
+            0.7425467601499419,
+            0.001684338447753675,
+            -2.20472
+          ],
+          [
+            -0.12481844216616267,
+            0.11482421011984512,
+            -0.9855129411963934,
+            -3.41451
+          ],
+          [
+            -0.7319828444030598,
+            0.6598785568278291,
+            0.16959187993069558,
+            0.385962
+          ]
+        ]
+      },
+      {
+        "id": "39",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9297.JPG",
+        "name": "dslr_images_undistorted/DSC_9297.JPG",
+        "K": [
+          [
+            3408.91,
+            0,
+            3115.92
+          ],
+          [
+            0,
+            3408.38,
+            2064.56
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6205,
+        "height": 4134,
+        "w2c": [
+          [
+            0.7869759944874122,
+            0.6167199193064482,
+            0.018036774412203804,
+            -2.08546
+          ],
+          [
+            0.03886443961905206,
+            -0.020375506679440436,
+            -0.9990367330887555,
+            -3.44773
+          ],
+          [
+            -0.6157583449971635,
+            0.7869189156820442,
+            -0.04000350869798974,
+            -0.741894
+          ]
+        ]
+      },
+      {
+        "id": "40",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9298.JPG",
+        "name": "dslr_images_undistorted/DSC_9298.JPG",
+        "K": [
+          [
+            3398.23,
+            0,
+            3109.28
+          ],
+          [
+            0,
+            3396.19,
+            2056.78
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6192,
+        "height": 4121,
+        "w2c": [
+          [
+            0.8265349660945621,
+            0.5627850237176365,
+            0.010628588909175576,
+            -2.07099
+          ],
+          [
+            -0.5559031099201203,
+            0.81910162884156,
+            -0.14157773133597631,
+            -1.06055
+          ],
+          [
+            -0.08838372137559966,
+            0.111110479740853,
+            0.9898700819236623,
+            3.3861
+          ]
+        ]
+      },
+      {
+        "id": "41",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9299.JPG",
+        "name": "dslr_images_undistorted/DSC_9299.JPG",
+        "K": [
+          [
+            3408.91,
+            0,
+            3115.92
+          ],
+          [
+            0,
+            3408.38,
+            2064.56
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6205,
+        "height": 4134,
+        "w2c": [
+          [
+            0.9819033414813292,
+            -0.18937446681757922,
+            -0.001771808499221067,
+            -0.996741
+          ],
+          [
+            0.014270002686042366,
+            0.0833123457728232,
+            -0.9964213065090338,
+            -3.56767
+          ],
+          [
+            0.18884436716815428,
+            0.9783641266723689,
+            0.08450704485113769,
+            -1.46252
+          ]
+        ]
+      },
+      {
+        "id": "42",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9300.JPG",
+        "name": "dslr_images_undistorted/DSC_9300.JPG",
+        "K": [
+          [
+            3409.18,
+            0,
+            3115.05
+          ],
+          [
+            0,
+            3408.84,
+            2066.28
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6203,
+        "height": 4134,
+        "w2c": [
+          [
+            0.9266854831360307,
+            -0.37577584961588995,
+            -0.006821010951273049,
+            -1.19333
+          ],
+          [
+            0.02718503675846415,
+            0.08511910724009086,
+            -0.9959998550999344,
+            -3.67818
+          ],
+          [
+            0.37485329013012847,
+            0.9227931774932591,
+            0.08909412130164229,
+            -2.80433
+          ]
+        ]
+      },
+      {
+        "id": "43",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9301.JPG",
+        "name": "dslr_images_undistorted/DSC_9301.JPG",
+        "K": [
+          [
+            3409.18,
+            0,
+            3115.05
+          ],
+          [
+            0,
+            3408.84,
+            2066.28
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6203,
+        "height": 4134,
+        "w2c": [
+          [
+            0.872590461782348,
+            -0.4883243423009348,
+            -0.01119029592227938,
+            -1.37781
+          ],
+          [
+            0.0348377567519782,
+            0.0850705229040093,
+            -0.9957657037864522,
+            -3.77068
+          ],
+          [
+            0.4872085967129056,
+            0.868505810486722,
+            0.09124385151802494,
+            -3.91771
+          ]
+        ]
+      },
+      {
+        "id": "44",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9302.JPG",
+        "name": "dslr_images_undistorted/DSC_9302.JPG",
+        "K": [
+          [
+            3409.18,
+            0,
+            3115.05
+          ],
+          [
+            0,
+            3408.84,
+            2066.28
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6203,
+        "height": 4134,
+        "w2c": [
+          [
+            0.8560875016974314,
+            -0.5165390012019265,
+            -0.01736806479624431,
+            -2.1032
+          ],
+          [
+            0.03139315043199856,
+            0.08551365376570541,
+            -0.9958422993253464,
+            -3.85489
+          ],
+          [
+            0.5158765933277107,
+            0.8519829078432004,
+            0.08942295678202827,
+            -5.25069
+          ]
+        ]
+      },
+      {
+        "id": "45",
+        "image": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/dslr_undistorted/electro/images/dslr_images_undistorted/DSC_9303.JPG",
+        "name": "dslr_images_undistorted/DSC_9303.JPG",
+        "K": [
+          [
+            3409.18,
+            0,
+            3115.05
+          ],
+          [
+            0,
+            3408.84,
+            2066.28
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "width": 6203,
+        "height": 4134,
+        "w2c": [
+          [
+            0.8720498957311449,
+            -0.4891756768539258,
+            -0.015366734519824898,
+            -3.29616
+          ],
+          [
+            0.027417508504516713,
+            0.08017754077566519,
+            -0.9964034535179869,
+            -3.93877
+          ],
+          [
+            0.48864840077780264,
+            0.8684922101721291,
+            0.08333079435374369,
+            -6.8522
+          ]
+        ],
+        "depth_npy": "/mnt/d/大学/CMU/semesters/03_26Fall/16-825_Learning_for_3D_Vision/Project/data/eth3d/electro/aligned_queries/DSC_9303.JPG.npy",
+        "depth_alignment_verified": true
+      }
+    ],
+    "depth_alignment": {
+      "method": "pinhole pixel centers -> rays -> original distorted camera; nearest depth, no hole filling",
+      "pycolmap": "4.2.1",
+      "checks": [
+        {
+          "sampled_pixels": 99846,
+          "rgb_mae_255": 1.02303423761925,
+          "rgb_p95_abs_255": 2.9121239463613486,
+          "ray_roundtrip_max_pixels": 8.384880725431525e-07,
+          "view_id": "1",
+          "name": "DSC_9257.JPG",
+          "native_shape": [
+            4132,
+            6198
+          ],
+          "valid_depth_fraction": 0.32551080556542145,
+          "depth_p01_p99": [
+            2.9207581281661987,
+            9.036224365234375
+          ]
+        },
+        {
+          "sampled_pixels": 99846,
+          "rgb_mae_255": 1.0300704796026245,
+          "rgb_p95_abs_255": 2.901875555851486,
+          "ray_roundtrip_max_pixels": 8.385283125681992e-07,
+          "view_id": "23",
+          "name": "DSC_9279.JPG",
+          "native_shape": [
+            4134,
+            6205
+          ],
+          "valid_depth_fraction": 0.23977284732609866,
+          "depth_p01_p99": [
+            2.873320519924164,
+            6.696361064910889
+          ]
+        },
+        {
+          "sampled_pixels": 99846,
+          "rgb_mae_255": 1.0179387929948387,
+          "rgb_p95_abs_255": 2.9265628764038243,
+          "ray_roundtrip_max_pixels": 8.457194065964454e-07,
+          "view_id": "45",
+          "name": "DSC_9303.JPG",
+          "native_shape": [
+            4134,
+            6203
+          ],
+          "valid_depth_fraction": 0.09130025961656427,
+          "depth_p01_p99": [
+            2.5404433250427245,
+            12.637049484252962
+          ]
+        }
+      ],
+      "validation": "identical poses for every image; provider RGB warp and inverse-ray roundtrip for each query"
+    }
+  },
+  "manifest_sha256": "2eebd43e3cb45290fa30b213aa09a02af2c7d3caf55b12cca69b05e6539759a0",
+  "config": {
+    "schema_version": 1,
+    "protocol_version": 2,
+    "name": "common_start_v1",
+    "long_edges": [
+      336,
+      504
+    ],
+    "view_counts": [
+      4,
+      8,
+      9,
+      18
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "query_count": 3,
+    "eval_long_edge": 518,
+    "time_budgets_seconds": [],
+    "allocator_cap_gib": 6.25,
+    "strict_memory_cap": true,
+    "memory_implementation": "head_taps_v1",
+    "warmups": 1,
+    "repeats": 5,
+    "execution_order_seed": 20261202,
+    "fail_fast_invalid": true,
+    "precision": "fp32_weights_bf16_aggregator_fp32_heads",
+    "depth_alignment": "one_median_ratio_scale_for_all_queries"
+  },
+  "config_sha256": "e7f18b3b96431b95e4b784530d08f5cea83328645897e549ffbb461598f9151a",
+  "configurations": [
+    {
+      "condition": "base4",
+      "baseline": 4,
+      "arm": "baseline",
+      "views": 4,
+      "long_edge": 336,
+      "seed": 2,
+      "view_ids": [
+        "1",
+        "23",
+        "45",
+        "17"
+      ],
+      "query_ids": [
+        "1",
+        "23",
+        "45"
+      ],
+      "requested_views": 4,
+      "image_patch_tokens": 2304,
+      "total_aggregation_tokens": 2324,
+      "id": "29ecb8e643bc"
+    },
+    {
+      "condition": "resolution8",
+      "baseline": 8,
+      "arm": "resolution",
+      "views": 8,
+      "long_edge": 504,
+      "seed": 0,
+      "view_ids": [
+        "1",
+        "23",
+        "45",
+        "44",
+        "20",
+        "41",
+        "10",
+        "5"
+      ],
+      "query_ids": [
+        "1",
+        "23",
+        "45"
+      ],
+      "requested_views": 8,
+      "image_patch_tokens": 10368,
+      "total_aggregation_tokens": 10408,
+      "id": "53f3736594ef"
+    },
+    {
+      "condition": "resolution8",
+      "baseline": 8,
+      "arm": "resolution",
+      "views": 8,
+      "long_edge": 504,
+      "seed": 2,
+      "view_ids": [
+        "1",
+        "23",
+        "45",
+        "17",
+        "28",
+        "7",
+        "14",
+        "33"
+      ],
+      "query_ids": [
+        "1",
+        "23",
+        "45"
+      ],
+      "requested_views": 8,
+      "image_patch_tokens": 10368,
+      "total_aggregation_tokens": 10408,
+      "id": "0db0e3515d0a"
+    },
+    {
+      "condition": "base4",
+      "baseline": 4,
+      "arm": "baseline",
+      "views": 4,
+      "long_edge": 336,
+      "seed": 0,
+      "view_ids": [
+        "1",
+        "23",
+        "45",
+        "44"
+      ],
+      "query_ids": [
+        "1",
+        "23",
+        "45"
+      ],
+      "requested_views": 4,
+      "image_patch_tokens": 2304,
+      "total_aggregation_tokens": 2324,
+      "id": "0a98188247a5"
+    },
+    {
+      "condition": "base8",
+      "baseline": 8,
+      "arm": "baseline",
+      "views": 8,
+      "long_edge": 336,
+      "seed": 1,
+      "view_ids": [
+        "1",
+        "23",
+        "45",
+        "41",
+        "12",
+        "20",
+        "11",
+        "7"
+      ],
+      "query_ids": [
+        "1",
+        "23",
+        "45"
+      ],
+      "requested_views": 8,
+      "image_patch_tokens": 4608,
+      "total_aggregation_tokens": 4648,
+      "id": "1c24daa08d20"
+    },
+    {
+      "condition": "images4",
+      "baseline": 4,
+      "arm": "images",
+      "views": 9,
+      "long_edge": 336,
+      "seed": 2,
+      "view_ids": [
+        "1",
+        "23",
+        "45",
+        "17",
+        "28",
+        "7",
+        "14",
+        "33",
+        "31"
+      ],
+      "query_ids": [
+        "1",
+        "23",
+        "45"
+      ],
+      "requested_views": 9,
+      "image_patch_tokens": 5184,
+      "total_aggregation_tokens": 5229,
+      "id": "d9e2acb9a426"
+    },
+    {
+      "condition": "images4",
+      "baseline": 4,
+      "arm": "images",
+      "views": 9,
+      "long_edge": 336,
+      "seed": 0,
+      "view_ids": [
+        "1",
+        "23",
+        "45",
+        "44",
+        "20",
+        "41",
+        "10",
+        "5",
+        "3"
+      ],
+      "query_ids": [
+        "1",
+        "23",
+        "45"
+      ],
+      "requested_views": 9,
+      "image_patch_tokens": 5184,
+      "total_aggregation_tokens": 5229,
+      "id": "1352591245d0"
+    },
+    {
+      "condition": "resolution4",
+      "baseline": 4,
+      "arm": "resolution",
+      "views": 4,
+      "long_edge": 504,
+      "seed": 0,
+      "view_ids": [
+        "1",
+        "23",
+        "45",
+        "44"
+      ],
+      "query_ids": [
+        "1",
+        "23",
+        "45"
+      ],
+      "requested_views": 4,
+      "image_patch_tokens": 5184,
+      "total_aggregation_tokens": 5204,
+      "id": "79a724cf8e49"
+    },
+    {
+      "condition": "resolution8",
+      "baseline": 8,
+      "arm": "resolution",
+      "views": 8,
+      "long_edge": 504,
+      "seed": 1,
+      "view_ids": [
+        "1",
+        "23",
+        "45",
+        "41",
+        "12",
+        "20",
+        "11",
+        "7"
+      ],
+      "query_ids": [
+        "1",
+        "23",
+        "45"
+      ],
+      "requested_views": 8,
+      "image_patch_tokens": 10368,
+      "total_aggregation_tokens": 10408,
+      "id": "87ef4dff10b7"
+    },
+    {
+      "condition": "resolution4",
+      "baseline": 4,
+      "arm": "resolution",
+      "views": 4,
+      "long_edge": 504,
+      "seed": 2,
+      "view_ids": [
+        "1",
+        "23",
+        "45",
+        "17"
+      ],
+      "query_ids": [
+        "1",
+        "23",
+        "45"
+      ],
+      "requested_views": 4,
+      "image_patch_tokens": 5184,
+      "total_aggregation_tokens": 5204,
+      "id": "5351449c2009"
+    },
+    {
+      "condition": "resolution4",
+      "baseline": 4,
+      "arm": "resolution",
+      "views": 4,
+      "long_edge": 504,
+      "seed": 1,
+      "view_ids": [
+        "1",
+        "23",
+        "45",
+        "41"
+      ],
+      "query_ids": [
+        "1",
+        "23",
+        "45"
+      ],
+      "requested_views": 4,
+      "image_patch_tokens": 5184,
+      "total_aggregation_tokens": 5204,
+      "id": "9d28c625c98c"
+    },
+    {
+      "condition": "base4",
+      "baseline": 4,
+      "arm": "baseline",
+      "views": 4,
+      "long_edge": 336,
+      "seed": 1,
+      "view_ids": [
+        "1",
+        "23",
+        "45",
+        "41"
+      ],
+      "query_ids": [
+        "1",
+        "23",
+        "45"
+      ],
+      "requested_views": 4,
+      "image_patch_tokens": 2304,
+      "total_aggregation_tokens": 2324,
+      "id": "cca2ec09bbdf"
+    },
+    {
+      "condition": "base8",
+      "baseline": 8,
+      "arm": "baseline",
+      "views": 8,
+      "long_edge": 336,
+      "seed": 0,
+      "view_ids": [
+        "1",
+        "23",
+        "45",
+        "44",
+        "20",
+        "41",
+        "10",
+        "5"
+      ],
+      "query_ids": [
+        "1",
+        "23",
+        "45"
+      ],
+      "requested_views": 8,
+      "image_patch_tokens": 4608,
+      "total_aggregation_tokens": 4648,
+      "id": "eba545a65cf0"
+    },
+    {
+      "condition": "images8",
+      "baseline": 8,
+      "arm": "images",
+      "views": 18,
+      "long_edge": 336,
+      "seed": 1,
+      "view_ids": [
+        "1",
+        "23",
+        "45",
+        "41",
+        "12",
+        "20",
+        "11",
+        "7",
+        "36",
+        "15",
+        "19",
+        "27",
+        "8",
+        "34",
+        "3",
+        "6",
+        "30",
+        "42"
+      ],
+      "query_ids": [
+        "1",
+        "23",
+        "45"
+      ],
+      "requested_views": 18,
+      "image_patch_tokens": 10368,
+      "total_aggregation_tokens": 10458,
+      "id": "d0a017a6af6c"
+    },
+    {
+      "condition": "images4",
+      "baseline": 4,
+      "arm": "images",
+      "views": 9,
+      "long_edge": 336,
+      "seed": 1,
+      "view_ids": [
+        "1",
+        "23",
+        "45",
+        "41",
+        "12",
+        "20",
+        "11",
+        "7",
+        "36"
+      ],
+      "query_ids": [
+        "1",
+        "23",
+        "45"
+      ],
+      "requested_views": 9,
+      "image_patch_tokens": 5184,
+      "total_aggregation_tokens": 5229,
+      "id": "82f4f4f510c2"
+    },
+    {
+      "condition": "images8",
+      "baseline": 8,
+      "arm": "images",
+      "views": 18,
+      "long_edge": 336,
+      "seed": 2,
+      "view_ids": [
+        "1",
+        "23",
+        "45",
+        "17",
+        "28",
+        "7",
+        "14",
+        "33",
+        "31",
+        "39",
+        "44",
+        "19",
+        "9",
+        "25",
+        "42",
+        "41",
+        "30",
+        "16"
+      ],
+      "query_ids": [
+        "1",
+        "23",
+        "45"
+      ],
+      "requested_views": 18,
+      "image_patch_tokens": 10368,
+      "total_aggregation_tokens": 10458,
+      "id": "b7d66900136a"
+    },
+    {
+      "condition": "images8",
+      "baseline": 8,
+      "arm": "images",
+      "views": 18,
+      "long_edge": 336,
+      "seed": 0,
+      "view_ids": [
+        "1",
+        "23",
+        "45",
+        "44",
+        "20",
+        "41",
+        "10",
+        "5",
+        "3",
+        "24",
+        "17",
+        "28",
+        "30",
+        "21",
+        "16",
+        "15",
+        "11",
+        "32"
+      ],
+      "query_ids": [
+        "1",
+        "23",
+        "45"
+      ],
+      "requested_views": 18,
+      "image_patch_tokens": 10368,
+      "total_aggregation_tokens": 10458,
+      "id": "a03928b75ac1"
+    },
+    {
+      "condition": "base8",
+      "baseline": 8,
+      "arm": "baseline",
+      "views": 8,
+      "long_edge": 336,
+      "seed": 2,
+      "view_ids": [
+        "1",
+        "23",
+        "45",
+        "17",
+        "28",
+        "7",
+        "14",
+        "33"
+      ],
+      "query_ids": [
+        "1",
+        "23",
+        "45"
+      ],
+      "requested_views": 8,
+      "image_patch_tokens": 4608,
+      "total_aggregation_tokens": 4648,
+      "id": "a4ab1dd214cc"
+    }
+  ],
+  "skipped": []
+}

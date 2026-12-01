@@ -1,0 +1,578 @@
+[
+  {
+    "grid": "original",
+    "scene": "office",
+    "budget_seconds": 0.5,
+    "more_views_abs_rel": 0.16311866975004408,
+    "more_pixels_abs_rel": 0.09444363094399219,
+    "difference_pixels_minus_views": -0.06867503880605189
+  },
+  {
+    "grid": "original",
+    "scene": "terrace",
+    "budget_seconds": 0.5,
+    "more_views_abs_rel": 0.2720258351205239,
+    "more_pixels_abs_rel": 0.0689252279734436,
+    "difference_pixels_minus_views": -0.20310060714708034
+  },
+  {
+    "grid": "original",
+    "scene": "relief",
+    "budget_seconds": 0.5,
+    "more_views_abs_rel": 0.12093212435928787,
+    "more_pixels_abs_rel": 0.08216251591480989,
+    "difference_pixels_minus_views": -0.03876960844447798
+  },
+  {
+    "grid": "original",
+    "scene": "playground",
+    "budget_seconds": 0.5,
+    "more_views_abs_rel": 0.17111478399346816,
+    "more_pixels_abs_rel": 0.12487542761262961,
+    "difference_pixels_minus_views": -0.04623935638083855
+  },
+  {
+    "grid": "original",
+    "scene": "delivery_area",
+    "budget_seconds": 0.5,
+    "more_views_abs_rel": 0.3036286998806091,
+    "more_pixels_abs_rel": 0.17020745276489516,
+    "difference_pixels_minus_views": -0.13342124711571393
+  },
+  {
+    "grid": "original",
+    "scene": "electro",
+    "budget_seconds": 0.5,
+    "more_views_abs_rel": 0.23722399197335317,
+    "more_pixels_abs_rel": 0.05358202399401515,
+    "difference_pixels_minus_views": -0.18364196797933802
+  },
+  {
+    "grid": "original",
+    "scene": "office",
+    "budget_seconds": 1.0,
+    "more_views_abs_rel": 0.15942334164207045,
+    "more_pixels_abs_rel": 0.06877784421547017,
+    "difference_pixels_minus_views": -0.09064549742660027
+  },
+  {
+    "grid": "original",
+    "scene": "terrace",
+    "budget_seconds": 1.0,
+    "more_views_abs_rel": 0.2737650678586304,
+    "more_pixels_abs_rel": 0.11290383447048118,
+    "difference_pixels_minus_views": -0.16086123338814923
+  },
+  {
+    "grid": "original",
+    "scene": "relief",
+    "budget_seconds": 1.0,
+    "more_views_abs_rel": 0.1374433402350096,
+    "more_pixels_abs_rel": 0.07730973827044518,
+    "difference_pixels_minus_views": -0.06013360196456441
+  },
+  {
+    "grid": "original",
+    "scene": "playground",
+    "budget_seconds": 1.0,
+    "more_views_abs_rel": 0.17996883356894816,
+    "more_pixels_abs_rel": 0.14684465952608597,
+    "difference_pixels_minus_views": -0.03312417404286219
+  },
+  {
+    "grid": "original",
+    "scene": "delivery_area",
+    "budget_seconds": 1.0,
+    "more_views_abs_rel": 0.31318699332374883,
+    "more_pixels_abs_rel": 0.11063930287857238,
+    "difference_pixels_minus_views": -0.20254769044517645
+  },
+  {
+    "grid": "original",
+    "scene": "electro",
+    "budget_seconds": 1.0,
+    "more_views_abs_rel": 0.25835809917976743,
+    "more_pixels_abs_rel": 0.05564264471898994,
+    "difference_pixels_minus_views": -0.2027154544607775
+  },
+  {
+    "grid": "original",
+    "scene": "office",
+    "budget_seconds": 2.0,
+    "more_views_abs_rel": 0.13841121595940362,
+    "more_pixels_abs_rel": 0.0591009388033368,
+    "difference_pixels_minus_views": -0.07931027715606681
+  },
+  {
+    "grid": "original",
+    "scene": "terrace",
+    "budget_seconds": 2.0,
+    "more_views_abs_rel": 0.3217652848858276,
+    "more_pixels_abs_rel": 0.057213371809578806,
+    "difference_pixels_minus_views": -0.2645519130762488
+  },
+  {
+    "grid": "original",
+    "scene": "relief",
+    "budget_seconds": 2.0,
+    "more_views_abs_rel": 0.1806717182352895,
+    "more_pixels_abs_rel": 0.03910658177339757,
+    "difference_pixels_minus_views": -0.14156513646189192
+  },
+  {
+    "grid": "original",
+    "scene": "playground",
+    "budget_seconds": 2.0,
+    "more_views_abs_rel": 0.18676275040381263,
+    "more_pixels_abs_rel": 0.07592325533704619,
+    "difference_pixels_minus_views": -0.11083949506676644
+  },
+  {
+    "grid": "original",
+    "scene": "delivery_area",
+    "budget_seconds": 2.0,
+    "more_views_abs_rel": 0.0960719927728512,
+    "more_pixels_abs_rel": 0.18808630869448478,
+    "difference_pixels_minus_views": 0.09201431592163359
+  },
+  {
+    "grid": "original",
+    "scene": "electro",
+    "budget_seconds": 2.0,
+    "more_views_abs_rel": 0.06752646012191373,
+    "more_pixels_abs_rel": 0.019252014015100183,
+    "difference_pixels_minus_views": -0.04827444610681354
+  },
+  {
+    "grid": "original",
+    "scene": "office",
+    "budget_seconds": 4.0,
+    "more_views_abs_rel": 0.05937035907070776,
+    "more_pixels_abs_rel": 0.03171505178557949,
+    "difference_pixels_minus_views": -0.027655307285128265
+  },
+  {
+    "grid": "original",
+    "scene": "terrace",
+    "budget_seconds": 4.0,
+    "more_views_abs_rel": 0.1512565450428498,
+    "more_pixels_abs_rel": 0.05316688702786868,
+    "difference_pixels_minus_views": -0.09808965801498112
+  },
+  {
+    "grid": "original",
+    "scene": "relief",
+    "budget_seconds": 4.0,
+    "more_views_abs_rel": 0.1806717182352895,
+    "more_pixels_abs_rel": 0.03901976790264657,
+    "difference_pixels_minus_views": -0.1416519503326429
+  },
+  {
+    "grid": "original",
+    "scene": "playground",
+    "budget_seconds": 4.0,
+    "more_views_abs_rel": 0.24296543234686507,
+    "more_pixels_abs_rel": 0.07254711834894237,
+    "difference_pixels_minus_views": -0.1704183139979227
+  },
+  {
+    "grid": "original",
+    "scene": "delivery_area",
+    "budget_seconds": 4.0,
+    "more_views_abs_rel": 0.18340631128717044,
+    "more_pixels_abs_rel": 0.05961842811223502,
+    "difference_pixels_minus_views": -0.12378788317493541
+  },
+  {
+    "grid": "original",
+    "scene": "electro",
+    "budget_seconds": 4.0,
+    "more_views_abs_rel": 0.27204614721816794,
+    "more_pixels_abs_rel": 0.022431973786408887,
+    "difference_pixels_minus_views": -0.24961417343175907
+  },
+  {
+    "grid": "original",
+    "scene": "office",
+    "budget_seconds": 8.0,
+    "more_views_abs_rel": 0.05937035907070776,
+    "more_pixels_abs_rel": 0.04066043359085337,
+    "difference_pixels_minus_views": -0.018709925479854388
+  },
+  {
+    "grid": "original",
+    "scene": "terrace",
+    "budget_seconds": 8.0,
+    "more_views_abs_rel": 0.1512565450428498,
+    "more_pixels_abs_rel": 0.06001673505604121,
+    "difference_pixels_minus_views": -0.09123980998680858
+  },
+  {
+    "grid": "original",
+    "scene": "relief",
+    "budget_seconds": 8.0,
+    "more_views_abs_rel": 0.05548329881667285,
+    "more_pixels_abs_rel": 0.026841827494043936,
+    "difference_pixels_minus_views": -0.02864147132262891
+  },
+  {
+    "grid": "original",
+    "scene": "playground",
+    "budget_seconds": 8.0,
+    "more_views_abs_rel": 0.21657558432194202,
+    "more_pixels_abs_rel": 0.07705604268393247,
+    "difference_pixels_minus_views": -0.13951954163800956
+  },
+  {
+    "grid": "original",
+    "scene": "delivery_area",
+    "budget_seconds": 8.0,
+    "more_views_abs_rel": 0.05761328519408813,
+    "more_pixels_abs_rel": 0.05977047377671885,
+    "difference_pixels_minus_views": 0.002157188582630719
+  },
+  {
+    "grid": "original",
+    "scene": "electro",
+    "budget_seconds": 8.0,
+    "more_views_abs_rel": 0.27204614721816794,
+    "more_pixels_abs_rel": 0.020610552587653957,
+    "difference_pixels_minus_views": -0.251435594630514
+  },
+  {
+    "grid": "original",
+    "scene": "office",
+    "budget_seconds": 10.0,
+    "more_views_abs_rel": 0.05937035907070776,
+    "more_pixels_abs_rel": 0.04066043359085337,
+    "difference_pixels_minus_views": -0.018709925479854388
+  },
+  {
+    "grid": "original",
+    "scene": "terrace",
+    "budget_seconds": 10.0,
+    "more_views_abs_rel": 0.1512565450428498,
+    "more_pixels_abs_rel": 0.06001673505604121,
+    "difference_pixels_minus_views": -0.09123980998680858
+  },
+  {
+    "grid": "original",
+    "scene": "relief",
+    "budget_seconds": 10.0,
+    "more_views_abs_rel": 0.05548329881667285,
+    "more_pixels_abs_rel": 0.026841827494043936,
+    "difference_pixels_minus_views": -0.02864147132262891
+  },
+  {
+    "grid": "original",
+    "scene": "playground",
+    "budget_seconds": 10.0,
+    "more_views_abs_rel": 0.21657558432194202,
+    "more_pixels_abs_rel": 0.07705604268393247,
+    "difference_pixels_minus_views": -0.13951954163800956
+  },
+  {
+    "grid": "original",
+    "scene": "delivery_area",
+    "budget_seconds": 10.0,
+    "more_views_abs_rel": 0.05761328519408813,
+    "more_pixels_abs_rel": 0.05977047377671885,
+    "difference_pixels_minus_views": 0.002157188582630719
+  },
+  {
+    "grid": "original",
+    "scene": "electro",
+    "budget_seconds": 10.0,
+    "more_views_abs_rel": 0.09664123185433383,
+    "more_pixels_abs_rel": 0.020610552587653957,
+    "difference_pixels_minus_views": -0.07603067926667988
+  },
+  {
+    "grid": "expanded",
+    "scene": "office",
+    "budget_seconds": 0.5,
+    "more_views_abs_rel": 0.16311866975004408,
+    "more_pixels_abs_rel": 0.09444363094399219,
+    "difference_pixels_minus_views": -0.06867503880605189
+  },
+  {
+    "grid": "expanded",
+    "scene": "terrace",
+    "budget_seconds": 0.5,
+    "more_views_abs_rel": 0.2720258351205239,
+    "more_pixels_abs_rel": 0.0689252279734436,
+    "difference_pixels_minus_views": -0.20310060714708034
+  },
+  {
+    "grid": "expanded",
+    "scene": "relief",
+    "budget_seconds": 0.5,
+    "more_views_abs_rel": 0.12093212435928787,
+    "more_pixels_abs_rel": 0.08216251591480989,
+    "difference_pixels_minus_views": -0.03876960844447798
+  },
+  {
+    "grid": "expanded",
+    "scene": "playground",
+    "budget_seconds": 0.5,
+    "more_views_abs_rel": 0.17111478399346816,
+    "more_pixels_abs_rel": 0.12487542761262961,
+    "difference_pixels_minus_views": -0.04623935638083855
+  },
+  {
+    "grid": "expanded",
+    "scene": "delivery_area",
+    "budget_seconds": 0.5,
+    "more_views_abs_rel": 0.3036286998806091,
+    "more_pixels_abs_rel": 0.17020745276489516,
+    "difference_pixels_minus_views": -0.13342124711571393
+  },
+  {
+    "grid": "expanded",
+    "scene": "electro",
+    "budget_seconds": 0.5,
+    "more_views_abs_rel": 0.23722399197335317,
+    "more_pixels_abs_rel": 0.05358202399401515,
+    "difference_pixels_minus_views": -0.18364196797933802
+  },
+  {
+    "grid": "expanded",
+    "scene": "office",
+    "budget_seconds": 1.0,
+    "more_views_abs_rel": 0.15513542419239357,
+    "more_pixels_abs_rel": 0.06877784421547017,
+    "difference_pixels_minus_views": -0.0863575799769234
+  },
+  {
+    "grid": "expanded",
+    "scene": "terrace",
+    "budget_seconds": 1.0,
+    "more_views_abs_rel": 0.30143596036067927,
+    "more_pixels_abs_rel": 0.11290383447048118,
+    "difference_pixels_minus_views": -0.18853212589019808
+  },
+  {
+    "grid": "expanded",
+    "scene": "relief",
+    "budget_seconds": 1.0,
+    "more_views_abs_rel": 0.1655877945060128,
+    "more_pixels_abs_rel": 0.07730973827044518,
+    "difference_pixels_minus_views": -0.08827805623556761
+  },
+  {
+    "grid": "expanded",
+    "scene": "playground",
+    "budget_seconds": 1.0,
+    "more_views_abs_rel": 0.21558642510301562,
+    "more_pixels_abs_rel": 0.14684465952608597,
+    "difference_pixels_minus_views": -0.06874176557692965
+  },
+  {
+    "grid": "expanded",
+    "scene": "delivery_area",
+    "budget_seconds": 1.0,
+    "more_views_abs_rel": 0.3151552862316277,
+    "more_pixels_abs_rel": 0.11063930287857238,
+    "difference_pixels_minus_views": -0.20451598335305532
+  },
+  {
+    "grid": "expanded",
+    "scene": "electro",
+    "budget_seconds": 1.0,
+    "more_views_abs_rel": 0.2461927148217178,
+    "more_pixels_abs_rel": 0.05564264471898994,
+    "difference_pixels_minus_views": -0.19055007010272787
+  },
+  {
+    "grid": "expanded",
+    "scene": "office",
+    "budget_seconds": 2.0,
+    "more_views_abs_rel": 0.13841121595940362,
+    "more_pixels_abs_rel": 0.0591009388033368,
+    "difference_pixels_minus_views": -0.07931027715606681
+  },
+  {
+    "grid": "expanded",
+    "scene": "terrace",
+    "budget_seconds": 2.0,
+    "more_views_abs_rel": 0.3217652848858276,
+    "more_pixels_abs_rel": 0.057213371809578806,
+    "difference_pixels_minus_views": -0.2645519130762488
+  },
+  {
+    "grid": "expanded",
+    "scene": "relief",
+    "budget_seconds": 2.0,
+    "more_views_abs_rel": 0.1806717182352895,
+    "more_pixels_abs_rel": 0.03910658177339757,
+    "difference_pixels_minus_views": -0.14156513646189192
+  },
+  {
+    "grid": "expanded",
+    "scene": "playground",
+    "budget_seconds": 2.0,
+    "more_views_abs_rel": 0.22233978506117688,
+    "more_pixels_abs_rel": 0.07592325533704619,
+    "difference_pixels_minus_views": -0.1464165297241307
+  },
+  {
+    "grid": "expanded",
+    "scene": "delivery_area",
+    "budget_seconds": 2.0,
+    "more_views_abs_rel": 0.22517889174840075,
+    "more_pixels_abs_rel": 0.18808630869448478,
+    "difference_pixels_minus_views": -0.03709258305391597
+  },
+  {
+    "grid": "expanded",
+    "scene": "electro",
+    "budget_seconds": 2.0,
+    "more_views_abs_rel": 0.26418419320789344,
+    "more_pixels_abs_rel": 0.019252014015100183,
+    "difference_pixels_minus_views": -0.24493217919279325
+  },
+  {
+    "grid": "expanded",
+    "scene": "office",
+    "budget_seconds": 4.0,
+    "more_views_abs_rel": 0.05937035907070776,
+    "more_pixels_abs_rel": 0.03171505178557949,
+    "difference_pixels_minus_views": -0.027655307285128265
+  },
+  {
+    "grid": "expanded",
+    "scene": "terrace",
+    "budget_seconds": 4.0,
+    "more_views_abs_rel": 0.1512565450428498,
+    "more_pixels_abs_rel": 0.05316688702786868,
+    "difference_pixels_minus_views": -0.09808965801498112
+  },
+  {
+    "grid": "expanded",
+    "scene": "relief",
+    "budget_seconds": 4.0,
+    "more_views_abs_rel": 0.1806717182352895,
+    "more_pixels_abs_rel": 0.03901976790264657,
+    "difference_pixels_minus_views": -0.1416519503326429
+  },
+  {
+    "grid": "expanded",
+    "scene": "playground",
+    "budget_seconds": 4.0,
+    "more_views_abs_rel": 0.24296543234686507,
+    "more_pixels_abs_rel": 0.07254711834894237,
+    "difference_pixels_minus_views": -0.1704183139979227
+  },
+  {
+    "grid": "expanded",
+    "scene": "delivery_area",
+    "budget_seconds": 4.0,
+    "more_views_abs_rel": 0.18340631128717044,
+    "more_pixels_abs_rel": 0.05961842811223502,
+    "difference_pixels_minus_views": -0.12378788317493541
+  },
+  {
+    "grid": "expanded",
+    "scene": "electro",
+    "budget_seconds": 4.0,
+    "more_views_abs_rel": 0.27204614721816794,
+    "more_pixels_abs_rel": 0.022431973786408887,
+    "difference_pixels_minus_views": -0.24961417343175907
+  },
+  {
+    "grid": "expanded",
+    "scene": "office",
+    "budget_seconds": 8.0,
+    "more_views_abs_rel": 0.05937035907070776,
+    "more_pixels_abs_rel": 0.029520019025814255,
+    "difference_pixels_minus_views": -0.0298503400448935
+  },
+  {
+    "grid": "expanded",
+    "scene": "terrace",
+    "budget_seconds": 8.0,
+    "more_views_abs_rel": 0.1512565450428498,
+    "more_pixels_abs_rel": 0.05390707020621552,
+    "difference_pixels_minus_views": -0.09734947483663428
+  },
+  {
+    "grid": "expanded",
+    "scene": "relief",
+    "budget_seconds": 8.0,
+    "more_views_abs_rel": 0.05548329881667285,
+    "more_pixels_abs_rel": 0.020193432042380728,
+    "difference_pixels_minus_views": -0.03528986677429212
+  },
+  {
+    "grid": "expanded",
+    "scene": "playground",
+    "budget_seconds": 8.0,
+    "more_views_abs_rel": 0.21657558432194202,
+    "more_pixels_abs_rel": 0.08529574812475686,
+    "difference_pixels_minus_views": -0.13127983619718514
+  },
+  {
+    "grid": "expanded",
+    "scene": "delivery_area",
+    "budget_seconds": 8.0,
+    "more_views_abs_rel": 0.05761328519408813,
+    "more_pixels_abs_rel": 0.04298837271038249,
+    "difference_pixels_minus_views": -0.014624912483705635
+  },
+  {
+    "grid": "expanded",
+    "scene": "electro",
+    "budget_seconds": 8.0,
+    "more_views_abs_rel": 0.27204614721816794,
+    "more_pixels_abs_rel": 0.019851206253626765,
+    "difference_pixels_minus_views": -0.2521949409645412
+  },
+  {
+    "grid": "expanded",
+    "scene": "office",
+    "budget_seconds": 10.0,
+    "more_views_abs_rel": 0.05937035907070776,
+    "more_pixels_abs_rel": 0.029520019025814255,
+    "difference_pixels_minus_views": -0.0298503400448935
+  },
+  {
+    "grid": "expanded",
+    "scene": "terrace",
+    "budget_seconds": 10.0,
+    "more_views_abs_rel": 0.1512565450428498,
+    "more_pixels_abs_rel": 0.05390707020621552,
+    "difference_pixels_minus_views": -0.09734947483663428
+  },
+  {
+    "grid": "expanded",
+    "scene": "relief",
+    "budget_seconds": 10.0,
+    "more_views_abs_rel": 0.05548329881667285,
+    "more_pixels_abs_rel": 0.020193432042380728,
+    "difference_pixels_minus_views": -0.03528986677429212
+  },
+  {
+    "grid": "expanded",
+    "scene": "playground",
+    "budget_seconds": 10.0,
+    "more_views_abs_rel": 0.21657558432194202,
+    "more_pixels_abs_rel": 0.08529574812475686,
+    "difference_pixels_minus_views": -0.13127983619718514
+  },
+  {
+    "grid": "expanded",
+    "scene": "delivery_area",
+    "budget_seconds": 10.0,
+    "more_views_abs_rel": 0.05761328519408813,
+    "more_pixels_abs_rel": 0.04298837271038249,
+    "difference_pixels_minus_views": -0.014624912483705635
+  },
+  {
+    "grid": "expanded",
+    "scene": "electro",
+    "budget_seconds": 10.0,
+    "more_views_abs_rel": 0.09664123185433383,
+    "more_pixels_abs_rel": 0.019851206253626765,
+    "difference_pixels_minus_views": -0.07679002560070707
+  }
+]

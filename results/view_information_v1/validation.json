@@ -1,0 +1,34 @@
+{
+  "duplicate_max_abs_difference": 5.773159728050814e-15,
+  "single_phase": {
+    "mse": 0.0005440599905099123,
+    "psnr": 32.64353210391934,
+    "gradient_mse": 0.0003852418228877816
+  },
+  "four_phases": {
+    "mse": 2.3056927711205637e-05,
+    "psnr": 46.37198562043973,
+    "gradient_mse": 1.606819912064975e-05
+  },
+  "solvers": [
+    {
+      "cg_info": 0,
+      "iterations": 6,
+      "relative_residual": 9.735789567371256e-06
+    },
+    {
+      "cg_info": 0,
+      "iterations": 6,
+      "relative_residual": 9.73578956737322e-06
+    },
+    {
+      "cg_info": 0,
+      "iterations": 30,
+      "relative_residual": 8.97001510941121e-06
+    }
+  ],
+  "row_sum_identity": true,
+  "homography_identity": true,
+  "brightness_identity": true,
+  "homography_vs_3d_projection_max_error": 1.0658141036401503e-14
+}

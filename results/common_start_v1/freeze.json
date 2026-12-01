@@ -1,0 +1,93 @@
+{
+  "created_at_utc": "2026-12-01T13:53:01.175020+00:00",
+  "status_at_freeze": "new inference NOT STARTED",
+  "config": {
+    "name": "common_start_v1",
+    "development_scenes": [
+      "courtyard"
+    ],
+    "evaluation_scenes": [
+      "office",
+      "terrace",
+      "relief",
+      "playground",
+      "delivery_area",
+      "electro"
+    ],
+    "development_seeds": [
+      0
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "warmups": 1,
+    "repeats": 5,
+    "execution_order_seed": 20261202,
+    "conditions": [
+      {
+        "condition": "base4",
+        "baseline": 4,
+        "arm": "baseline",
+        "views": 4,
+        "long_edge": 336
+      },
+      {
+        "condition": "images4",
+        "baseline": 4,
+        "arm": "images",
+        "views": 9,
+        "long_edge": 336
+      },
+      {
+        "condition": "resolution4",
+        "baseline": 4,
+        "arm": "resolution",
+        "views": 4,
+        "long_edge": 504
+      },
+      {
+        "condition": "base8",
+        "baseline": 8,
+        "arm": "baseline",
+        "views": 8,
+        "long_edge": 336
+      },
+      {
+        "condition": "images8",
+        "baseline": 8,
+        "arm": "images",
+        "views": 18,
+        "long_edge": 336
+      },
+      {
+        "condition": "resolution8",
+        "baseline": 8,
+        "arm": "resolution",
+        "views": 8,
+        "long_edge": 504
+      }
+    ]
+  },
+  "source_sha256": {
+    "configs/common_start_v1.json": "8866341160a8d46a435feb6d464dfd712d6f81022ca2c10272af5fc06f365e0e",
+    "docs/COMMON_START_PROTOCOL.md": "00530938034a2584a4141c00b0483b50b04c4b39ca567ef1354d2eaa97dc1164",
+    "scripts/run_common_start.py": "ac4059ec40f2db188b9ecba6562cc150822c238bcdd975e78d370ba5237d5466"
+  },
+  "plans_sha256": {
+    "courtyard": "4604d24ad0990a158cb77a5738a9e12d76ae09f2c76699381a416be07d1d394f",
+    "office": "9f3cb4f3229ebbe015810fe8d558d8a367dc62df0ac56abb103c125b6d97e5bb",
+    "terrace": "a96f2c5b14ab08ac33959a452504d244759dcff146b252cc9224abf6896a4474",
+    "relief": "3b2df8bb572d45af20d5ff0596315207e505b40aedda904b3e2261e27bc02e6c",
+    "playground": "1bca2cac0357bdabfa8f42a8e9bb56ffbaa023d1d09bbefe56ecc2b9249e3770",
+    "delivery_area": "992bb72a37099f3785283dfb35882b7f09871f3f202d18cb0f02743aeb3738e0",
+    "electro": "f8b11b8ed0ebd2c799b22b9fbb14d528db99067e2c950dfa56977f85d610f823"
+  },
+  "expected_runs": 114,
+  "expected_evaluation_runs": 108,
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "original_freeze_sha256": "732b3945eeb9814e80977f63452720bb02432aea2d5f756167b7ef89380f1769",
+  "chamfer_freeze_sha256": "45c1780d9a7350798bc9f76435d1d68a581420489bb2d670840a87898af93814",
+  "scope": "post-hoc paired inference experiment on previously examined scenes"
+}

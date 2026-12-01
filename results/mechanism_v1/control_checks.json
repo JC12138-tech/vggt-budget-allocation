@@ -1,0 +1,414 @@
+{
+  "anchors": [
+    {
+      "scene": "pipes",
+      "seed": 0,
+      "prior_id": "b00dc1babb93",
+      "chamfer_difference": 0.0,
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "pipes",
+      "seed": 1,
+      "prior_id": "e4f7de6f95ca",
+      "chamfer_difference": 0.0,
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "pipes",
+      "seed": 2,
+      "prior_id": "52eb314a4783",
+      "chamfer_difference": -5.551115123125783e-17,
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "courtyard",
+      "seed": 1,
+      "prior_id": "3b5a9ffc7d39",
+      "chamfer_difference": -1.3322676295501878e-15,
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "courtyard",
+      "seed": 2,
+      "prior_id": "9aceabef3824",
+      "chamfer_difference": 4.440892098500626e-16,
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "courtyard",
+      "seed": 0,
+      "prior_id": "780a3f3783df",
+      "chamfer_difference": -4.440892098500626e-16,
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "office",
+      "seed": 2,
+      "prior_id": "4d587bfc881c",
+      "chamfer_difference": -3.3306690738754696e-16,
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "office",
+      "seed": 1,
+      "prior_id": "912ccd327871",
+      "chamfer_difference": 1.6653345369377348e-16,
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "office",
+      "seed": 0,
+      "prior_id": "912ccd327871",
+      "chamfer_difference": 1.6653345369377348e-16,
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "terrace",
+      "seed": 1,
+      "prior_id": "da4d8b614fc6",
+      "chamfer_difference": -4.440892098500626e-16,
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "terrace",
+      "seed": 0,
+      "prior_id": "01673ab82dbf",
+      "chamfer_difference": 2.220446049250313e-16,
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "terrace",
+      "seed": 2,
+      "prior_id": "012a227fcd38",
+      "chamfer_difference": 0.0,
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "relief",
+      "seed": 0,
+      "prior_id": "e0bc79fc210c",
+      "chamfer_difference": 2.220446049250313e-16,
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "relief",
+      "seed": 2,
+      "prior_id": "e0bc79fc210c",
+      "chamfer_difference": 2.220446049250313e-16,
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "relief",
+      "seed": 1,
+      "prior_id": "5e90c2add2c5",
+      "chamfer_difference": 6.661338147750939e-16,
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "playground",
+      "seed": 2,
+      "prior_id": "9aceabef3824",
+      "chamfer_difference": 0.0,
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "playground",
+      "seed": 0,
+      "prior_id": "780a3f3783df",
+      "chamfer_difference": 0.0,
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "playground",
+      "seed": 1,
+      "prior_id": "3b5a9ffc7d39",
+      "chamfer_difference": 0.0,
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "delivery_area",
+      "seed": 1,
+      "prior_id": "08489ab854bc",
+      "chamfer_difference": 0.0,
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "delivery_area",
+      "seed": 2,
+      "prior_id": "36ef386268fd",
+      "chamfer_difference": 4.440892098500626e-16,
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "delivery_area",
+      "seed": 0,
+      "prior_id": "c8fc9f20fd01",
+      "chamfer_difference": -4.440892098500626e-16,
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "electro",
+      "seed": 0,
+      "prior_id": "18b7150b0aed",
+      "chamfer_difference": 0.0,
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "electro",
+      "seed": 2,
+      "prior_id": "7e7c6545252c",
+      "chamfer_difference": 0.0,
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    },
+    {
+      "scene": "electro",
+      "seed": 1,
+      "prior_id": "83f2f98f5d21",
+      "chamfer_difference": 1.1102230246251565e-16,
+      "arrays_bitwise_equal": {
+        "depth": true,
+        "extrinsics_w2c": true,
+        "intrinsics": true
+      }
+    }
+  ],
+  "decoder_only_camera_checks": [
+    {
+      "scene": "pipes",
+      "seed": 0,
+      "extrinsics_bitwise_equal": true,
+      "intrinsics_scaling_max_abs_error": 3.0517578125e-05
+    },
+    {
+      "scene": "pipes",
+      "seed": 1,
+      "extrinsics_bitwise_equal": true,
+      "intrinsics_scaling_max_abs_error": 1.52587890625e-05
+    },
+    {
+      "scene": "pipes",
+      "seed": 2,
+      "extrinsics_bitwise_equal": true,
+      "intrinsics_scaling_max_abs_error": 1.52587890625e-05
+    },
+    {
+      "scene": "courtyard",
+      "seed": 0,
+      "extrinsics_bitwise_equal": true,
+      "intrinsics_scaling_max_abs_error": 3.0517578125e-05
+    },
+    {
+      "scene": "courtyard",
+      "seed": 1,
+      "extrinsics_bitwise_equal": true,
+      "intrinsics_scaling_max_abs_error": 3.0517578125e-05
+    },
+    {
+      "scene": "courtyard",
+      "seed": 2,
+      "extrinsics_bitwise_equal": true,
+      "intrinsics_scaling_max_abs_error": 3.0517578125e-05
+    },
+    {
+      "scene": "office",
+      "seed": 0,
+      "extrinsics_bitwise_equal": true,
+      "intrinsics_scaling_max_abs_error": 3.0517578125e-05
+    },
+    {
+      "scene": "office",
+      "seed": 1,
+      "extrinsics_bitwise_equal": true,
+      "intrinsics_scaling_max_abs_error": 3.0517578125e-05
+    },
+    {
+      "scene": "office",
+      "seed": 2,
+      "extrinsics_bitwise_equal": true,
+      "intrinsics_scaling_max_abs_error": 1.52587890625e-05
+    },
+    {
+      "scene": "terrace",
+      "seed": 0,
+      "extrinsics_bitwise_equal": true,
+      "intrinsics_scaling_max_abs_error": 3.0517578125e-05
+    },
+    {
+      "scene": "terrace",
+      "seed": 1,
+      "extrinsics_bitwise_equal": true,
+      "intrinsics_scaling_max_abs_error": 3.0517578125e-05
+    },
+    {
+      "scene": "terrace",
+      "seed": 2,
+      "extrinsics_bitwise_equal": true,
+      "intrinsics_scaling_max_abs_error": 1.52587890625e-05
+    },
+    {
+      "scene": "relief",
+      "seed": 0,
+      "extrinsics_bitwise_equal": true,
+      "intrinsics_scaling_max_abs_error": 3.0517578125e-05
+    },
+    {
+      "scene": "relief",
+      "seed": 1,
+      "extrinsics_bitwise_equal": true,
+      "intrinsics_scaling_max_abs_error": 3.0517578125e-05
+    },
+    {
+      "scene": "relief",
+      "seed": 2,
+      "extrinsics_bitwise_equal": true,
+      "intrinsics_scaling_max_abs_error": 3.0517578125e-05
+    },
+    {
+      "scene": "playground",
+      "seed": 0,
+      "extrinsics_bitwise_equal": true,
+      "intrinsics_scaling_max_abs_error": 1.52587890625e-05
+    },
+    {
+      "scene": "playground",
+      "seed": 1,
+      "extrinsics_bitwise_equal": true,
+      "intrinsics_scaling_max_abs_error": 3.0517578125e-05
+    },
+    {
+      "scene": "playground",
+      "seed": 2,
+      "extrinsics_bitwise_equal": true,
+      "intrinsics_scaling_max_abs_error": 1.52587890625e-05
+    },
+    {
+      "scene": "delivery_area",
+      "seed": 0,
+      "extrinsics_bitwise_equal": true,
+      "intrinsics_scaling_max_abs_error": 3.0517578125e-05
+    },
+    {
+      "scene": "delivery_area",
+      "seed": 1,
+      "extrinsics_bitwise_equal": true,
+      "intrinsics_scaling_max_abs_error": 3.0517578125e-05
+    },
+    {
+      "scene": "delivery_area",
+      "seed": 2,
+      "extrinsics_bitwise_equal": true,
+      "intrinsics_scaling_max_abs_error": 0.0
+    },
+    {
+      "scene": "electro",
+      "seed": 0,
+      "extrinsics_bitwise_equal": true,
+      "intrinsics_scaling_max_abs_error": 3.0517578125e-05
+    },
+    {
+      "scene": "electro",
+      "seed": 1,
+      "extrinsics_bitwise_equal": true,
+      "intrinsics_scaling_max_abs_error": 3.0517578125e-05
+    },
+    {
+      "scene": "electro",
+      "seed": 2,
+      "extrinsics_bitwise_equal": true,
+      "intrinsics_scaling_max_abs_error": 3.0517578125e-05
+    }
+  ]
+}

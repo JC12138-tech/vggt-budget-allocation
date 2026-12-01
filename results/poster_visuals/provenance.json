@@ -1,0 +1,342 @@
+{
+  "kind": "post-processing saved formal predictions; no new inference",
+  "clouds": [
+    {
+      "median_first_camera_depth": 0.9317222833633423,
+      "first_camera_w2c": [
+        [
+          1.0,
+          -4.68968901259359e-05,
+          0.00018548253865446895,
+          6.443965685321018e-05
+        ],
+        [
+          4.6884520997991785e-05,
+          1.0,
+          6.668781861662865e-05,
+          3.1466155633097515e-05
+        ],
+        [
+          -0.00018548568186815828,
+          -6.667911657132208e-05,
+          1.0,
+          -0.0005516346427612007
+        ]
+      ],
+      "sampling_stride": 2,
+      "query_only": false,
+      "first_only": false,
+      "points": 358456,
+      "first_view_points": 44807,
+      "setting_id": "8f000f9d8a96",
+      "scene": "office",
+      "views": 8,
+      "long_edge": 518,
+      "seed": 0,
+      "ply_file": "outputs/poster_visuals/office_8views_518.ply",
+      "ply_sha256": "ad198a441e8c67226c69f3a22ea2181d23d596441abf09eb9bb8df9507eb6c30",
+      "prediction_sha256": "70b732957909ef12715ad80e83f5521873f6778a049479407ae4e6f1d81f9fb1",
+      "render_bounds": [
+        0.06428138606240369,
+        -0.03744732207245677,
+        1.536233362605891,
+        1.02396284545028
+      ],
+      "yaw_degrees": 12,
+      "pitch_degrees": -5,
+      "orbit_distance": 1.25
+    },
+    {
+      "median_first_camera_depth": 0.9914923310279846,
+      "first_camera_w2c": [
+        [
+          0.9999998211860657,
+          -0.00021461586584337056,
+          -0.0005734401638619602,
+          0.00010841932817129418
+        ],
+        [
+          0.00021463632583618164,
+          1.0,
+          3.560966069926508e-05,
+          -4.182225529802963e-05
+        ],
+        [
+          0.0005734324804507196,
+          -3.573273352230899e-05,
+          0.9999998211860657,
+          0.00014570128405466676
+        ]
+      ],
+      "sampling_stride": 2,
+      "query_only": false,
+      "first_only": false,
+      "points": 358456,
+      "first_view_points": 44807,
+      "setting_id": "0630712a8478",
+      "scene": "terrace",
+      "views": 8,
+      "long_edge": 518,
+      "seed": 0,
+      "ply_file": "outputs/poster_visuals/terrace_8views_518.ply",
+      "ply_sha256": "51963885982d5c9a14b11fe02eb98444dbfb51dd739c27f0b443c76f73171c70",
+      "prediction_sha256": "a2df35e0f0a7c194af4e9a5b043c46d8c02085e41cbf6be926ac6de55ba14c3c",
+      "render_bounds": [
+        0.006053882898564122,
+        -0.09389098040301946,
+        1.3774711972004208,
+        0.8601284624924709
+      ],
+      "yaw_degrees": 12,
+      "pitch_degrees": -5,
+      "orbit_distance": 1.25
+    },
+    {
+      "median_first_camera_depth": 0.774662971496582,
+      "first_camera_w2c": [
+        [
+          0.9999942183494568,
+          0.0033319650683552027,
+          0.000687348423525691,
+          -0.00048187808715738356
+        ],
+        [
+          -0.0033319753129035234,
+          0.9999944567680359,
+          1.3417866284726188e-05,
+          0.0002992408408317715
+        ],
+        [
+          -0.0006872999365441501,
+          -1.5708017599536106e-05,
+          0.9999997615814209,
+          -0.0002460244868416339
+        ]
+      ],
+      "sampling_stride": 2,
+      "query_only": false,
+      "first_only": false,
+      "points": 358456,
+      "first_view_points": 44807,
+      "setting_id": "45729d70ceb3",
+      "scene": "relief",
+      "views": 8,
+      "long_edge": 518,
+      "seed": 0,
+      "ply_file": "outputs/poster_visuals/relief_8views_518.ply",
+      "ply_sha256": "9a4c76c1fc92e1b68485a6c9179bb41bd99185f3f10deb85e2e8fe86701fcd77",
+      "prediction_sha256": "9fef73b72a7fa853e253142957c48e2bd6fe0c76945803adf8e80840f7f9f4ae",
+      "render_bounds": [
+        -0.002748821553885783,
+        -0.03776925204515036,
+        1.2863615901054806,
+        0.9426791031758025
+      ],
+      "yaw_degrees": 12,
+      "pitch_degrees": -5,
+      "orbit_distance": 1.25
+    },
+    {
+      "median_first_camera_depth": 0.6378191709518433,
+      "first_camera_w2c": [
+        [
+          0.9999999403953552,
+          -7.693101360928267e-05,
+          -0.000350181944668293,
+          -0.00011789542622864246
+        ],
+        [
+          7.703071605646983e-05,
+          0.9999999403953552,
+          0.00028469637618400156,
+          7.554057810921222e-05
+        ],
+        [
+          0.0003501600003801286,
+          -0.00028472335543483496,
+          0.9999998807907104,
+          -0.0003499151789583266
+        ]
+      ],
+      "sampling_stride": 2,
+      "query_only": false,
+      "first_only": false,
+      "points": 358456,
+      "first_view_points": 44807,
+      "setting_id": "e6cc6b2be8ca",
+      "scene": "playground",
+      "views": 8,
+      "long_edge": 518,
+      "seed": 0,
+      "ply_file": "outputs/poster_visuals/playground_8views_518.ply",
+      "ply_sha256": "be17fbe1388c80e346114a894dbf27ea9e8b2a80421566c4e732b03a245292b6",
+      "prediction_sha256": "51d614c9983f5d51a42a4c86aad667799aec6ca6e626713299e7ae4e59b1ba93",
+      "render_bounds": [
+        0.17516068604850105,
+        -0.05969445153937697,
+        1.7912436981666684,
+        1.0089717592497902
+      ],
+      "yaw_degrees": 12,
+      "pitch_degrees": -5,
+      "orbit_distance": 1.25
+    },
+    {
+      "median_first_camera_depth": 0.36768949031829834,
+      "first_camera_w2c": [
+        [
+          0.9999999403953552,
+          9.282358951168135e-05,
+          -0.00038263932219706476,
+          -0.00015083409380167723
+        ],
+        [
+          -9.269242582377046e-05,
+          0.9999999403953552,
+          0.0003427909396123141,
+          3.359817492309958e-05
+        ],
+        [
+          0.0003826711035799235,
+          -0.0003427554329391569,
+          0.9999998807907104,
+          -0.00012623269867617637
+        ]
+      ],
+      "sampling_stride": 2,
+      "query_only": false,
+      "first_only": false,
+      "points": 358456,
+      "first_view_points": 44807,
+      "setting_id": "732694002541",
+      "scene": "delivery_area",
+      "views": 8,
+      "long_edge": 518,
+      "seed": 0,
+      "ply_file": "outputs/poster_visuals/delivery_area_8views_518.ply",
+      "ply_sha256": "960fead173424da43a654a5e8a413b936817366e40454dc5950c689e97b74df2",
+      "prediction_sha256": "ee9331d8b9d51dccd6a9b2e573f92c7050e3157d77bf7d1f5edc3544c1d9d029",
+      "render_bounds": [
+        0.0884414639762009,
+        -0.0021435242833526824,
+        1.5536261559440474,
+        1.0827289971041827
+      ],
+      "yaw_degrees": 12,
+      "pitch_degrees": -5,
+      "orbit_distance": 1.25
+    },
+    {
+      "median_first_camera_depth": 0.6814122200012207,
+      "first_camera_w2c": [
+        [
+          1.0,
+          -0.00010537579510128126,
+          -0.00014111775089986622,
+          -4.9150927225127816e-05
+        ],
+        [
+          0.0001053832529578358,
+          1.0,
+          5.290175977279432e-05,
+          9.248534479411319e-05
+        ],
+        [
+          0.00014111216296441853,
+          -5.2916628192178905e-05,
+          1.0,
+          -0.00024216203019022942
+        ]
+      ],
+      "sampling_stride": 2,
+      "query_only": false,
+      "first_only": false,
+      "points": 358456,
+      "first_view_points": 44807,
+      "setting_id": "9ddf0d04f95b",
+      "scene": "electro",
+      "views": 8,
+      "long_edge": 518,
+      "seed": 0,
+      "ply_file": "outputs/poster_visuals/electro_8views_518.ply",
+      "ply_sha256": "e65b2fb8e29493b2a3074993421e4057e5ff79693df0082c4fed43aa8e7a4fb1",
+      "prediction_sha256": "f1bb8da0e2a5e7789bf0993292030ba2647b0cbd9e93386267fdd67e4a5ef61a",
+      "render_bounds": [
+        0.04477505520423147,
+        -0.05232074326672939,
+        1.4099942294556507,
+        0.9300352250714388
+      ],
+      "yaw_degrees": 12,
+      "pitch_degrees": -5,
+      "orbit_distance": 1.25
+    }
+  ],
+  "budget_examples": [
+    {
+      "scene": "relief",
+      "setting_id": "3b58cc2a7101",
+      "policy": "more_views",
+      "first_query_abs_rel": 0.1891850508270375,
+      "three_query_abs_rel": 0.1806717182352895
+    },
+    {
+      "scene": "relief",
+      "setting_id": "29214d1296a3",
+      "policy": "more_pixels",
+      "first_query_abs_rel": 0.047542753767218025,
+      "three_query_abs_rel": 0.04024173163811308
+    },
+    {
+      "scene": "delivery_area",
+      "setting_id": "a89c3094114b",
+      "policy": "more_views",
+      "first_query_abs_rel": 0.0206112540609172,
+      "three_query_abs_rel": 0.0948936999064219
+    },
+    {
+      "scene": "delivery_area",
+      "setting_id": "1e5d6296d7fa",
+      "policy": "more_pixels",
+      "first_query_abs_rel": 0.227553947306538,
+      "three_query_abs_rel": 0.1967820423665961
+    }
+  ],
+  "detail_examples": [
+    {
+      "scene": "relief",
+      "setting_id": "e0bc79fc210c",
+      "views": 4,
+      "edge": 336,
+      "detail_edge": null,
+      "three_query_abs_rel": 0.07144103480964256
+    },
+    {
+      "scene": "relief",
+      "setting_id": "a3d1d0c00b10",
+      "views": 4,
+      "edge": 518,
+      "detail_edge": 336,
+      "three_query_abs_rel": 0.024466999424720314
+    },
+    {
+      "scene": "relief",
+      "setting_id": "29214d1296a3",
+      "views": 4,
+      "edge": 518,
+      "detail_edge": null,
+      "three_query_abs_rel": 0.04024173163811308
+    }
+  ],
+  "display_protocol": {
+    "geometry": "predicted depth and predicted K/w2c only; OpenCV optical-axis depth",
+    "normalization": "first predicted camera; divide by its median content depth, no GT",
+    "filter": "only finite positive depths; remove letterbox padding; no confidence available",
+    "sampling": "stride 2 in both pixel axes, same for all six hero clouds",
+    "renderer": "perspective depth-buffered square point splats; no triangles, smoothing or inpainting",
+    "local_crop": "bounds from 1st/99th projected percentiles of first camera points, 12% margin",
+    "comparison_gt": "GT is used only for frozen scale-adjusted depth/error panels; never for cloud geometry",
+    "selection": "all six scenes for gallery; relief plus delivery_area exception for budget examples; seed 0 throughout"
+  },
+  "script_sha256": "caef4ce60fabb9aa7e31b6aa869472fe8f05a80821ed64bd8968c698479a5d8a"
+}

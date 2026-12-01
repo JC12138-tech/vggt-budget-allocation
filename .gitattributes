@@ -3,3 +3,8 @@
 *.png binary
 *.jpg binary
 *.jpeg binary
+# Generated figures/records remain inspectable, but do not crowd source reviews.
+*.svg -whitespace linguist-generated=true
+results/**/*.json linguist-generated=true
+results/**/*.jsonl linguist-generated=true
+results/**/*.csv linguist-generated=true
