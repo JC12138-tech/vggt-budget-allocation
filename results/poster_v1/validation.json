@@ -1,0 +1,16 @@
+{
+  "pages": 1,
+  "size_inches": [
+    48,
+    36
+  ],
+  "claims_checked": true,
+  "future_work_excluded": true,
+  "text_overlaps": 0,
+  "editable_svg_text_elements": 115,
+  "pdf_rendered_with": "Poppler, 36 dpi full-page preview",
+  "visual_review": "passed",
+  "new_inference": false,
+  "pdf_sha256": "2146e43b2455cb852fc5e789386f66da25a5d5210942c4ff34f66e995d2611ff",
+  "svg_sha256": "3fe76b278ff84cb6cf4715d655034f72865f6d92126da833936e85c9d3abd7b4"
+}

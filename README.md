@@ -22,6 +22,7 @@ The latest work is on `experiment/eth3d-pilot` in [PR #1](https://github.com/JC1
 
 ## Start here
 
+- **Research poster v1:** [print-ready 48 x 36 inch PDF, editable SVG and preview](results/poster_v1/README.md), centered on the native-detail control and stage interventions. [Next research step](docs/NEXT_MECHANISM_STEP_ZH.md) is separate and has not been run.
 - **Results:** [Chinese explanation](docs/FORMAL_RESULTS_ZH.md) · [complete results index](results/formal_v1/README.md) · [budget CSV](results/formal_v1/policy_summary.csv) · [generated report](results/formal_v1/report.md)
 - **Poster visuals and real 3D outputs:** [six-scene point clouds, matched depth/error panels and offline viewer instructions](results/poster_visuals/README.md)
 - **Reproducibility:** [frozen protocol](docs/FORMAL_PROTOCOL.md) · [execution provenance](results/formal_v1/execution_provenance.json) · [decision record](docs/DECISIONS_PENDING.md)
