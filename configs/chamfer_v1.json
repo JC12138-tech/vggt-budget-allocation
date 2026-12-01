@@ -1,0 +1,16 @@
+{
+  "name": "common-query-chamfer-v1",
+  "eval_long_edge": 518,
+  "sampling": "all finite positive GT pixels on the frozen common evaluation grid",
+  "query_count": 3,
+  "alignment": "one positive-scale proper-rotation Umeyama similarity fitted to pooled same-pixel correspondences across all three queries",
+  "distance": "unsquared Euclidean nearest-neighbor distance",
+  "overall": "0.5 * (mean prediction-to-GT distance + mean GT-to-prediction distance)",
+  "point_weighting": "equal weight per valid sampled point, pooled across queries",
+  "aggregate_weighting": "mean seed slots within scene, then equal scene weights",
+  "filters": "fixed GT mask only; no confidence, outlier, distance, ICP or per-view alignment",
+  "time_budgets_seconds": [0.5, 1.0, 2.0, 4.0, 8.0, 10.0],
+  "seeds": [0, 1, 2],
+  "nearest_neighbor_workers": 4,
+  "scope": "post-hoc common-query geometry evaluation; not full-scene surface completeness or the official ETH3D benchmark"
+}

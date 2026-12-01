@@ -1,0 +1,242 @@
+[
+  {
+    "variant": "repeat_min",
+    "budget_seconds": 0.5,
+    "old_cost_factor": 1.0,
+    "common_scenes": 6,
+    "mean_difference": -0.2902007487596413,
+    "better_scenes": 4,
+    "tied_scenes": 0,
+    "worse_scenes": 2
+  },
+  {
+    "variant": "repeat_min",
+    "budget_seconds": 1.0,
+    "old_cost_factor": 1.0,
+    "common_scenes": 6,
+    "mean_difference": -0.2921142799585885,
+    "better_scenes": 6,
+    "tied_scenes": 0,
+    "worse_scenes": 0
+  },
+  {
+    "variant": "repeat_min",
+    "budget_seconds": 2.0,
+    "old_cost_factor": 1.0,
+    "common_scenes": 6,
+    "mean_difference": -0.39692523728522117,
+    "better_scenes": 5,
+    "tied_scenes": 0,
+    "worse_scenes": 1
+  },
+  {
+    "variant": "repeat_min",
+    "budget_seconds": 4.0,
+    "old_cost_factor": 1.0,
+    "common_scenes": 6,
+    "mean_difference": -0.4756780485387568,
+    "better_scenes": 6,
+    "tied_scenes": 0,
+    "worse_scenes": 0
+  },
+  {
+    "variant": "repeat_min",
+    "budget_seconds": 8.0,
+    "old_cost_factor": 1.0,
+    "common_scenes": 6,
+    "mean_difference": -0.3712488505652966,
+    "better_scenes": 6,
+    "tied_scenes": 0,
+    "worse_scenes": 0
+  },
+  {
+    "variant": "repeat_min",
+    "budget_seconds": 10.0,
+    "old_cost_factor": 1.0,
+    "common_scenes": 6,
+    "mean_difference": -0.28430579362168357,
+    "better_scenes": 6,
+    "tied_scenes": 0,
+    "worse_scenes": 0
+  },
+  {
+    "variant": "repeat_max",
+    "budget_seconds": 0.5,
+    "old_cost_factor": 1.0,
+    "common_scenes": 6,
+    "mean_difference": -0.2902007487596413,
+    "better_scenes": 4,
+    "tied_scenes": 0,
+    "worse_scenes": 2
+  },
+  {
+    "variant": "repeat_max",
+    "budget_seconds": 1.0,
+    "old_cost_factor": 1.0,
+    "common_scenes": 6,
+    "mean_difference": -0.2956594118214975,
+    "better_scenes": 6,
+    "tied_scenes": 0,
+    "worse_scenes": 0
+  },
+  {
+    "variant": "repeat_max",
+    "budget_seconds": 2.0,
+    "old_cost_factor": 1.0,
+    "common_scenes": 6,
+    "mean_difference": -0.4428724475595668,
+    "better_scenes": 5,
+    "tied_scenes": 0,
+    "worse_scenes": 1
+  },
+  {
+    "variant": "repeat_max",
+    "budget_seconds": 4.0,
+    "old_cost_factor": 1.0,
+    "common_scenes": 6,
+    "mean_difference": -0.4710578391130287,
+    "better_scenes": 6,
+    "tied_scenes": 0,
+    "worse_scenes": 0
+  },
+  {
+    "variant": "repeat_max",
+    "budget_seconds": 8.0,
+    "old_cost_factor": 1.0,
+    "common_scenes": 6,
+    "mean_difference": -0.6294341511948442,
+    "better_scenes": 6,
+    "tied_scenes": 0,
+    "worse_scenes": 0
+  },
+  {
+    "variant": "repeat_max",
+    "budget_seconds": 10.0,
+    "old_cost_factor": 1.0,
+    "common_scenes": 6,
+    "mean_difference": -0.3712488505652966,
+    "better_scenes": 6,
+    "tied_scenes": 0,
+    "worse_scenes": 0
+  },
+  {
+    "variant": "old_costs_times_min_anchor_ratio",
+    "budget_seconds": 0.5,
+    "old_cost_factor": 0.9712450940081374,
+    "common_scenes": 6,
+    "mean_difference": -0.2902007487596413,
+    "better_scenes": 4,
+    "tied_scenes": 0,
+    "worse_scenes": 2
+  },
+  {
+    "variant": "old_costs_times_min_anchor_ratio",
+    "budget_seconds": 1.0,
+    "old_cost_factor": 0.9712450940081374,
+    "common_scenes": 6,
+    "mean_difference": -0.2909595452472454,
+    "better_scenes": 6,
+    "tied_scenes": 0,
+    "worse_scenes": 0
+  },
+  {
+    "variant": "old_costs_times_min_anchor_ratio",
+    "budget_seconds": 2.0,
+    "old_cost_factor": 0.9712450940081374,
+    "common_scenes": 6,
+    "mean_difference": -0.39398588384749295,
+    "better_scenes": 5,
+    "tied_scenes": 0,
+    "worse_scenes": 1
+  },
+  {
+    "variant": "old_costs_times_min_anchor_ratio",
+    "budget_seconds": 4.0,
+    "old_cost_factor": 0.9712450940081374,
+    "common_scenes": 6,
+    "mean_difference": -0.4844258437795778,
+    "better_scenes": 6,
+    "tied_scenes": 0,
+    "worse_scenes": 0
+  },
+  {
+    "variant": "old_costs_times_min_anchor_ratio",
+    "budget_seconds": 8.0,
+    "old_cost_factor": 0.9712450940081374,
+    "common_scenes": 6,
+    "mean_difference": -0.3712488505652966,
+    "better_scenes": 6,
+    "tied_scenes": 0,
+    "worse_scenes": 0
+  },
+  {
+    "variant": "old_costs_times_min_anchor_ratio",
+    "budget_seconds": 10.0,
+    "old_cost_factor": 0.9712450940081374,
+    "common_scenes": 6,
+    "mean_difference": -0.28430579362168357,
+    "better_scenes": 6,
+    "tied_scenes": 0,
+    "worse_scenes": 0
+  },
+  {
+    "variant": "old_costs_times_max_anchor_ratio",
+    "budget_seconds": 0.5,
+    "old_cost_factor": 1.1546023091049007,
+    "common_scenes": 6,
+    "mean_difference": 0.010276679241453831,
+    "better_scenes": 1,
+    "tied_scenes": 3,
+    "worse_scenes": 2
+  },
+  {
+    "variant": "old_costs_times_max_anchor_ratio",
+    "budget_seconds": 1.0,
+    "old_cost_factor": 1.1546023091049007,
+    "common_scenes": 6,
+    "mean_difference": -0.13458363161846323,
+    "better_scenes": 5,
+    "tied_scenes": 0,
+    "worse_scenes": 1
+  },
+  {
+    "variant": "old_costs_times_max_anchor_ratio",
+    "budget_seconds": 2.0,
+    "old_cost_factor": 1.1546023091049007,
+    "common_scenes": 6,
+    "mean_difference": -0.39147097064240144,
+    "better_scenes": 5,
+    "tied_scenes": 0,
+    "worse_scenes": 1
+  },
+  {
+    "variant": "old_costs_times_max_anchor_ratio",
+    "budget_seconds": 4.0,
+    "old_cost_factor": 1.1546023091049007,
+    "common_scenes": 6,
+    "mean_difference": -0.5217245457597484,
+    "better_scenes": 6,
+    "tied_scenes": 0,
+    "worse_scenes": 0
+  },
+  {
+    "variant": "old_costs_times_max_anchor_ratio",
+    "budget_seconds": 8.0,
+    "old_cost_factor": 1.1546023091049007,
+    "common_scenes": 6,
+    "mean_difference": -0.6294341511948442,
+    "better_scenes": 6,
+    "tied_scenes": 0,
+    "worse_scenes": 0
+  },
+  {
+    "variant": "old_costs_times_max_anchor_ratio",
+    "budget_seconds": 10.0,
+    "old_cost_factor": 1.1546023091049007,
+    "common_scenes": 6,
+    "mean_difference": -0.3712488505652966,
+    "better_scenes": 6,
+    "tied_scenes": 0,
+    "worse_scenes": 0
+  }
+]

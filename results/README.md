@@ -1,5 +1,9 @@
 # Curated measurements
 
+## Common-query 3D evaluation
+
+[chamfer_v1/README.md](chamfer_v1/README.md): 394 saved predictions rescored with joint-aligned Chamfer, plus 37 preserved OOM records. Includes original/expanded budget grids, Chamfer fixed/oracle choices, count curves and detail controls. [Chinese findings](../docs/CHAMFER_RESULTS_ZH.md). This is post-hoc visible-query geometry, not full-scene completeness; original depth/pose reports remain below.
+
 ## Completed view-count and budget extension
 
 [extension_v1/README.md](extension_v1/README.md): 16/24/32 views and 8/10-second budgets, completed 2026-12-01. Contains 153 new settings (123 valid, 30 OOM), 16 bitwise-identical repeated anchors, original-versus-expanded comparisons, count curves and timing sensitivity. This reuses the existing scenes as a post-hoc extension; original formal results below remain unchanged. [Chinese interpretation](../docs/EXTENSION_RESULTS_ZH.md).

@@ -1,0 +1,5 @@
+detail_long_edge,contrast,mean_difference,better_scenes,tied_scenes,worse_scenes
+224,size_effect,-0.6537477432742358,6,0,0
+224,detail_effect,0.042648983266202145,2,0,4
+336,size_effect,-0.0671069506147262,4,0,2
+336,detail_effect,0.17216398747932166,2,0,4

@@ -1,5 +1,7 @@
 # Data and evaluation coordinates
 
+2026-12-01: the same verified query GT and calibration now support [common-query 3D Chamfer evaluation](CHAMFER_PROTOCOL.md). All valid common-grid pixels are unprojected; no full-scene GT surface was added. The original depth sampling/alignment rules below remain unchanged.
+
 Sources: [ETH3D datasets](https://www.eth3d.net/datasets), [official documentation](https://www.eth3d.net/documentation), [official depth creation](https://github.com/ETH3D/dataset-pipeline/blob/master/src/exe/ground_truth_creator.cc).
 
 ## Reproduce data preparation

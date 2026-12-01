@@ -1,5 +1,7 @@
 # Actual 3D outputs and poster assets
 
+**New quantitative 3D evidence (2026-12-01):** [common-query Chamfer figures and tables](../chamfer_v1/README.md), including [budget](../chamfer_v1/budget_chamfer.png), [view-count](../chamfer_v1/view_count_chamfer.png) and [detail-control](../chamfer_v1/detail_chamfer.png) plots. These evaluate saved predictions after a single global alignment; the qualitative clouds below retain their original GT-free display convention. [Interpretation](../../docs/CHAMFER_RESULTS_ZH.md).
+
 These are visualizations of **saved formal VGGT predictions**, not generated illustrations. No model was rerun. The formal experiment, selection policies and numerical results are unchanged.
 
 ## 海报直接用什么

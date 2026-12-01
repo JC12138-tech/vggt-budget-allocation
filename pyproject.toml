@@ -12,6 +12,7 @@ dependencies = ["numpy==1.26.4", "Pillow==12.3.0"]
 [project.optional-dependencies]
 inference = ["safetensors==0.5.3", "huggingface-hub==0.28.1", "einops==0.8.1", "matplotlib>=3.8,<4"]
 data = ["py7zr==1.1.4", "pycolmap==4.2.1"]
+evaluation = ["scipy==1.15.3", "matplotlib>=3.8,<4"]
 
 [project.scripts]
 vggt-budget = "vggt_budget.cli:main"

@@ -12,6 +12,8 @@ We study whether a fixed inference budget should be spent on more viewpoints or 
 
 The latest work is on `experiment/eth3d-pilot` in [PR #1](https://github.com/JC12138-tech/vggt-budget-allocation/pull/1), pending teammate review before merge to `main`.
 
+**New 3D evaluation (2026-12-01):** saved predictions rescored with aligned common-query Chamfer: **394 predictions + 37 preserved OOM records**. Size-priority retains lower mean Chamfer under the median-cost rule, with low-budget exceptions. At 518, 16 views improve all six scenes over 12 views. Reducing source detail can improve depth while worsening 3D geometry. [Chinese findings](docs/CHAMFER_RESULTS_ZH.md) · [complete 3D results](results/chamfer_v1/README.md). This is post-hoc common-query geometry, not full-scene completeness; the following original findings concern depth.
+
 **Findings:** larger-input allocation has lower mean depth error than maximal-view allocation at all four budgets. With four matched views, enlarging the same 224/336-detail image to 518 improves depth in all six scenes. Removing detail at fixed 518 helps 5/6 scenes at detail 336, but only 1/6 at detail 224. Camera scores do not improve uniformly. See the [Chinese interpretation and limits](docs/FORMAL_RESULTS_ZH.md).
 
 ![Formal results overview](results/formal_v1/overview.png)

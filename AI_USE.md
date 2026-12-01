@@ -1,5 +1,7 @@
 # AI assistance record
 
+2026-12-01 metric extension: the user selected Chamfer and authorized re-evaluation. Codex implemented and froze a common-query geometry protocol, validated geometry/objective logic, and rescored 394 saved predictions on CPU in 329.90 seconds, retaining 37 original OOMs. It prepared new budget/count/control statistics, figures and publication audits, preserving 1,080 old selections and adding development-selected Chamfer fixed baselines and a test-GT Chamfer oracle. No new inference, training or whole-scene benchmark was performed. The report documents post-hoc scope, timing sensitivity and depth/3D disagreement.
+
 Codex assisted with literature lookup, feasibility analysis, setup code, tests, documentation and proposal drafting. It implemented ETH3D depth preparation, executed development and the user-authorized six-scene formal evaluation, audited saved outputs and prepared analyses. The formal run has 200 valid configurations and 6 OOM records. Adaptive-policy gains remain unmeasured because no learned selector was trained.
 
 The 2026-11-29 preflight added a guarded head-tap cache patch, verified all 44 archived successful predictions bitwise, cross-checked AUC with pinned official evaluation code, reran 72 development configurations, and tested resume/frozen-protocol checks. The user then explicitly authorized formal inference. Packaging used saved results only, without changing frozen code, plans or selection rules. No professor message was sent.

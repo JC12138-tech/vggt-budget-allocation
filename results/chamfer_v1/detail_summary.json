@@ -1,0 +1,34 @@
+[
+  {
+    "detail_long_edge": 224,
+    "contrast": "size_effect",
+    "mean_difference": -0.6537477432742358,
+    "better_scenes": 6,
+    "tied_scenes": 0,
+    "worse_scenes": 0
+  },
+  {
+    "detail_long_edge": 224,
+    "contrast": "detail_effect",
+    "mean_difference": 0.042648983266202145,
+    "better_scenes": 2,
+    "tied_scenes": 0,
+    "worse_scenes": 4
+  },
+  {
+    "detail_long_edge": 336,
+    "contrast": "size_effect",
+    "mean_difference": -0.0671069506147262,
+    "better_scenes": 4,
+    "tied_scenes": 0,
+    "worse_scenes": 2
+  },
+  {
+    "detail_long_edge": 336,
+    "contrast": "detail_effect",
+    "mean_difference": 0.17216398747932166,
+    "better_scenes": 2,
+    "tied_scenes": 0,
+    "worse_scenes": 4
+  }
+]
