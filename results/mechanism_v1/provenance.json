@@ -1,0 +1,42 @@
+{
+  "records": 192,
+  "ok": 192,
+  "anchors": 24,
+  "all_anchors_bitwise_equal": true,
+  "source_results_sha256": {
+    "outputs/mechanism_v1/pipes/results.jsonl": "07bf08d4a28a86f64c4f9c04c447e37b552b26ca4ccf905a20d3bfa1ddd806a2",
+    "outputs/mechanism_v1/courtyard/results.jsonl": "4b806a0f2701371cb7ae1ec0ab7b4957294828650c8124e91e886c4a4c3367dc",
+    "outputs/mechanism_v1/office/results.jsonl": "d724845a6d78cf8f4fb427d29026a2870fe06fafd959732f4277d2b7807a731a",
+    "outputs/mechanism_v1/terrace/results.jsonl": "daf23f9d451a478c59d0ef6cfae8a346f156934fea8d7c4b58a44c3d53244ca5",
+    "outputs/mechanism_v1/relief/results.jsonl": "c5058f8e209baade161fb338b4cebef9f05d7739d3cd7ed10727304bb730c243",
+    "outputs/mechanism_v1/playground/results.jsonl": "49ceb337eef8055be742607e152c2b026b047bdfb2d94c87c1aace38ab6155c1",
+    "outputs/mechanism_v1/delivery_area/results.jsonl": "6b6bc157c00cbddd03319ad8aa01ca6d7de9eea24d4b287f88847efbdaad8a75",
+    "outputs/mechanism_v1/electro/results.jsonl": "16a18aaeaa918c8982d5539c537a7ef85884246d9fbf1b2f0c916ebbaf23dcde"
+  },
+  "published_records_sha256": "d955a8aa4bff5f66ab0971d0bc7241d3a17f594e617521e70bc9306416a3e869",
+  "freeze_sha256": "069478db8d58721b3b5e5d90d550658b28ab071a619d094280719702f05da002",
+  "sessions": {
+    "development": {
+      "started_at_utc": "2026-12-01T08:34:49.898961+00:00",
+      "split": "development",
+      "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "torch": "2.4.1+cu121",
+      "model_load_seconds": 19.39790423800001,
+      "timing_scope": "GPU-resident encoder RGB and shape canvases through DINO, grid intervention, aggregator, camera and depth/confidence heads. Excludes transfers, probes, scoring, loading and preprocessing.",
+      "finished_at_utc": "2026-12-01T08:40:43.248327+00:00",
+      "wall_seconds": 399.83157845700003,
+      "status": "completed"
+    },
+    "evaluation": {
+      "started_at_utc": "2026-12-01T08:41:39.941692+00:00",
+      "split": "evaluation",
+      "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "torch": "2.4.1+cu121",
+      "model_load_seconds": 21.285490946000095,
+      "timing_scope": "GPU-resident encoder RGB and shape canvases through DINO, grid intervention, aggregator, camera and depth/confidence heads. Excludes transfers, probes, scoring, loading and preprocessing.",
+      "finished_at_utc": "2026-12-01T09:02:03.947667+00:00",
+      "wall_seconds": 1327.025006665,
+      "status": "completed"
+    }
+  }
+}

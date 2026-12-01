@@ -1,0 +1,92 @@
+[
+  {
+    "scene": "pipes",
+    "pairs": 4,
+    "points_per_pair": [
+      252,
+      256,
+      256,
+      256
+    ],
+    "uniform_candidate_chance": 0.011331477012643889,
+    "pairs_sha256": "45fd438d370ab394cac740d7eeeaaf79d8306fe5a2b7f895e2bad57b3b1f8ae1"
+  },
+  {
+    "scene": "courtyard",
+    "pairs": 2,
+    "points_per_pair": [
+      256,
+      256
+    ],
+    "uniform_candidate_chance": 0.017059326171875,
+    "pairs_sha256": "92bb206bef917dc49fee813e6a09a8de4c5825ae80d1ec307377308d97e52b85"
+  },
+  {
+    "scene": "office",
+    "pairs": 2,
+    "points_per_pair": [
+      256,
+      256
+    ],
+    "uniform_candidate_chance": 0.0057220458984375,
+    "pairs_sha256": "7309a49d479eb2e5c805e2a3368691c878f3c238d5e9a653c649cb288fccae07"
+  },
+  {
+    "scene": "terrace",
+    "pairs": 4,
+    "points_per_pair": [
+      256,
+      256,
+      256,
+      256
+    ],
+    "uniform_candidate_chance": 0.01604461669921875,
+    "pairs_sha256": "d125aa748188567da0ee88dbf5531fbfd0b48924741bd288918d11dfdb851c9d"
+  },
+  {
+    "scene": "relief",
+    "pairs": 2,
+    "points_per_pair": [
+      256,
+      256
+    ],
+    "uniform_candidate_chance": 0.0066986083984375,
+    "pairs_sha256": "abb3dbd810460aab783fb55cc16a1a648e4c3b8502aace1f29a003d4f073d4f6"
+  },
+  {
+    "scene": "playground",
+    "pairs": 6,
+    "points_per_pair": [
+      256,
+      256,
+      256,
+      256,
+      256,
+      256
+    ],
+    "uniform_candidate_chance": 0.011077880859375,
+    "pairs_sha256": "fae09970b43e3c34dfbf7b70d878d2171426261ed5ff48ebbd2ddf45a2dec1c8"
+  },
+  {
+    "scene": "delivery_area",
+    "pairs": 2,
+    "points_per_pair": [
+      256,
+      256
+    ],
+    "uniform_candidate_chance": 0.005767822265625,
+    "pairs_sha256": "43fdfb69c015e4004246f8450c52ace3c401a50115a59ce87ecf9bb33ad4500a"
+  },
+  {
+    "scene": "electro",
+    "pairs": 4,
+    "points_per_pair": [
+      256,
+      95,
+      256,
+      40
+    ],
+    "uniform_candidate_chance": 0.03359631482914214,
+    "pairs_sha256": "c94cc1f1415539b4133d18fa976692aa665925d9bab69f824b3f0c2474327fc0"
+  }
+]
